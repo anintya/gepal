@@ -372,6 +372,7 @@ GameObject:
   - component: {fileID: 953520375}
   - component: {fileID: 953520374}
   - component: {fileID: 953520373}
+  - component: {fileID: 953520376}
   m_Layer: 5
   m_Name: Mulai
   m_TagString: Untagged
@@ -492,6 +493,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 953520371}
   m_CullTransparentMesh: 1
+--- !u!114 &953520376
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 953520371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4537124454f5bea418a1a68f46c8bdf1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1085891820
 GameObject:
   m_ObjectHideFlags: 0

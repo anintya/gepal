@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -10,6 +9,7 @@ public class PindahScene : MonoBehaviour
 
     public void KeInputNama()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("InputNama");
     }
 
@@ -20,6 +20,7 @@ public class PindahScene : MonoBehaviour
 
     public void KePilihLevel()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("PilihLevel");
     }
 
@@ -30,6 +31,7 @@ public class PindahScene : MonoBehaviour
 
     public void KembaliKeMenuUtama()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("MenuUtama");
     }
 
@@ -54,7 +56,19 @@ public class PindahScene : MonoBehaviour
 
     public void KeLevel1Cutscene()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("Level1_Cutscene");
+    }
+
+
+    // =========================================
+    // MASUK KE MATERI LEVEL 1
+    // =========================================
+
+    public void KeLevel1Materi()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Level1_Materi");
     }
 
 
@@ -64,6 +78,18 @@ public class PindahScene : MonoBehaviour
 
     public void KeLevel1Game()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("Level1_Game");
+    }
+
+
+    // =========================================
+    // MASUK KE KUIS LEVEL 1
+    // =========================================
+
+    public void KeLevel1Kuis()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Level1_Kuis");
     }
 }

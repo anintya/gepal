@@ -32,10 +32,46 @@ public class DragDropWaste : MonoBehaviour
         startPosition = transform.position;
     }
 
+    private void Update()
+    {
+        // Jika game tiba-tiba di-pause atau selesai saat sampah sedang di-drag, batalkan drag
+        if (isDragging && IsInteractionLocked())
+        {
+            CancelDrag();
+        }
+    }
+
+    private bool IsInteractionLocked()
+    {
+        // Terkunci jika game sedang di-pause (Time.timeScale == 0) atau game sudah selesai
+        if (Time.timeScale <= 0f)
+            return true;
+
+        if (GameManager.instance != null && GameManager.instance.gameSelesai)
+            return true;
+
+        return false;
+    }
+
+    private void CancelDrag()
+    {
+        isDragging = false;
+
+        if (GameManager.instance != null)
+        {
+            GameManager.instance.SelesaiSentuhSampah();
+        }
+
+        if (spriteRenderer != null)
+            spriteRenderer.sortingOrder = originalSortingOrder;
+
+        ReturnToStart();
+    }
+
     private void OnMouseDown()
     {
-        // JIKA GAME SUDAH SELESAI (Kalah/Menang), sampah tidak bisa di-drag lagi!
-        if (GameManager.instance != null && GameManager.instance.gameSelesai)
+        // JIKA GAME SEDANG PAUSE ATAU SUDAH SELESAI, sampah tidak bisa diambil/diklik!
+        if (IsInteractionLocked())
             return;
 
         if (mainCamera == null) return;
@@ -43,6 +79,11 @@ public class DragDropWaste : MonoBehaviour
         Vector3 pointerWorld = GetPointerWorldPosition();
         dragOffset = transform.position - pointerWorld;
         isDragging = true;
+
+        if (GameManager.instance != null)
+        {
+            GameManager.instance.MulaiSentuhSampah();
+        }
 
         if (spriteRenderer != null)
             spriteRenderer.sortingOrder = 100;
@@ -56,8 +97,13 @@ public class DragDropWaste : MonoBehaviour
 
     private void OnMouseDrag()
     {
-        if (GameManager.instance != null && GameManager.instance.gameSelesai)
+        // JIKA GAME SEDANG PAUSE ATAU SUDAH SELESAI, sampah tidak bisa digeser!
+        if (IsInteractionLocked())
+        {
+            if (isDragging)
+                CancelDrag();
             return;
+        }
 
         if (!isDragging || mainCamera == null) return;
 
@@ -66,12 +112,22 @@ public class DragDropWaste : MonoBehaviour
 
     private void OnMouseUp()
     {
-        if (GameManager.instance != null && GameManager.instance.gameSelesai)
+        // JIKA GAME SEDANG PAUSE ATAU SUDAH SELESAI, sampah tidak bisa dimasukkan ke tong sampah!
+        if (IsInteractionLocked())
+        {
+            if (isDragging)
+                CancelDrag();
             return;
+        }
 
         if (!isDragging) return;
 
         isDragging = false;
+
+        if (GameManager.instance != null)
+        {
+            GameManager.instance.SelesaiSentuhSampah();
+        }
 
         if (spriteRenderer != null)
             spriteRenderer.sortingOrder = originalSortingOrder;
@@ -101,23 +157,25 @@ public class DragDropWaste : MonoBehaviour
             return;
         }
 
-        // JIKA MASUK TONG YANG BENAR (+10 Skor)
+        // JIKA MASUK TONG YANG BENAR (+10 Skor & Ekspresi Hore)
         if (targetBin.Accepts(wasteItem))
         {
             if (GameManager.instance != null)
             {
                 GameManager.instance.TambahSkor(10);
+                GameManager.instance.TampilkanEkspresiHore();
             }
 
             Destroy(gameObject);
         }
-        // JIKA SALAH MASUK TONG (-10 Skor & -1 Nyawa)
+        // JIKA SALAH MASUK TONG (-10 Skor, -1 Nyawa, & Ekspresi Nangis)
         else
         {
             if (GameManager.instance != null)
             {
                 GameManager.instance.KurangiSkor(10);
                 GameManager.instance.KurangNyawa();
+                GameManager.instance.TampilkanEkspresiNangis();
             }
 
             ReturnToStart();

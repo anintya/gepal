@@ -87,6 +87,24 @@ public class DialogueManagerLevel1 : MonoBehaviour
     private bool clickToRevealText = true;
 
 
+    [Header("Audio Efek Ketik")]
+    [SerializeField]
+    private AudioSource audioSourceKetik;
+
+    [SerializeField]
+    private AudioClip suaraKetik;
+
+    [SerializeField]
+    private bool modeSuaraPanjangLoop = false;
+
+    [SerializeField]
+    [Range(0f, 1f)]
+    private float volumeSuaraKetik = 0.6f;
+
+    [SerializeField]
+    private int bunyiTiapBerapaHuruf = 2;
+
+
     [Header("6. Tombol Lanjut")]
     [SerializeField]
     private Button nextButton;
@@ -176,6 +194,37 @@ public class DialogueManagerLevel1 : MonoBehaviour
         if (nextButtonImage != null && nextButtonSprite != null)
         {
             nextButtonImage.sprite = nextButtonSprite;
+        }
+
+        // Pastikan audioSourceKetik menggunakan AudioSource milik objek cutscene ini sendiri
+        // dan BUKAN menggunakan AudioSource milik AudioManager agar Stop() tidak mematikan suara klik tombol
+        if (audioSourceKetik == null ||
+            audioSourceKetik.gameObject != gameObject ||
+            audioSourceKetik.GetComponent<AudioManager>() != null ||
+            (AudioManager.Instance != null && audioSourceKetik == AudioManager.Instance.audioSource))
+        {
+            AudioSource[] sumberAudioLokal = GetComponents<AudioSource>();
+            audioSourceKetik = null;
+
+            foreach (AudioSource src in sumberAudioLokal)
+            {
+                if (src != null && src.GetComponent<AudioManager>() == null &&
+                    (AudioManager.Instance == null || src != AudioManager.Instance.audioSource))
+                {
+                    audioSourceKetik = src;
+                    break;
+                }
+            }
+
+            if (audioSourceKetik == null)
+            {
+                audioSourceKetik = gameObject.AddComponent<AudioSource>();
+            }
+        }
+
+        if (audioSourceKetik != null)
+        {
+            audioSourceKetik.playOnAwake = false;
         }
 
         RapikanTataLetakTeksDialog();
@@ -536,9 +585,46 @@ public class DialogueManagerLevel1 : MonoBehaviour
         float jeda =
             1f / Mathf.Max(1f, charactersPerSecond);
 
+        // Jika mode audio panjang (loop berkelanjutan), mulai putar saat kalimat mulai diketik
+        if (modeSuaraPanjangLoop && suaraKetik != null && audioSourceKetik != null)
+        {
+            audioSourceKetik.clip = suaraKetik;
+            audioSourceKetik.loop = true;
+            audioSourceKetik.pitch = 1f;
+            audioSourceKetik.volume = volumeSuaraKetik;
+            audioSourceKetik.Play();
+        }
+
+        int intervalHuruf = Mathf.Max(1, bunyiTiapBerapaHuruf);
+        int penghitungHurufBunyi = 0;
+
         for (int i = 1; i <= totalKarakter; i++)
         {
             activeDialogText.maxVisibleCharacters = i;
+
+            // Jika mode audio pendek per huruf (loop == false)
+            if (!modeSuaraPanjangLoop && suaraKetik != null && audioSourceKetik != null)
+            {
+                char huruf = ' ';
+                if (i - 1 < activeDialogText.textInfo.characterInfo.Length)
+                {
+                    huruf = activeDialogText.textInfo.characterInfo[i - 1].character;
+                }
+                else if (!string.IsNullOrEmpty(activeDialogText.text) && i - 1 < activeDialogText.text.Length)
+                {
+                    huruf = activeDialogText.text[i - 1];
+                }
+
+                if (!char.IsWhiteSpace(huruf))
+                {
+                    if (penghitungHurufBunyi % intervalHuruf == 0)
+                    {
+                        audioSourceKetik.pitch = Random.Range(0.95f, 1.05f);
+                        audioSourceKetik.PlayOneShot(suaraKetik, volumeSuaraKetik);
+                    }
+                    penghitungHurufBunyi++;
+                }
+            }
 
             if (i < totalKarakter)
             {
@@ -546,9 +632,11 @@ public class DialogueManagerLevel1 : MonoBehaviour
             }
         }
 
-        // Pastikan seluruh kalimat terlihat
+        // Pastikan seluruh kalimat terlihat & hentikan suara ketik tepat saat selesai
         activeDialogText.maxVisibleCharacters =
             totalKarakter;
+
+        HentikanSuaraKetik();
 
         isTyping = false;
 
@@ -559,8 +647,17 @@ public class DialogueManagerLevel1 : MonoBehaviour
 
 
     // =========================================
-    // HENTIKAN TYPEWRITER
+    // HENTIKAN TYPEWRITER & SUARA KETIK
     // =========================================
+
+    private void HentikanSuaraKetik()
+    {
+        if (audioSourceKetik != null)
+        {
+            audioSourceKetik.Stop();
+            audioSourceKetik.loop = false;
+        }
+    }
 
     private void HentikanEfekMengetik()
     {
@@ -569,6 +666,8 @@ public class DialogueManagerLevel1 : MonoBehaviour
             StopCoroutine(typingCoroutine);
             typingCoroutine = null;
         }
+
+        HentikanSuaraKetik();
 
         isTyping = false;
     }
@@ -675,12 +774,13 @@ public class DialogueManagerLevel1 : MonoBehaviour
 
 
     // =========================================
-    // ON DISABLE
+    // ON DISABLE & ON DESTROY
     // =========================================
 
     private void OnDisable()
     {
         HentikanEfekMengetik();
+        HentikanSuaraKetik();
 
         if (cutsceneController != null)
         {
@@ -692,5 +792,11 @@ public class DialogueManagerLevel1 : MonoBehaviour
         {
             nextButton.onClick.RemoveListener(NextDialogue);
         }
+    }
+
+    private void OnDestroy()
+    {
+        HentikanEfekMengetik();
+        HentikanSuaraKetik();
     }
 }

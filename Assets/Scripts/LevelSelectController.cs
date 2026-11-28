@@ -50,28 +50,51 @@ public class LevelSelectController : MonoBehaviour
             overlayKunci.SetActive(!terbuka);
     }
 
-    public void OnLevel1() { SceneManager.LoadScene("Level1"); }
+    public void OnLevel1()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Level1_Cutscene");
+    }
 
     public void OnLevel2()
     {
         if (PlayerPrefs.GetInt("LevelTerbuka", 1) >= 2)
-            SceneManager.LoadScene("Level2");
+        {
+            Time.timeScale = 1f;
+            if (Application.CanStreamedLevelBeLoaded("Level2_Cutscene"))
+                SceneManager.LoadScene("Level2_Cutscene");
+            else if (Application.CanStreamedLevelBeLoaded("Level2"))
+                SceneManager.LoadScene("Level2");
+        }
     }
 
     public void OnLevel3()
     {
         if (PlayerPrefs.GetInt("LevelTerbuka", 1) >= 3)
-            SceneManager.LoadScene("Level3");
+        {
+            Time.timeScale = 1f;
+            if (Application.CanStreamedLevelBeLoaded("Level3_Cutscene"))
+                SceneManager.LoadScene("Level3_Cutscene");
+            else if (Application.CanStreamedLevelBeLoaded("Level3"))
+                SceneManager.LoadScene("Level3");
+        }
     }
 
     public void OnLevel4()
     {
         if (PlayerPrefs.GetInt("LevelTerbuka", 1) >= 4)
-            SceneManager.LoadScene("Level4");
+        {
+            Time.timeScale = 1f;
+            if (Application.CanStreamedLevelBeLoaded("Level4_Cutscene"))
+                SceneManager.LoadScene("Level4_Cutscene");
+            else if (Application.CanStreamedLevelBeLoaded("Level4"))
+                SceneManager.LoadScene("Level4");
+        }
     }
 
     public void KembaliKeMenuUtama()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("MenuUtama");
     }
 }

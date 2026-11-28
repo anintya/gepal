@@ -35,7 +35,7 @@ public class GameManager : MonoBehaviour
     public Button tombolReplyWinner;
     public Button tombolHomeWinner;
     public Button tombolLanjutKuis;
-    public string namaSceneKuis = "Level1_Tugas";
+    public string namaSceneKuis = "Level1_Kuis";
     public Image winnerBlurOverlayImage;
     public Sprite spriteWinnerPanel;
     public Sprite spriteTombolReplyWinner;
@@ -58,7 +58,30 @@ public class GameManager : MonoBehaviour
     [Header("--- STATUS GAME ---")]
     public bool gameSelesai = false;
 
+    [Header("Ekspresi Karakter")]
+    [SerializeField] public Image karakterImage;
+    [SerializeField] public SpriteRenderer karakterRenderer;
+    [SerializeField] public Sprite spriteSenyum;
+    [SerializeField] public Sprite spriteHore;
+    [SerializeField] public Sprite spriteNangis;
+    [SerializeField] public Sprite spriteBerfikir;
+    [SerializeField] public float durasiEkspresiReaksi = 1.5f;
+    [SerializeField] public float batasWaktuDiam = 5f;
+
+    [Header("Audio Ekspresi Karakter")]
+    [SerializeField] public AudioSource audioSourceEkspresi;
+    [SerializeField] public AudioClip suaraHore;
+    [SerializeField] public AudioClip suaraNangis;
+    [SerializeField] public AudioClip suaraBerfikir;
+    [SerializeField] [Range(0f, 1f)] public float volumeSuaraEkspresi = 1f;
+
     private Material originalSpriteMaterial;
+    private float timerDiam = 0f;
+    private bool sedangMenyentuhSampah = false;
+    private bool sedangReaksiEkspresi = false;
+    private bool sudahModeBerfikir = false;
+    private Sprite spriteKarakterSaatIni;
+    private Coroutine coroutineEkspresi;
 
     void Awake()
     {
@@ -73,6 +96,11 @@ public class GameManager : MonoBehaviour
         }
 
         InisialisasiKomponenOtomatis();
+
+        if (string.IsNullOrEmpty(namaSceneKuis) || namaSceneKuis.Contains("Tugas"))
+        {
+            namaSceneKuis = "Level1_Kuis";
+        }
     }
 
     void Start()
@@ -103,6 +131,9 @@ public class GameManager : MonoBehaviour
 
         // Daftarkan aksi klik tombol
         PasangListenerTombol();
+
+        // Inisialisasi ekspresi awal karakter pemain (Senyum & reset timer diam)
+        InisialisasiEkspresiKarakter();
     }
 
     void Update()
@@ -113,7 +144,22 @@ public class GameManager : MonoBehaviour
         // 2. SELALU CEK SAMPAH: Begitu semua sampah habis dimasukkan ke tong, langsung panggil MenangGame()
         CekKondisiMenang();
 
-        // 3. Timer berjalan mundur jika aktif, waktu > 0, dan nyawa masih ada
+        // 3. Cek idle karakter pemain (jika 5 detik belum menyentuh sampah, ubah ke ekspresi berpikir & putar suara 1 kali)
+        if (Time.timeScale > 0f && !sedangMenyentuhSampah && !sedangReaksiEkspresi)
+        {
+            timerDiam += Time.deltaTime;
+            if (timerDiam >= batasWaktuDiam && !sudahModeBerfikir)
+            {
+                sudahModeBerfikir = true;
+                if (spriteBerfikir != null)
+                {
+                    UbahSpriteKarakter(spriteBerfikir);
+                }
+                PutarSuaraEkspresi(suaraBerfikir);
+            }
+        }
+
+        // 4. Timer berjalan mundur jika aktif, waktu > 0, dan nyawa masih ada
         if (timerAktif && sisaWaktu > 0 && nyawaSaatIni > 0 && !gameSelesai)
         {
             sisaWaktu -= Time.deltaTime;
@@ -177,7 +223,27 @@ public class GameManager : MonoBehaviour
                 spriteBintangWinner[i] = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Panel/Level 1/Bintang_" + (i + 1) + ".png");
             }
         }
+
+        if (spriteSenyum == null)
+        {
+            spriteSenyum = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player/senyum.png");
+        }
+        if (spriteHore == null)
+        {
+            spriteHore = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player/hore.png");
+        }
+        if (spriteNangis == null)
+        {
+            spriteNangis = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player/menangis.png");
+        }
+        if (spriteBerfikir == null)
+        {
+            spriteBerfikir = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player/berfikir.png");
+        }
 #endif
+
+        // Cari komponen karakter pemain (UI Image atau SpriteRenderer) jika belum dihubungkan di Inspector
+        CariKomponenKarakterOtomatis();
 
         // 1. Cari GameOverPanel jika belum di-assign di Inspector
         if (gameOverPanel == null)
@@ -951,14 +1017,231 @@ public class GameManager : MonoBehaviour
     public void BukaSceneKuis()
     {
         Time.timeScale = 1f;
-        string targetScene = string.IsNullOrEmpty(namaSceneKuis) ? "Level1_Tugas" : namaSceneKuis;
-        SceneManager.LoadScene(targetScene);
+        if (string.IsNullOrEmpty(namaSceneKuis) || namaSceneKuis.Contains("Tugas"))
+        {
+            namaSceneKuis = "Level1_Kuis";
+        }
+        SceneManager.LoadScene(namaSceneKuis);
     }
 
     public void LanjutKeKuis(string sceneKuis)
     {
         Time.timeScale = 1f;
         string targetScene = string.IsNullOrEmpty(sceneKuis) ? namaSceneKuis : sceneKuis;
+        if (string.IsNullOrEmpty(targetScene) || targetScene.Contains("Tugas"))
+        {
+            targetScene = "Level1_Kuis";
+        }
         SceneManager.LoadScene(targetScene);
+    }
+
+    // =====================================================
+    // PENGELOLA EKSPRESI KARAKTER PEMAIN
+    // =====================================================
+
+    private void CariKomponenKarakterOtomatis()
+    {
+        if (karakterImage != null || karakterRenderer != null)
+            return;
+
+        // Prioritaskan objek bernama "Player" yang sedang aktif di scene (UI Image maupun SpriteRenderer)
+        Image[] semuaImage = FindObjectsByType<Image>(FindObjectsInactive.Exclude, FindObjectsSortMode.None);
+        foreach (Image img in semuaImage)
+        {
+            if (img != null && img.gameObject.name == "Player")
+            {
+                karakterImage = img;
+                break;
+            }
+        }
+
+        if (karakterImage == null)
+        {
+            SpriteRenderer[] semuaRenderer = FindObjectsByType<SpriteRenderer>(FindObjectsInactive.Exclude, FindObjectsSortMode.None);
+            foreach (SpriteRenderer sr in semuaRenderer)
+            {
+                if (sr != null && sr.gameObject.name == "Player")
+                {
+                    karakterRenderer = sr;
+                    break;
+                }
+            }
+        }
+    }
+
+    private void InisialisasiEkspresiKarakter()
+    {
+        CariKomponenKarakterOtomatis();
+
+        if (audioSourceEkspresi == null ||
+            (AudioManager.Instance != null && audioSourceEkspresi == AudioManager.Instance.audioSource))
+        {
+            audioSourceEkspresi = GetComponent<AudioSource>();
+            if (audioSourceEkspresi == null ||
+                (AudioManager.Instance != null && audioSourceEkspresi == AudioManager.Instance.audioSource))
+            {
+                audioSourceEkspresi = gameObject.AddComponent<AudioSource>();
+            }
+        }
+
+        if (audioSourceEkspresi != null)
+        {
+            audioSourceEkspresi.playOnAwake = false;
+            audioSourceEkspresi.loop = false;
+        }
+
+        if (spriteSenyum == null)
+        {
+            if (karakterImage != null && karakterImage.sprite != null)
+            {
+                spriteSenyum = karakterImage.sprite;
+            }
+            else if (karakterRenderer != null && karakterRenderer.sprite != null)
+            {
+                spriteSenyum = karakterRenderer.sprite;
+            }
+        }
+
+        timerDiam = 0f;
+        sedangMenyentuhSampah = false;
+        sedangReaksiEkspresi = false;
+        sudahModeBerfikir = false;
+
+        if (spriteSenyum != null)
+        {
+            UbahSpriteKarakter(spriteSenyum);
+        }
+    }
+
+    private void PutarSuaraEkspresi(AudioClip clip)
+    {
+        if (audioSourceEkspresi == null)
+        {
+            audioSourceEkspresi = GetComponent<AudioSource>();
+            if (audioSourceEkspresi == null)
+            {
+                audioSourceEkspresi = gameObject.AddComponent<AudioSource>();
+                audioSourceEkspresi.playOnAwake = false;
+                audioSourceEkspresi.loop = false;
+            }
+        }
+
+        if (audioSourceEkspresi != null && clip != null)
+        {
+            audioSourceEkspresi.Stop();
+            audioSourceEkspresi.clip = clip;
+            audioSourceEkspresi.volume = volumeSuaraEkspresi;
+            audioSourceEkspresi.Play();
+        }
+    }
+
+    private void HentikanSuaraEkspresi()
+    {
+        if (audioSourceEkspresi != null && audioSourceEkspresi.isPlaying)
+        {
+            audioSourceEkspresi.Stop();
+        }
+    }
+
+    private void UbahSpriteKarakter(Sprite spriteBaru)
+    {
+        if (spriteBaru == null)
+            return;
+
+        spriteKarakterSaatIni = spriteBaru;
+
+        if (karakterImage != null)
+        {
+            karakterImage.sprite = spriteBaru;
+            karakterImage.preserveAspect = true;
+        }
+
+        if (karakterRenderer != null)
+        {
+            karakterRenderer.sprite = spriteBaru;
+        }
+    }
+
+    public void TampilkanEkspresiHore()
+    {
+        sudahModeBerfikir = false;
+        PutarSuaraEkspresi(suaraHore);
+        JalankanReaksiEkspresi(spriteHore);
+    }
+
+    public void TampilkanEkspresiNangis()
+    {
+        sudahModeBerfikir = false;
+        PutarSuaraEkspresi(suaraNangis);
+        JalankanReaksiEkspresi(spriteNangis);
+    }
+
+    private void JalankanReaksiEkspresi(Sprite spriteReaksi)
+    {
+        if (spriteReaksi == null)
+            return;
+
+        if (coroutineEkspresi != null)
+        {
+            StopCoroutine(coroutineEkspresi);
+            coroutineEkspresi = null;
+        }
+
+        coroutineEkspresi = StartCoroutine(CoroutineReaksiEkspresi(spriteReaksi));
+    }
+
+    private IEnumerator CoroutineReaksiEkspresi(Sprite spriteReaksi)
+    {
+        sedangReaksiEkspresi = true;
+        sudahModeBerfikir = false;
+        timerDiam = 0f;
+        UbahSpriteKarakter(spriteReaksi);
+
+        yield return new WaitForSeconds(Mathf.Max(0.1f, durasiEkspresiReaksi));
+
+        sedangReaksiEkspresi = false;
+        sudahModeBerfikir = false;
+        timerDiam = 0f;
+
+        if (spriteSenyum != null)
+        {
+            UbahSpriteKarakter(spriteSenyum);
+        }
+
+        coroutineEkspresi = null;
+    }
+
+    public void MulaiSentuhSampah()
+    {
+        sedangMenyentuhSampah = true;
+        sudahModeBerfikir = false;
+        timerDiam = 0f;
+
+        if (!sedangReaksiEkspresi && spriteKarakterSaatIni == spriteBerfikir && spriteSenyum != null)
+        {
+            UbahSpriteKarakter(spriteSenyum);
+        }
+    }
+
+    public void SelesaiSentuhSampah()
+    {
+        sedangMenyentuhSampah = false;
+        sudahModeBerfikir = false;
+        timerDiam = 0f;
+
+        if (!sedangReaksiEkspresi && spriteKarakterSaatIni == spriteBerfikir && spriteSenyum != null)
+        {
+            UbahSpriteKarakter(spriteSenyum);
+        }
+    }
+
+    private void OnDisable()
+    {
+        HentikanSuaraEkspresi();
+    }
+
+    private void OnDestroy()
+    {
+        HentikanSuaraEkspresi();
     }
 }
