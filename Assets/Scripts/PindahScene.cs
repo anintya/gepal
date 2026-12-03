@@ -15,6 +15,17 @@ public class PindahScene : MonoBehaviour
 
 
     // =========================================
+    // PINDAH KE SCENE PILIH KARAKTER
+    // =========================================
+
+    public void KePilihKarakter()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("PilihKarakter");
+    }
+
+
+    // =========================================
     // PINDAH KE SCENE PILIH LEVEL
     // =========================================
 

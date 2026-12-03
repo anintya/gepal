@@ -16,8 +16,14 @@ public class Level1CutsceneController : MonoBehaviour
     [Tooltip("GameObject Player hadap belakang di tengah bawah layar saat kamera zoom in/out")]
     public GameObject playerObject;
 
-    [Tooltip("Sprite Player menghadap ke belakang (ke arah gedung sekolah)")]
+    [Tooltip("Sprite Player Male menghadap ke belakang (ke arah gedung sekolah)")]
     public Sprite spriteHadapBelakang;
+
+    [Tooltip("Sprite Player Male menghadap ke belakang")]
+    public Sprite spriteHadapBelakangMale;
+
+    [Tooltip("Sprite Player Female menghadap ke belakang")]
+    public Sprite spriteHadapBelakangFemale;
 
     [Tooltip("Ukuran Player UI (Width = 600, Height = 800)")]
     public Vector2 ukuranPlayerUI = new Vector2(600f, 800f);
@@ -100,6 +106,7 @@ public class Level1CutsceneController : MonoBehaviour
             panelSistemDialog.SetActive(false);
         }
 
+        MuatSpriteKarakterOtomatis();
         AturPosisiDanSpritePlayer();
         AturKameraTahapAwal();
     }
@@ -128,12 +135,50 @@ public class Level1CutsceneController : MonoBehaviour
         }
     }
 
+    private void MuatSpriteKarakterOtomatis()
+    {
+#if UNITY_EDITOR
+        if (spriteHadapBelakangMale == null)
+        {
+            spriteHadapBelakangMale = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>(
+                "Assets/Sprites/Characters/Player male/hadap belakang.png"
+            );
+        }
+        if (spriteHadapBelakangFemale == null)
+        {
+            spriteHadapBelakangFemale = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>(
+                "Assets/Sprites/Characters/Player female/menghadap belakang.png"
+            );
+        }
+#endif
+        if (spriteHadapBelakangMale == null && spriteHadapBelakang != null)
+        {
+            spriteHadapBelakangMale = spriteHadapBelakang;
+        }
+    }
+
+    private Sprite AmbilSpriteHadapBelakangTerpilih()
+    {
+        if (PilihKarakterController.IsFemaleSelected())
+        {
+            if (spriteHadapBelakangFemale != null)
+                return spriteHadapBelakangFemale;
+        }
+
+        if (spriteHadapBelakangMale != null)
+            return spriteHadapBelakangMale;
+
+        return spriteHadapBelakang;
+    }
+
     /// <summary>
     /// Menampilkan karakter Player hadap belakang di tengah bawah layar (W=600, H=800, setengah badan)
-    /// selama cutscene kamera berjalan.
+    /// selama cutscene kamera berjalan sesuai karakter Male / Female yang dipilih.
     /// </summary>
     public void AturPosisiDanSpritePlayer()
     {
+        Sprite spriteTerpilih = AmbilSpriteHadapBelakangTerpilih();
+
         // Jika playerObject kosong atau menunjuk ke Player di dalam Canvas Karakter (yang disembunyikan),
         // cari Player_HadapBelakang atau buat otomatis pada Canvas utama agar tetap tampil saat cutscene berjalan
         if (playerObject == null || (canvasKarakter != null && playerObject.transform.IsChildOf(canvasKarakter.transform)))
@@ -143,7 +188,7 @@ public class Level1CutsceneController : MonoBehaviour
             {
                 playerObject = existingBackPlayer;
             }
-            else if (spriteHadapBelakang != null)
+            else if (spriteTerpilih != null)
             {
                 Canvas targetCanvas = null;
                 if (panelSistemDialog != null)
@@ -227,10 +272,11 @@ public class Level1CutsceneController : MonoBehaviour
             Image uiImage = playerObject.GetComponent<Image>();
             if (uiImage != null)
             {
-                if (spriteHadapBelakang != null)
+                if (spriteTerpilih != null)
                 {
-                    uiImage.sprite = spriteHadapBelakang;
+                    uiImage.sprite = spriteTerpilih;
                 }
+                uiImage.preserveAspect = true;
                 uiImage.raycastTarget = false;
             }
 
@@ -245,9 +291,9 @@ public class Level1CutsceneController : MonoBehaviour
         SpriteRenderer sr = playerObject.GetComponent<SpriteRenderer>();
         if (sr != null)
         {
-            if (spriteHadapBelakang != null)
+            if (spriteTerpilih != null)
             {
-                sr.sprite = spriteHadapBelakang;
+                sr.sprite = spriteTerpilih;
             }
             sr.flipX = false;
             sr.flipY = false;

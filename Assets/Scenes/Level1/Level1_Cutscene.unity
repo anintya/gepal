@@ -307,7 +307,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 4118439148585483774, guid: 5d18b62f1747ecb44a5a90846a166e37, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -970,7 +970,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 792583870}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d84c912b5e7a483c9160a47f83e12c95, type: 3}
   m_Name: 
@@ -979,6 +979,8 @@ MonoBehaviour:
   panelSistemDialog: {fileID: 1020222474}
   playerObject: {fileID: 300485376}
   spriteHadapBelakang: {fileID: 4118439148585483774, guid: 5d18b62f1747ecb44a5a90846a166e37, type: 3}
+  spriteHadapBelakangMale: {fileID: 4118439148585483774, guid: 5d18b62f1747ecb44a5a90846a166e37, type: 3}
+  spriteHadapBelakangFemale: {fileID: 3542881137194025711, guid: 2aac8d7c7c110974188404c362f995b7, type: 3}
   ukuranPlayerUI: {x: 600, y: 800}
   posisiPlayerUI: {x: 0, y: -140}
   offsetDariBawahLayar: 165
@@ -1768,43 +1770,63 @@ MonoBehaviour:
   gepiImage: {fileID: 696960418}
   ekspresiAwalRaka: {fileID: 21300000, guid: 6e9401304849f61489dde2ac35a0ad07, type: 3}
   ekspresiAwalGepi: {fileID: 7735414953903893923, guid: 8e7f8d14ecb19ed4899c484dbcc5c8a9, type: 3}
+  maleSenyum: {fileID: 21300000, guid: 6e9401304849f61489dde2ac35a0ad07, type: 3}
+  maleBerfikir: {fileID: 21300000, guid: d6c86f453051f4e44a6e0df60552409b, type: 3}
+  maleNangis: {fileID: 21300000, guid: 44837e72f81f038439226ad0d40acc2f, type: 3}
+  maleJempol: {fileID: 1019785943077022636, guid: c62d5dd30e810a04bb5509314e7d7bd5, type: 3}
+  maleHore: {fileID: 21300000, guid: 1592dd8708399374682ad8e619098c48, type: 3}
+  femaleSenyum: {fileID: 4700095144696570016, guid: c531ea32057a8be43bac40af0244c02b, type: 3}
+  femaleBerfikir: {fileID: -8573973357372675969, guid: 54e42a1bed0669b41b16983b42d709eb, type: 3}
+  femaleNangis: {fileID: 6665056487053492498, guid: c3f6dda2dda4ebb4eb6e045bb36b8b1d, type: 3}
+  femaleJempol: {fileID: 1019785943077022636, guid: d54a5199448df9540af977f9ef74aa52, type: 3}
+  femaleHore: {fileID: -6468081172224482710, guid: 9a90bab3cf365bf48af0f847a824e204, type: 3}
+  ukuranDialogFemale: {x: 560, y: 725}
+  posisiDialogFemale: {x: -663.9, y: -235.8}
   nextSceneName: Level1_Materi
   daftarDialog:
   - pembicara: 0
     isiDialog: Pagi yang cerah! Senang sekali bisa belajar di sekolah hari ini.
-    ekspresiRaka: {fileID: -2562284749457044318, guid: 6e9401304849f61489dde2ac35a0ad07, type: 3}
+    ekspresiRaka: {fileID: 21300000, guid: 6e9401304849f61489dde2ac35a0ad07, type: 3}
+    ekspresiFemale: {fileID: 4700095144696570016, guid: c531ea32057a8be43bac40af0244c02b, type: 3}
     ekspresiGepi: {fileID: 7735414953903893923, guid: 8e7f8d14ecb19ed4899c484dbcc5c8a9, type: 3}
   - pembicara: 1
     isiDialog: Halo, Raka! Selamat pagi! Tapi, coba perhatikan halaman sekolah kita!
-    ekspresiRaka: {fileID: -2562284749457044318, guid: 6e9401304849f61489dde2ac35a0ad07, type: 3}
+    ekspresiRaka: {fileID: 21300000, guid: 6e9401304849f61489dde2ac35a0ad07, type: 3}
+    ekspresiFemale: {fileID: 4700095144696570016, guid: c531ea32057a8be43bac40af0244c02b, type: 3}
     ekspresiGepi: {fileID: 7735414953903893923, guid: 8e7f8d14ecb19ed4899c484dbcc5c8a9, type: 3}
   - pembicara: 0
     isiDialog: Eh? Kenapa banyak sekali sampah berserakan di halaman sekolah?
-    ekspresiRaka: {fileID: -8573973357372675969, guid: d6c86f453051f4e44a6e0df60552409b, type: 3}
+    ekspresiRaka: {fileID: 21300000, guid: d6c86f453051f4e44a6e0df60552409b, type: 3}
+    ekspresiFemale: {fileID: -8573973357372675969, guid: 54e42a1bed0669b41b16983b42d709eb, type: 3}
     ekspresiGepi: {fileID: -3538344587573260330, guid: 3a51dbc38519d7b498152efaacb8f84f, type: 3}
   - pembicara: 1
     isiDialog: Sepertinya masih ada yang membuang sampah sembarangan. Lihat, ada
       botol plastik, bungkus makanan, dan sisa makanan.
-    ekspresiRaka: {fileID: -8573973357372675969, guid: d6c86f453051f4e44a6e0df60552409b, type: 3}
+    ekspresiRaka: {fileID: 21300000, guid: d6c86f453051f4e44a6e0df60552409b, type: 3}
+    ekspresiFemale: {fileID: -8573973357372675969, guid: 54e42a1bed0669b41b16983b42d709eb, type: 3}
     ekspresiGepi: {fileID: -126135998478375652, guid: 2afa6ba354e94c54bb886ef5b2725767, type: 3}
   - pembicara: 0
     isiDialog: Sayang sekali, ya. Padahal lingkungan sekolah seharusnya bersih dan
       nyaman untuk belajar.
-    ekspresiRaka: {fileID: 6665056487053492498, guid: 44837e72f81f038439226ad0d40acc2f, type: 3}
+    ekspresiRaka: {fileID: 21300000, guid: 44837e72f81f038439226ad0d40acc2f, type: 3}
+    ekspresiFemale: {fileID: 6665056487053492498, guid: c3f6dda2dda4ebb4eb6e045bb36b8b1d, type: 3}
     ekspresiGepi: {fileID: -126135998478375652, guid: 2afa6ba354e94c54bb886ef5b2725767, type: 3}
   - pembicara: 1
     isiDialog: Benar! Sampah yang dibuang sembarangan dapat mencemari lingkungan.
       Jika dibiarkan menumpuk, halaman sekolah bisa menjadi kotor dan bau.
-    ekspresiRaka: {fileID: 6665056487053492498, guid: 44837e72f81f038439226ad0d40acc2f, type: 3}
+    ekspresiRaka: {fileID: 21300000, guid: 44837e72f81f038439226ad0d40acc2f, type: 3}
+    ekspresiFemale: {fileID: 6665056487053492498, guid: c3f6dda2dda4ebb4eb6e045bb36b8b1d, type: 3}
     ekspresiGepi: {fileID: -3538344587573260330, guid: 3a51dbc38519d7b498152efaacb8f84f, type: 3}
   - pembicara: 0
     isiDialog: Kalau begitu, ayo kita bantu membersihkan halaman sekolah!
     ekspresiRaka: {fileID: 1019785943077022636, guid: c62d5dd30e810a04bb5509314e7d7bd5, type: 3}
+    ekspresiFemale: {fileID: 1019785943077022636, guid: d54a5199448df9540af977f9ef74aa52, type: 3}
     ekspresiGepi: {fileID: -3538344587573260330, guid: 3a51dbc38519d7b498152efaacb8f84f, type: 3}
   - pembicara: 1
     isiDialog: Setuju, Raka! Sebelum mulai, kita pelajari dulu cara membedakan sampah
       organik dan anorganik. Yuk, ikuti aku!
     ekspresiRaka: {fileID: 1019785943077022636, guid: c62d5dd30e810a04bb5509314e7d7bd5, type: 3}
+    ekspresiFemale: {fileID: 1019785943077022636, guid: d54a5199448df9540af977f9ef74aa52, type: 3}
     ekspresiGepi: {fileID: -3194729717624918871, guid: 723f58fe54acc9046a99035baef4d1d3, type: 3}
 --- !u!114 &1309105426
 MonoBehaviour:
@@ -1818,16 +1840,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d84c912b5e7a483c9160a47f83e12c95, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  canvasKarakter: {fileID: 0}
-  panelSistemDialog: {fileID: 0}
-  playerObject: {fileID: 0}
-  spriteHadapBelakang: {fileID: 0}
+  canvasKarakter: {fileID: 559663130}
+  panelSistemDialog: {fileID: 1020222474}
+  playerObject: {fileID: 300485376}
+  spriteHadapBelakang: {fileID: 4118439148585483774, guid: 5d18b62f1747ecb44a5a90846a166e37, type: 3}
+  spriteHadapBelakangMale: {fileID: 4118439148585483774, guid: 5d18b62f1747ecb44a5a90846a166e37, type: 3}
+  spriteHadapBelakangFemale: {fileID: 3542881137194025711, guid: 2aac8d7c7c110974188404c362f995b7, type: 3}
   ukuranPlayerUI: {x: 600, y: 800}
   posisiPlayerUI: {x: 0, y: -140}
   offsetDariBawahLayar: 165
   posisiPlayerCutscene: {x: 0, y: -3.2, z: 0}
   skalaPlayerCutscene: {x: 0.606, y: 0.606, z: 1}
-  cutsceneCamera: {fileID: 0}
+  cutsceneCamera: {fileID: 792583872}
   posisiKameraWide: {x: 0, y: 0, z: -10}
   ukuranKameraWide: 5
   posisiKameraZoomIn: {x: 0, y: -1.25, z: -10}

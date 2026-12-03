@@ -31,8 +31,11 @@ public class DialogLineLevel1
     [TextArea(2, 5)]
     public string isiDialog;
 
-    [Header("Ekspresi Raka")]
+    [Header("Ekspresi Raka / Male")]
     public Sprite ekspresiRaka;
+
+    [Header("Ekspresi Karakter Female")]
+    public Sprite ekspresiFemale;
 
     [Header("Ekspresi Gepi")]
     public Sprite ekspresiGepi;
@@ -140,6 +143,21 @@ public class DialogueManagerLevel1 : MonoBehaviour
     [SerializeField]
     private Sprite ekspresiAwalGepi;
 
+    [Header("8B. Set Ekspresi Karakter Male & Female")]
+    [SerializeField] private Sprite maleSenyum;
+    [SerializeField] private Sprite maleBerfikir;
+    [SerializeField] private Sprite maleNangis;
+    [SerializeField] private Sprite maleJempol;
+    [SerializeField] private Sprite maleHore;
+
+    [SerializeField] private Sprite femaleSenyum;
+    [SerializeField] private Sprite femaleBerfikir;
+    [SerializeField] private Sprite femaleNangis;
+    [SerializeField] private Sprite femaleJempol;
+    [SerializeField] private Sprite femaleHore;
+    [SerializeField] private Vector2 ukuranDialogFemale = new Vector2(560f, 725f);
+    [SerializeField] private Vector2 posisiDialogFemale = new Vector2(-663.9f, -235.8f);
+
 
     [Header("9. Scene Materi")]
     [SerializeField]
@@ -165,6 +183,9 @@ public class DialogueManagerLevel1 : MonoBehaviour
     private TMP_Text activeDialogText;
 
     private Coroutine typingCoroutine;
+    private bool rectDialogMaleTersimpan = false;
+    private Vector2 ukuranDialogMaleAwal;
+    private Vector2 posisiDialogMaleAwal;
 
 
     // =========================================
@@ -227,7 +248,108 @@ public class DialogueManagerLevel1 : MonoBehaviour
             audioSourceKetik.playOnAwake = false;
         }
 
+        MuatSetEkspresiKarakterOtomatis();
+        SesuaikanUkuranKarakterDialog();
         RapikanTataLetakTeksDialog();
+    }
+
+    private void SesuaikanUkuranKarakterDialog()
+    {
+        if (rakaImage == null || rakaImage.rectTransform == null)
+            return;
+
+        RectTransform rt = rakaImage.rectTransform;
+        if (!rectDialogMaleTersimpan)
+        {
+            ukuranDialogMaleAwal = rt.sizeDelta;
+            posisiDialogMaleAwal = rt.anchoredPosition;
+            rectDialogMaleTersimpan = true;
+        }
+
+        if (PilihKarakterController.IsFemaleSelected())
+        {
+            if (ukuranDialogFemale.x > 0f && ukuranDialogFemale.y > 0f)
+            {
+                rt.sizeDelta = ukuranDialogFemale;
+            }
+            rt.anchoredPosition = posisiDialogFemale;
+        }
+        else if (rectDialogMaleTersimpan)
+        {
+            rt.sizeDelta = ukuranDialogMaleAwal;
+            rt.anchoredPosition = posisiDialogMaleAwal;
+        }
+    }
+
+    private void MuatSetEkspresiKarakterOtomatis()
+    {
+#if UNITY_EDITOR
+        if (maleSenyum == null)
+            maleSenyum = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player male/senyum.png");
+        if (maleBerfikir == null)
+            maleBerfikir = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player male/berfikir.png");
+        if (maleNangis == null)
+            maleNangis = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player male/nangis.png");
+        if (maleJempol == null)
+            maleJempol = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player male/jempol.png");
+        if (maleHore == null)
+            maleHore = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player male/hore.png");
+
+        if (femaleSenyum == null)
+            femaleSenyum = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player female/melambaikan tangan.png");
+        if (femaleBerfikir == null)
+            femaleBerfikir = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player female/berfikir.png");
+        if (femaleNangis == null)
+            femaleNangis = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player female/menangis.png");
+        if (femaleJempol == null)
+            femaleJempol = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player female/jempol.png");
+        if (femaleHore == null)
+            femaleHore = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player female/hore.png");
+#endif
+    }
+
+    private Sprite AmbilEkspresiAwalPemain()
+    {
+        if (PilihKarakterController.IsFemaleSelected())
+        {
+            return femaleSenyum != null ? femaleSenyum : ekspresiAwalRaka;
+        }
+
+        return maleSenyum != null ? maleSenyum : ekspresiAwalRaka;
+    }
+
+    private Sprite AmbilEkspresiDialogPemain(DialogLineLevel1 data)
+    {
+        if (data == null)
+            return AmbilEkspresiAwalPemain();
+
+        if (PilihKarakterController.IsFemaleSelected())
+        {
+            if (data.ekspresiFemale != null)
+                return data.ekspresiFemale;
+
+            if (data.ekspresiRaka != null)
+            {
+                if (data.ekspresiRaka == maleBerfikir && femaleBerfikir != null) return femaleBerfikir;
+                if (data.ekspresiRaka == maleNangis && femaleNangis != null) return femaleNangis;
+                if (data.ekspresiRaka == maleJempol && femaleJempol != null) return femaleJempol;
+                if (data.ekspresiRaka == maleHore && femaleHore != null) return femaleHore;
+                if ((data.ekspresiRaka == maleSenyum || data.ekspresiRaka == ekspresiAwalRaka) && femaleSenyum != null) return femaleSenyum;
+
+                string namaSprite = data.ekspresiRaka.name.ToLowerInvariant();
+                if (namaSprite.Contains("berfikir") && femaleBerfikir != null) return femaleBerfikir;
+                if ((namaSprite.Contains("nangis") || namaSprite.Contains("menangis")) && femaleNangis != null) return femaleNangis;
+                if (namaSprite.Contains("jempol") && femaleJempol != null) return femaleJempol;
+                if (namaSprite.Contains("hore") && femaleHore != null) return femaleHore;
+            }
+
+            return femaleSenyum != null ? femaleSenyum : data.ekspresiRaka;
+        }
+
+        if (data.ekspresiRaka != null)
+            return data.ekspresiRaka;
+
+        return maleSenyum != null ? maleSenyum : ekspresiAwalRaka;
     }
 
 
@@ -317,6 +439,14 @@ public class DialogueManagerLevel1 : MonoBehaviour
         if (gepiDialogText != null)
             gepiDialogText.text = "";
 
+        SesuaikanUkuranKarakterDialog();
+        Sprite spriteAwalPemain = AmbilEkspresiAwalPemain();
+        if (rakaImage != null && spriteAwalPemain != null)
+        {
+            rakaImage.sprite = spriteAwalPemain;
+            rakaImage.preserveAspect = true;
+        }
+
         PeriksaReferensi();
     }
 
@@ -390,8 +520,13 @@ public class DialogueManagerLevel1 : MonoBehaviour
             nextButton.interactable = true;
         }
 
-        if (rakaImage != null && ekspresiAwalRaka != null)
-            rakaImage.sprite = ekspresiAwalRaka;
+        SesuaikanUkuranKarakterDialog();
+        Sprite spriteAwalPemain = AmbilEkspresiAwalPemain();
+        if (rakaImage != null && spriteAwalPemain != null)
+        {
+            rakaImage.sprite = spriteAwalPemain;
+            rakaImage.preserveAspect = true;
+        }
 
         if (gepiImage != null && ekspresiAwalGepi != null)
             gepiImage.sprite = ekspresiAwalGepi;
@@ -454,8 +589,12 @@ public class DialogueManagerLevel1 : MonoBehaviour
         // EKSPRESI KARAKTER
         // -------------------------------------
 
-        if (rakaImage != null && data.ekspresiRaka != null)
-            rakaImage.sprite = data.ekspresiRaka;
+        Sprite ekspresiPemain = AmbilEkspresiDialogPemain(data);
+        if (rakaImage != null && ekspresiPemain != null)
+        {
+            rakaImage.sprite = ekspresiPemain;
+            rakaImage.preserveAspect = true;
+        }
 
         if (gepiImage != null && data.ekspresiGepi != null)
             gepiImage.sprite = data.ekspresiGepi;

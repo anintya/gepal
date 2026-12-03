@@ -58,13 +58,22 @@ public class GameManager : MonoBehaviour
     [Header("--- STATUS GAME ---")]
     public bool gameSelesai = false;
 
-    [Header("Ekspresi Karakter")]
+    [Header("Ekspresi Karakter (Male)")]
     [SerializeField] public Image karakterImage;
     [SerializeField] public SpriteRenderer karakterRenderer;
     [SerializeField] public Sprite spriteSenyum;
     [SerializeField] public Sprite spriteHore;
     [SerializeField] public Sprite spriteNangis;
     [SerializeField] public Sprite spriteBerfikir;
+
+    [Header("Ekspresi Karakter (Female)")]
+    [SerializeField] public Sprite spriteSenyumFemale;
+    [SerializeField] public Sprite spriteHoreFemale;
+    [SerializeField] public Sprite spriteNangisFemale;
+    [SerializeField] public Sprite spriteBerfikirFemale;
+    [SerializeField] public Vector2 ukuranKarakterUIFemale = new Vector2(420f, 535f);
+    [SerializeField] public Vector2 posisiKarakterUIFemale = new Vector2(6f, 10f);
+
     [SerializeField] public float durasiEkspresiReaksi = 1.5f;
     [SerializeField] public float batasWaktuDiam = 5f;
 
@@ -82,6 +91,14 @@ public class GameManager : MonoBehaviour
     private bool sudahModeBerfikir = false;
     private Sprite spriteKarakterSaatIni;
     private Coroutine coroutineEkspresi;
+    private bool cacheMaleTersimpan = false;
+    private Sprite spriteSenyumMaleAwal;
+    private Sprite spriteHoreMaleAwal;
+    private Sprite spriteNangisMaleAwal;
+    private Sprite spriteBerfikirMaleAwal;
+    private bool cacheRectKarakterTersimpan = false;
+    private Vector2 ukuranKarakterMaleAwal;
+    private Vector2 posisiKarakterMaleAwal;
 
     void Awake()
     {
@@ -226,24 +243,42 @@ public class GameManager : MonoBehaviour
 
         if (spriteSenyum == null)
         {
-            spriteSenyum = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player/senyum.png");
+            spriteSenyum = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player male/senyum.png");
         }
         if (spriteHore == null)
         {
-            spriteHore = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player/hore.png");
+            spriteHore = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player male/hore.png");
         }
         if (spriteNangis == null)
         {
-            spriteNangis = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player/menangis.png");
+            spriteNangis = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player male/nangis.png");
         }
         if (spriteBerfikir == null)
         {
-            spriteBerfikir = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player/berfikir.png");
+            spriteBerfikir = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player male/berfikir.png");
+        }
+
+        if (spriteSenyumFemale == null)
+        {
+            spriteSenyumFemale = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player female/melambaikan tangan.png");
+        }
+        if (spriteHoreFemale == null)
+        {
+            spriteHoreFemale = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player female/hore.png");
+        }
+        if (spriteNangisFemale == null)
+        {
+            spriteNangisFemale = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player female/menangis.png");
+        }
+        if (spriteBerfikirFemale == null)
+        {
+            spriteBerfikirFemale = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Characters/Player female/berfikir.png");
         }
 #endif
 
         // Cari komponen karakter pemain (UI Image atau SpriteRenderer) jika belum dihubungkan di Inspector
         CariKomponenKarakterOtomatis();
+        TerapkanSpriteKarakterTerpilih();
 
         // 1. Cari GameOverPanel jika belum di-assign di Inspector
         if (gameOverPanel == null)
@@ -1069,9 +1104,68 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    private void TerapkanSpriteKarakterTerpilih()
+    {
+        if (!cacheMaleTersimpan)
+        {
+            spriteSenyumMaleAwal = spriteSenyum;
+            spriteHoreMaleAwal = spriteHore;
+            spriteNangisMaleAwal = spriteNangis;
+            spriteBerfikirMaleAwal = spriteBerfikir;
+            cacheMaleTersimpan = true;
+        }
+
+        if (!cacheRectKarakterTersimpan && karakterImage != null)
+        {
+            RectTransform rt = karakterImage.rectTransform;
+            if (rt != null)
+            {
+                ukuranKarakterMaleAwal = rt.sizeDelta;
+                posisiKarakterMaleAwal = rt.anchoredPosition;
+                cacheRectKarakterTersimpan = true;
+            }
+        }
+
+        if (PilihKarakterController.IsFemaleSelected())
+        {
+            if (spriteSenyumFemale != null) spriteSenyum = spriteSenyumFemale;
+            if (spriteHoreFemale != null) spriteHore = spriteHoreFemale;
+            if (spriteNangisFemale != null) spriteNangis = spriteNangisFemale;
+            if (spriteBerfikirFemale != null) spriteBerfikir = spriteBerfikirFemale;
+
+            if (karakterImage != null && karakterImage.rectTransform != null)
+            {
+                if (ukuranKarakterUIFemale.x > 0f && ukuranKarakterUIFemale.y > 0f)
+                {
+                    karakterImage.rectTransform.sizeDelta = ukuranKarakterUIFemale;
+                }
+                karakterImage.rectTransform.anchoredPosition = posisiKarakterUIFemale;
+            }
+        }
+        else
+        {
+            if (spriteSenyumMaleAwal != null) spriteSenyum = spriteSenyumMaleAwal;
+            if (spriteHoreMaleAwal != null) spriteHore = spriteHoreMaleAwal;
+            if (spriteNangisMaleAwal != null) spriteNangis = spriteNangisMaleAwal;
+            if (spriteBerfikirMaleAwal != null) spriteBerfikir = spriteBerfikirMaleAwal;
+
+            if (cacheRectKarakterTersimpan && karakterImage != null && karakterImage.rectTransform != null)
+            {
+                karakterImage.rectTransform.sizeDelta = ukuranKarakterMaleAwal;
+                karakterImage.rectTransform.anchoredPosition = posisiKarakterMaleAwal;
+            }
+        }
+
+        if (spriteSenyum != null)
+        {
+            UbahSpriteKarakter(spriteSenyum);
+        }
+    }
+
     private void InisialisasiEkspresiKarakter()
     {
         CariKomponenKarakterOtomatis();
+        TerapkanSpriteKarakterTerpilih();
 
         if (audioSourceEkspresi == null ||
             (AudioManager.Instance != null && audioSourceEkspresi == AudioManager.Instance.audioSource))
