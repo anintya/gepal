@@ -114,9 +114,18 @@ public class GameManager : MonoBehaviour
 
         InisialisasiKomponenOtomatis();
 
+        int levelSceneAktif = LevelSelectController.DeteksiNomorLevelDariNamaScene(SceneManager.GetActiveScene().name);
         if (string.IsNullOrEmpty(namaSceneKuis) || namaSceneKuis.Contains("Tugas"))
         {
-            namaSceneKuis = "Level1_Kuis";
+            namaSceneKuis = levelSceneAktif >= 1 ? ("Level" + levelSceneAktif + "_Kuis") : "Level1_Kuis";
+        }
+        else if (levelSceneAktif >= 2 && namaSceneKuis == "Level1_Kuis")
+        {
+            string kandidatKuis = "Level" + levelSceneAktif + "_Kuis";
+            if (Application.CanStreamedLevelBeLoaded(kandidatKuis))
+            {
+                namaSceneKuis = kandidatKuis;
+            }
         }
     }
 
@@ -831,6 +840,20 @@ public class GameManager : MonoBehaviour
 
         UpdateWinnerUI();
 
+        // Jika level ini tidak memiliki scene Kuis di Build Settings, buka level selanjutnya saat gameplay menang
+        int nomorLevelAktif = LevelSelectController.DeteksiNomorLevelDariNamaScene(SceneManager.GetActiveScene().name);
+        if (nomorLevelAktif >= 1)
+        {
+            // Simpan perolehan bintang terbaik level ini agar tampil di kartu level pada scene PilihLevel
+            LevelSelectController.SimpanBintangLevel(nomorLevelAktif, HitungJumlahBintang(skor));
+
+            string sceneKuisTarget = !string.IsNullOrEmpty(namaSceneKuis) ? namaSceneKuis : ("Level" + nomorLevelAktif + "_Kuis");
+            if (!Application.CanStreamedLevelBeLoaded(sceneKuisTarget))
+            {
+                LevelSelectController.SelesaikanLevel(nomorLevelAktif);
+            }
+        }
+
         Debug.Log("Misi Selesai! Skor: " + skor + " | Sisa Waktu: " + FormatWaktu(sisaWaktu) + ". Menampilkan WinnerPanel.");
 
         // Nonaktifkan interaksi pada sampah yang tersisa (jika dipicu saat waktu habis)
@@ -1052,9 +1075,18 @@ public class GameManager : MonoBehaviour
     public void BukaSceneKuis()
     {
         Time.timeScale = 1f;
+        int levelSceneAktif = LevelSelectController.DeteksiNomorLevelDariNamaScene(SceneManager.GetActiveScene().name);
         if (string.IsNullOrEmpty(namaSceneKuis) || namaSceneKuis.Contains("Tugas"))
         {
-            namaSceneKuis = "Level1_Kuis";
+            namaSceneKuis = levelSceneAktif >= 1 ? ("Level" + levelSceneAktif + "_Kuis") : "Level1_Kuis";
+        }
+        else if (levelSceneAktif >= 2 && namaSceneKuis == "Level1_Kuis")
+        {
+            string kandidatKuis = "Level" + levelSceneAktif + "_Kuis";
+            if (Application.CanStreamedLevelBeLoaded(kandidatKuis))
+            {
+                namaSceneKuis = kandidatKuis;
+            }
         }
         SceneManager.LoadScene(namaSceneKuis);
     }

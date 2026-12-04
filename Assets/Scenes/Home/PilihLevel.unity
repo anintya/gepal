@@ -152,10 +152,10 @@ RectTransform:
   - {fileID: 498921782}
   m_Father: {fileID: 2008173583}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -2.6309, y: -1.3154}
-  m_SizeDelta: {x: 281.5263, y: 268.3721}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &102700643
 MonoBehaviour:
@@ -170,14 +170,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 0.5882353}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.58}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -5889749906266933800, guid: 5b1b01d0b795ef842aa0431f6c829ef9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -495,7 +495,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1528935613}
         m_TargetAssemblyTypeName: PindahScene, Assembly-CSharp
-        m_MethodName: KembaliKeMenuUtama
+        m_MethodName: KeInputNama
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -709,10 +709,10 @@ RectTransform:
   - {fileID: 1566812705}
   m_Father: {fileID: 1674288464}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -6.5769, y: 1.3154}
-  m_SizeDelta: {x: 276.2646, y: 265.7413}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &445843377
 MonoBehaviour:
@@ -727,14 +727,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 0.5882353}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.58}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -8971143343992950655, guid: 85b795219f6693c499e44553bcb1dde5, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -935,10 +935,10 @@ RectTransform:
   - {fileID: 2113681425}
   m_Father: {fileID: 443291310}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1.3155, y: -1.3154}
-  m_SizeDelta: {x: 284.157, y: 271.0029}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &794891300
 MonoBehaviour:
@@ -953,14 +953,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 0.5882353}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.58}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 1674471638052613610, guid: 26bad4abf5ccb284fa0fa62e1d555e00, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1042,6 +1042,16 @@ MonoBehaviour:
   gembok2: {fileID: 445843375}
   gembok3: {fileID: 102700641}
   gembok4: {fileID: 794891298}
+  warnaOverlayTerkunci: {r: 0, g: 0, b: 0, a: 0.58}
+  buttonBack: {fileID: 165915840}
+  namaSceneKembali: InputNama
+  spriteBintang: {fileID: 1647022948549944401, guid: c1a1b2c3d4e54f608111222233334441, type: 3}
+  warnaBintangDiperoleh: {r: 1, g: 0.84, b: 0, a: 1}
+  posisiSlotBintang:
+  - {x: -68.5, y: -149.8}
+  - {x: 2.7, y: -149.8}
+  - {x: 74, y: -149.8}
+  ukuranBintang: {x: 52, y: 50}
 --- !u!1 &1531203867
 GameObject:
   m_ObjectHideFlags: 0
@@ -1124,18 +1134,6 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1528935613}
-        m_TargetAssemblyTypeName: PindahScene, Assembly-CSharp
-        m_MethodName: KeLevel1Cutscene
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
       - m_Target: {fileID: 1528935615}
         m_TargetAssemblyTypeName: LevelSelectController, Assembly-CSharp
         m_MethodName: OnLevel1

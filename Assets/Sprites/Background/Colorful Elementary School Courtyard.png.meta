@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: b7077f0c50d3e6549bfec229da30d91f
+guid: ffc0965dc575498488aae31cacc83daa
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7664239672461357790
-    second: level3 1_0
+      213: 6741079294969441076
+    second: Colorful Elementary School Courtyard_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: level3 1_0
+      name: Colorful Elementary School Courtyard_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1526
-        height: 2585
+        width: 1672
+        height: 941
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ed2f38e0069dc5a60800000000000000
-      internalID: 7664239672461357790
+      spriteID: 43be46b27ef1d8d50800000000000000
+      internalID: 6741079294969441076
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      level3 1_0: 7664239672461357790
+      Colorful Elementary School Courtyard_0: 6741079294969441076
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

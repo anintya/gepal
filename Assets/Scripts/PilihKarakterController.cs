@@ -34,8 +34,10 @@ public class PilihKarakterController : MonoBehaviour
     public Color warnaSaatDipilih = Color.white;
     public Color warnaTidakDipilih = new Color(0.65f, 0.65f, 0.65f, 0.92f);
 
-    [Header("4. Navigasi Scene Selanjutnya")]
+    [Header("4. Navigasi Scene")]
+    public Button buttonBack;
     public string namaSceneSelanjutnya = "InputNama";
+    public string namaSceneKembali = "MenuUtama";
 
     private JenisKarakterPemain karakterDipilih = JenisKarakterPemain.BelumDipilih;
     private Image imageMale;
@@ -105,6 +107,20 @@ public class PilihKarakterController : MonoBehaviour
             if (objBtn2 != null)
             {
                 buttonPilih2 = objBtn2.GetComponent<Button>();
+            }
+        }
+
+        if (buttonBack == null)
+        {
+            GameObject objBack = GameObject.Find("bottonback");
+            if (objBack == null)
+            {
+                objBack = GameObject.Find("buttonback");
+            }
+
+            if (objBack != null)
+            {
+                buttonBack = objBack.GetComponent<Button>();
             }
         }
     }
@@ -209,8 +225,14 @@ public class PilihKarakterController : MonoBehaviour
 
         if (buttonPilih2 != null)
         {
-            buttonPilih2.onClick.RemoveListener(KonfirmasiPilihan);
+            buttonPilih2.onClick = new Button.ButtonClickedEvent();
             buttonPilih2.onClick.AddListener(KonfirmasiPilihan);
+        }
+
+        if (buttonBack != null)
+        {
+            buttonBack.onClick = new Button.ButtonClickedEvent();
+            buttonBack.onClick.AddListener(KembaliKeMenuUtama);
         }
     }
 
@@ -298,6 +320,15 @@ public class PilihKarakterController : MonoBehaviour
         if (!string.IsNullOrEmpty(namaSceneSelanjutnya))
         {
             SceneManager.LoadScene(namaSceneSelanjutnya);
+        }
+    }
+
+    public void KembaliKeMenuUtama()
+    {
+        Time.timeScale = 1f;
+        if (!string.IsNullOrEmpty(namaSceneKembali))
+        {
+            SceneManager.LoadScene(namaSceneKembali);
         }
     }
 }

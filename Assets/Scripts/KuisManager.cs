@@ -68,6 +68,9 @@ public class KuisManager : MonoBehaviour
     [SerializeField] public Button btnUlangiKalah;
     [SerializeField] public string namaSceneLevelBerikutnya = "Level2_Materi";
 
+    [Header("Progress Level (0 = Otomatis dari Nama Scene)")]
+    [SerializeField] public int nomorLevel = 0;
+
     [Header("Sprite Skor")]
     [SerializeField] public Sprite spriteSkor0;
     [SerializeField] public Sprite spriteSkor20;
@@ -1249,7 +1252,8 @@ public class KuisManager : MonoBehaviour
         jumlahBenar = Mathf.Clamp(skorSaatIni / Mathf.Max(1, poinPerSoal), 0, totalSoal);
         int jumlahSalah = Mathf.Clamp(totalSoal - jumlahBenar, 0, totalSoal);
 
-        PlayerPrefs.SetInt("SkorKuisLevel1", skorSaatIni);
+        int levelAktif = DapatkanNomorLevelAktif();
+        PlayerPrefs.SetInt("SkorKuisLevel" + levelAktif, skorSaatIni);
         PlayerPrefs.Save();
 
         Debug.Log("Kuis Selesai! Benar: " + jumlahBenar + "/5 | Salah: " + jumlahSalah + "/5 | Skor: " + skorSaatIni);
@@ -1289,6 +1293,9 @@ public class KuisManager : MonoBehaviour
         // Aturan kelulusan berbasis SKOR: Lulus jika skor >= 80 (skor 80 atau 100)
         if (skorSaatIni >= 80)
         {
+            // Buka level selanjutnya karena pemain telah lulus menyelesaikan level ini
+            LevelSelectController.SelesaikanLevel(DapatkanNomorLevelAktif());
+
             if (suaraMenang != null)
             {
                 PutarSuaraKuis(suaraMenang);
@@ -1452,18 +1459,43 @@ public class KuisManager : MonoBehaviour
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
+    private int DapatkanNomorLevelAktif()
+    {
+        if (nomorLevel >= 1)
+        {
+            return nomorLevel;
+        }
+
+        int terdeteksi = LevelSelectController.DeteksiNomorLevelDariNamaScene(SceneManager.GetActiveScene().name);
+        return terdeteksi >= 1 ? terdeteksi : 1;
+    }
+
     public void LanjutLevel()
     {
         Time.timeScale = 1f;
+
+        int levelAktif = DapatkanNomorLevelAktif();
+        LevelSelectController.SelesaikanLevel(levelAktif);
+
+        int levelSelanjutnya = levelAktif + 1;
+        string sceneCutsceneBerikutnya = "Level" + levelSelanjutnya + "_Cutscene";
+
+        if (Application.CanStreamedLevelBeLoaded(sceneCutsceneBerikutnya))
+        {
+            SceneManager.LoadScene(sceneCutsceneBerikutnya);
+            return;
+        }
+
+        int levelPadaTarget = LevelSelectController.DeteksiNomorLevelDariNamaScene(namaSceneLevelBerikutnya);
         if (!string.IsNullOrWhiteSpace(namaSceneLevelBerikutnya) &&
+            levelPadaTarget > levelAktif &&
             Application.CanStreamedLevelBeLoaded(namaSceneLevelBerikutnya))
         {
             SceneManager.LoadScene(namaSceneLevelBerikutnya);
+            return;
         }
-        else
-        {
-            SceneManager.LoadScene("PilihLevel");
-        }
+
+        SceneManager.LoadScene("PilihLevel");
     }
 
     // =====================================================

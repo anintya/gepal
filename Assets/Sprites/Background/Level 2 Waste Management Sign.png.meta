@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 737b7ce3c54e71847b0128f5c05d3b45
+guid: 38498773f8257b74a90974bfdd2ddce3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6725567834007667032
-    second: level1 1_0
+      213: 7584675418072606672
+    second: Level 2 Waste Management Sign_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: level1 1_0
+      name: Level 2 Waste Management Sign_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1580
-        height: 2574
+        width: 1672
+        height: 941
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8aefd2540bbf9a2a0800000000000000
-      internalID: -6725567834007667032
+      spriteID: 0d7eade7b1e224960800000000000000
+      internalID: 7584675418072606672
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      level1 1_0: -6725567834007667032
+      Level 2 Waste Management Sign_0: 7584675418072606672
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
