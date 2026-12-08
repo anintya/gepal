@@ -99,6 +99,7 @@ public class GameManager : MonoBehaviour
     private bool cacheRectKarakterTersimpan = false;
     private Vector2 ukuranKarakterMaleAwal;
     private Vector2 posisiKarakterMaleAwal;
+    private bool adaSampahDiAwalScene = false;
 
     void Awake()
     {
@@ -134,6 +135,7 @@ public class GameManager : MonoBehaviour
         Time.timeScale = 1f;
         nyawaSaatIni = nyawaMaksimal;
         gameSelesai = false;
+        adaSampahDiAwalScene = FindObjectsByType<DragDropWaste>(FindObjectsSortMode.None).Length > 0;
 
         UpdateUI();
         UpdateTampilanHati();
@@ -667,6 +669,9 @@ public class GameManager : MonoBehaviour
 
     void CekKondisiMenang()
     {
+        // Hanya jalankan pengecekan habisnya sampah pada scene yang memang memiliki objek sampah sejak awal (seperti Level 1)
+        if (!adaSampahDiAwalScene) return;
+
         DragDropWaste[] sisaSampah = FindObjectsByType<DragDropWaste>(FindObjectsSortMode.None);
 
         if (sisaSampah.Length <= 0 && !gameSelesai && nyawaSaatIni > 0)

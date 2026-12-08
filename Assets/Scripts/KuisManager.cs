@@ -59,6 +59,8 @@ public class KuisManager : MonoBehaviour
     [Header("Panel Hasil Kuis")]
     [SerializeField] public GameObject panelMenang;
     [SerializeField] public GameObject panelKalah;
+    [SerializeField] public Sprite spritePapanMenang;
+    [SerializeField] public Sprite spritePapanKalah;
     [SerializeField] public Image imgIsiSkorMenang;
     [SerializeField] public Image imgIsiBenarMenang;
     [SerializeField] public Image imgIsiSkorKalah;
@@ -746,6 +748,13 @@ public class KuisManager : MonoBehaviour
     private void PastikanReferensiPanelHasil(bool tampilkanLogError)
     {
 #if UNITY_EDITOR
+        if (spritePapanMenang == null)
+            spritePapanMenang = MuatSpriteTerbesarDiPath("Assets/Sprites/Panel/Level 1/Menang! Hore, Kamu Lulus!.png");
+        if (spritePapanKalah == null)
+            spritePapanKalah = MuatSpriteTerbesarDiPath("Assets/Sprites/Panel/Level 1/Colorful KALAH! Game Dialog.png");
+
+        if (spriteSkor0 == null)
+            spriteSkor0 = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Panel/Level 1/0.png");
         if (spriteSkor20 == null)
             spriteSkor20 = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Panel/Level 1/20.png");
         if (spriteSkor40 == null)
@@ -757,6 +766,8 @@ public class KuisManager : MonoBehaviour
         if (spriteSkor100 == null)
             spriteSkor100 = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Panel/Level 1/100.png");
 
+        if (spritePecahan0_5 == null)
+            spritePecahan0_5 = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Panel/Level 1/05.png");
         if (spritePecahan1_5 == null)
             spritePecahan1_5 = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Panel/Level 1/15.png");
         if (spritePecahan2_5 == null)
@@ -794,6 +805,7 @@ public class KuisManager : MonoBehaviour
 
         if (panelMenang != null)
         {
+            PerbaikiTampilanPanelDanPapan(panelMenang, "PapanMenang", spritePapanMenang, new Vector2(455f, 360f));
             Transform papanMenang = panelMenang.transform.Find("PapanMenang");
             Transform rootCariMenang = (papanMenang != null) ? papanMenang : panelMenang.transform;
 
@@ -852,6 +864,7 @@ public class KuisManager : MonoBehaviour
 
         if (panelKalah != null)
         {
+            PerbaikiTampilanPanelDanPapan(panelKalah, "PapanKalah", spritePapanKalah, new Vector2(472f, 368f));
             Transform papanKalah = panelKalah.transform.Find("PapanKalah");
             Transform rootCariKalah = (papanKalah != null) ? papanKalah : panelKalah.transform;
 
@@ -1423,13 +1436,140 @@ public class KuisManager : MonoBehaviour
         targetPanel.SetActive(true);
         targetPanel.transform.SetAsLastSibling();
 
-        // Pastikan seluruh child langsung (seperti PapanMenang / PapanKalah) aktif
+        // Pastikan seluruh child langsung (seperti PapanMenang / PapanKalah) aktif & tampil utuh
+        if (targetPanel == panelMenang)
+        {
+            PerbaikiTampilanPanelDanPapan(panelMenang, "PapanMenang", spritePapanMenang, new Vector2(455f, 360f));
+        }
+        else if (targetPanel == panelKalah)
+        {
+            PerbaikiTampilanPanelDanPapan(panelKalah, "PapanKalah", spritePapanKalah, new Vector2(472f, 368f));
+        }
+
         for (int i = 0; i < targetPanel.transform.childCount; i++)
         {
             Transform child = targetPanel.transform.GetChild(i);
             if (child != null && (child.name.Contains("Papan") || !child.gameObject.activeSelf))
             {
                 child.gameObject.SetActive(true);
+            }
+        }
+    }
+
+#if UNITY_EDITOR
+    private Sprite MuatSpriteTerbesarDiPath(string assetPath)
+    {
+        Object[] semuaAsset = UnityEditor.AssetDatabase.LoadAllAssetsAtPath(assetPath);
+        Sprite terbaik = null;
+        float luasTerbesar = -1f;
+
+        if (semuaAsset != null)
+        {
+            foreach (Object asset in semuaAsset)
+            {
+                if (asset is Sprite sp)
+                {
+                    float luas = sp.rect.width * sp.rect.height;
+                    if (luas > luasTerbesar)
+                    {
+                        luasTerbesar = luas;
+                        terbaik = sp;
+                    }
+                }
+            }
+        }
+
+        if (terbaik == null)
+        {
+            terbaik = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>(assetPath);
+        }
+
+        return terbaik;
+    }
+#endif
+
+    private void PerbaikiTampilanPanelDanPapan(GameObject panelInduk, string namaPapan, Sprite spriteFallback, Vector2 ukuranDefaultPapan)
+    {
+        if (panelInduk == null) return;
+
+        RectTransform rtPanel = panelInduk.GetComponent<RectTransform>();
+        if (rtPanel != null)
+        {
+            rtPanel.anchorMin = Vector2.zero;
+            rtPanel.anchorMax = Vector2.one;
+            rtPanel.pivot = new Vector2(0.5f, 0.5f);
+            rtPanel.anchoredPosition = Vector2.zero;
+            rtPanel.sizeDelta = Vector2.zero;
+            rtPanel.localScale = Vector3.one;
+        }
+
+        Image imgPanel = panelInduk.GetComponent<Image>();
+        if (imgPanel != null)
+        {
+            imgPanel.enabled = true;
+            if (imgPanel.color.a <= 0.05f)
+            {
+                imgPanel.color = new Color(0f, 0f, 0f, 0.78f);
+            }
+        }
+
+        Transform tPapan = panelInduk.transform.Find(namaPapan);
+        if (tPapan == null)
+        {
+            tPapan = CariChildRekursif(panelInduk.transform, namaPapan);
+        }
+        if (tPapan == null) return;
+
+        RectTransform rtPapan = tPapan.GetComponent<RectTransform>();
+        if (rtPapan != null)
+        {
+            // Ubah dari Stretch negatif (yang menyusut <= 0 di layar kecil) ke Anchor tengah dengan ukuran eksplisit positif
+            if (rtPapan.anchorMin != rtPapan.anchorMax || rtPapan.sizeDelta.x < 100f || rtPapan.sizeDelta.y < 100f)
+            {
+                rtPapan.anchorMin = new Vector2(0.5f, 0.5f);
+                rtPapan.anchorMax = new Vector2(0.5f, 0.5f);
+                rtPapan.pivot = new Vector2(0.5f, 0.5f);
+                rtPapan.anchoredPosition = Vector2.zero;
+                rtPapan.sizeDelta = ukuranDefaultPapan;
+            }
+
+            Vector3 s = rtPapan.localScale;
+            float sx = Mathf.Approximately(s.x, 0f) ? 2.5f : s.x;
+            float sy = Mathf.Approximately(s.y, 0f) ? 2.5f : s.y;
+            rtPapan.localScale = new Vector3(sx, sy, 1f);
+        }
+
+        Image imgPapan = tPapan.GetComponent<Image>();
+        if (imgPapan != null)
+        {
+            imgPapan.enabled = true;
+            if ((imgPapan.sprite == null || imgPapan.sprite.rect.width < 80f || imgPapan.sprite.rect.height < 80f) && spriteFallback != null)
+            {
+                imgPapan.sprite = spriteFallback;
+            }
+
+            imgPapan.color = Color.white;
+            imgPapan.preserveAspect = true;
+            imgPapan.canvasRenderer.SetColor(Color.white);
+            imgPapan.canvasRenderer.SetAlpha(1f);
+        }
+
+        // Pastikan seluruh elemen gambar anak di dalam papan tidak memiliki skala Z=0 atau alpha 0
+        Image[] gambarAnak = tPapan.GetComponentsInChildren<Image>(true);
+        foreach (Image img in gambarAnak)
+        {
+            if (img == null || img == imgPapan) continue;
+            img.enabled = true;
+            if (img.color.a <= 0.05f)
+            {
+                img.color = Color.white;
+            }
+            img.canvasRenderer.SetAlpha(1f);
+
+            RectTransform rtAnak = img.rectTransform;
+            if (rtAnak != null && Mathf.Approximately(rtAnak.localScale.z, 0f))
+            {
+                rtAnak.localScale = new Vector3(rtAnak.localScale.x, rtAnak.localScale.y, 1f);
             }
         }
     }

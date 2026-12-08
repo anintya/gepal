@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 2629ee6562627584dba72b59900070b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4472805773223621352
+    second: saklarmatikanlampu_0
+  - first:
+      213: 4659459345531456570
+    second: saklarmatikanlampu_1
+  - first:
+      213: 7020127922126337316
+    second: saklarmatikanlampu_2
+  - first:
+      213: -7808302618602572105
+    second: saklarmatikanlampu_3
+  - first:
+      213: -5191592812716031607
+    second: saklarmatikanlampu_4
+  - first:
+      213: -6682882789295168800
+    second: saklarmatikanlampu_5
+  - first:
+      213: 4186947194564795341
+    second: saklarmatikanlampu_6
+  - first:
+      213: 290067264686252600
+    second: saklarmatikanlampu_7
+  - first:
+      213: 3672536058917567697
+    second: saklarmatikanlampu_8
+  - first:
+      213: 2092605707515787304
+    second: saklarmatikanlampu_9
+  - first:
+      213: -7883346698700414153
+    second: saklarmatikanlampu_10
+  - first:
+      213: 5537616255288442761
+    second: saklarmatikanlampu_11
+  - first:
+      213: -6743124798835140185
+    second: saklarmatikanlampu_12
+  - first:
+      213: 3288363502253604577
+    second: saklarmatikanlampu_13
+  - first:
+      213: 1603245068005306177
+    second: saklarmatikanlampu_14
+  - first:
+      213: -584871204747258363
+    second: saklarmatikanlampu_15
+  - first:
+      213: -1263019793756090952
+    second: saklarmatikanlampu_16
+  - first:
+      213: 4691985152665122110
+    second: saklarmatikanlampu_17
+  - first:
+      213: 7159086410409502918
+    second: saklarmatikanlampu_18
+  - first:
+      213: -1905810547384899039
+    second: saklarmatikanlampu_19
+  - first:
+      213: -2472255209599458278
+    second: saklarmatikanlampu_20
+  - first:
+      213: -7768369204930134502
+    second: saklarmatikanlampu_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: saklarmatikanlampu_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1200
+        height: 1200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e27f4e1729921e30800000000000000
+      internalID: 4472805773223621352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_1
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1187
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cc6cf7699b9a040800000000000000
+      internalID: 4659459345531456570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_2
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1179
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4253424a6218c6160800000000000000
+      internalID: 7020127922126337316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_3
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 1185
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6f077732653a390800000000000000
+      internalID: -7808302618602572105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_4
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 1199
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9810793d7d1c3f7b0800000000000000
+      internalID: -5191592812716031607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_5
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1177
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e26d74b281a143a0800000000000000
+      internalID: -6682882789295168800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_6
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1185
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb5a514a460b1a30800000000000000
+      internalID: 4186947194564795341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_7
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 1172
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832e790f3a6860400800000000000000
+      internalID: 290067264686252600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_8
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 1172
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc3890761877f230800000000000000
+      internalID: 3672536058917567697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_9
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 1175
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828fe6bcdcd6a0d10800000000000000
+      internalID: 2092605707515787304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_10
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1183
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733a6bef1f9b89290800000000000000
+      internalID: -7883346698700414153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_11
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1179
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f75e605a099dc40800000000000000
+      internalID: 5537616255288442761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_12
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1179
+        width: 41
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9dd49d8bb9b62a0800000000000000
+      internalID: -6743124798835140185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_13
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 1173
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee7f2cce2d92ad20800000000000000
+      internalID: 3288363502253604577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_14
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 1179
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f6a5e15eedf3610800000000000000
+      internalID: 1603245068005306177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_15
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 1175
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5065fa1fcbe12e7f0800000000000000
+      internalID: -584871204747258363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_16
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 1094
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd81e8703ad87ee0800000000000000
+      internalID: -1263019793756090952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_17
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 71
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35f20c13a74d1140800000000000000
+      internalID: 4691985152665122110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_18
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 63
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8e8c8e82f2a5360800000000000000
+      internalID: 7159086410409502918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_19
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 63
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a2ee197633d85e0800000000000000
+      internalID: -1905810547384899039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_20
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 66
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1427b54cf8c0bdd0800000000000000
+      internalID: -2472255209599458278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: saklarmatikanlampu_21
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 33
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e3e00ed55313490800000000000000
+      internalID: -7768369204930134502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      saklarmatikanlampu_0: 4472805773223621352
+      saklarmatikanlampu_1: 4659459345531456570
+      saklarmatikanlampu_10: -7883346698700414153
+      saklarmatikanlampu_11: 5537616255288442761
+      saklarmatikanlampu_12: -6743124798835140185
+      saklarmatikanlampu_13: 3288363502253604577
+      saklarmatikanlampu_14: 1603245068005306177
+      saklarmatikanlampu_15: -584871204747258363
+      saklarmatikanlampu_16: -1263019793756090952
+      saklarmatikanlampu_17: 4691985152665122110
+      saklarmatikanlampu_18: 7159086410409502918
+      saklarmatikanlampu_19: -1905810547384899039
+      saklarmatikanlampu_2: 7020127922126337316
+      saklarmatikanlampu_20: -2472255209599458278
+      saklarmatikanlampu_21: -7768369204930134502
+      saklarmatikanlampu_3: -7808302618602572105
+      saklarmatikanlampu_4: -5191592812716031607
+      saklarmatikanlampu_5: -6682882789295168800
+      saklarmatikanlampu_6: 4186947194564795341
+      saklarmatikanlampu_7: 290067264686252600
+      saklarmatikanlampu_8: 3672536058917567697
+      saklarmatikanlampu_9: 2092605707515787304
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

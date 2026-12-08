@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: b4b5be686b4f32848b848a03ff92c492
+guid: 18d6ea871d3b02c4ca97b0080bb982d7
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3556973194787649427
-    second: Game Over Recycling Mission Panel_0
+      213: -1319319708539838730
+    second: Colorful KALAH! Game Dialog_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,23 +113,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Game Over Recycling Mission Panel_0
+      name: Colorful KALAH! Game Dialog_0
       rect:
         serializedVersion: 2
-        x: 107
-        y: 13
-        width: 1356
-        height: 989
+        x: 76
+        y: 17
+        width: 1336
+        height: 1042
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 39777e66648ec5130800000000000000
-      internalID: 3556973194787649427
+      spriteID: d21e75b757e1c8950800000000000000
+      internalID: -1319319708539838730
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Game Over Recycling Mission Panel_0: 3556973194787649427
+      Colorful KALAH! Game Dialog_0: -1319319708539838730
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

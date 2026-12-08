@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: f7e0e8aadb06fa542a0ce20bb66b663c
+guid: b6ba4f57e9ab35f4a8eff68844ecf851
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1489348468718938659
-    second: panel menang_0
+      213: -7899732593059287120
+    second: Kalah_ Misi Pemilahan Sampah_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 2
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -109,43 +109,17 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: iOS
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: panel menang_0
+      name: Kalah_ Misi Pemilahan Sampah_0
       rect:
         serializedVersion: 2
-        x: 113
-        y: 21
-        width: 444
-        height: 351
+        x: 96
+        y: 15
+        width: 1380
+        height: 987
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -154,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: dd55c376575c45be0800000000000000
-      internalID: -1489348468718938659
+      spriteID: 0bf202aaf038e5290800000000000000
+      internalID: -7899732593059287120
       vertices: []
       indices: 
       edges: []
@@ -174,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      panel menang_0: -1489348468718938659
+      Kalah_ Misi Pemilahan Sampah_0: -7899732593059287120
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

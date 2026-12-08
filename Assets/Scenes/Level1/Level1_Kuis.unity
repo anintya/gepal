@@ -146,7 +146,7 @@ RectTransform:
   m_GameObject: {fileID: 57477502}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 2.5, y: 2.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1878920990}
@@ -156,10 +156,10 @@ RectTransform:
   - {fileID: 1616599060}
   m_Father: {fileID: 234549413}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0.000061035156}
-  m_SizeDelta: {x: -1095.7435, y: -791.8052}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 472, y: 368}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &57477504
 MonoBehaviour:
@@ -181,7 +181,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2054866334525889268, guid: 025f5239ee57ba74fb5f2c79aee47ce4, type: 3}
+  m_Sprite: {fileID: -1319319708539838730, guid: 18d6ea871d3b02c4ca97b0080bb982d7, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -688,8 +688,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.000061035156, y: 9.610718}
-  m_SizeDelta: {x: 69.196, y: 80.729}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &234549414
 MonoBehaviour:
@@ -1546,7 +1546,7 @@ RectTransform:
   m_GameObject: {fileID: 693675256}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 57477503}
@@ -1779,8 +1779,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 9.610718}
-  m_SizeDelta: {x: 69.1964, y: 80.7295}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &798483968
 MonoBehaviour:
@@ -2950,7 +2950,7 @@ RectTransform:
   m_GameObject: {fileID: 1454212630}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1649407900}
@@ -3494,7 +3494,7 @@ RectTransform:
   m_GameObject: {fileID: 1649407899}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 2.5, y: 2.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1491617703}
@@ -3505,10 +3505,10 @@ RectTransform:
   - {fileID: 578370457}
   m_Father: {fileID: 798483967}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -0.000061035156}
-  m_SizeDelta: {x: -1148.3408, y: -804.4658}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 455, y: 360}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1649407901
 MonoBehaviour:
@@ -3530,7 +3530,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1489348468718938659, guid: f7e0e8aadb06fa542a0ce20bb66b663c, type: 3}
+  m_Sprite: {fileID: 3332266622731366863, guid: 83377b1469184cb42b40a477aeaf52fe, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -3691,6 +3691,8 @@ MonoBehaviour:
   teksSkorAkhir: {fileID: 0}
   panelMenang: {fileID: 798483966}
   panelKalah: {fileID: 234549412}
+  spritePapanMenang: {fileID: 3332266622731366863, guid: 83377b1469184cb42b40a477aeaf52fe, type: 3}
+  spritePapanKalah: {fileID: -1319319708539838730, guid: 18d6ea871d3b02c4ca97b0080bb982d7, type: 3}
   imgIsiSkorMenang: {fileID: 1741061191}
   imgIsiBenarMenang: {fileID: 1454212632}
   imgIsiSkorKalah: {fileID: 1440702071}
@@ -3699,6 +3701,7 @@ MonoBehaviour:
   btnLanjutLevel: {fileID: 578370458}
   btnUlangiKalah: {fileID: 1616599061}
   namaSceneLevelBerikutnya: Level2_Materi
+  nomorLevel: 0
   spriteSkor0: {fileID: 21300000, guid: a36e3f89d1fd03b43bf9c6c61f509f84, type: 3}
   spriteSkor20: {fileID: 21300000, guid: c5a1d4595d5f7d240ad1211b4b07834e, type: 3}
   spriteSkor40: {fileID: 21300000, guid: 783044420fc9adb4d84565797ad5bda0, type: 3}

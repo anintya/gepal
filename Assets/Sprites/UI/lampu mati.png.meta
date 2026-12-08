@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 025f5239ee57ba74fb5f2c79aee47ce4
+guid: 442fe2b64ad07604fb1fc3be0318ff26
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2054866334525889268
-    second: panel kalah_0
+      213: 246632209024733976
+    second: lampu mati_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -109,43 +109,17 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: iOS
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: panel kalah_0
+      name: lampu mati_0
       rect:
         serializedVersion: 2
-        x: 113
-        y: 22
-        width: 444
-        height: 349
+        x: 0
+        y: 57
+        width: 1735
+        height: 784
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -154,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c05eca5b4f5ab73e0800000000000000
-      internalID: -2054866334525889268
+      spriteID: 813d619ffa63c6300800000000000000
+      internalID: 246632209024733976
       vertices: []
       indices: 
       edges: []
@@ -174,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      panel kalah_0: -2054866334525889268
+      lampu mati_0: 246632209024733976
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
