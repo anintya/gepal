@@ -12,7 +12,60 @@ public class NameInputManager : MonoBehaviour
 
     private void Awake()
     {
+        SesuaikanUkuranBackground();
         SiapkanTombolBack();
+    }
+
+    private void SesuaikanUkuranBackground()
+    {
+        GameObject objBg = GameObject.Find("bg input nama_0");
+        if (objBg == null) objBg = GameObject.Find("bg");
+        if (objBg == null) return;
+
+        // 1. Jika background sudah berupa UI Image di dalam Canvas, rentangkan pas memenuhi layar
+        Image imgBg = objBg.GetComponent<Image>();
+        if (imgBg != null)
+        {
+            RectTransform rt = imgBg.rectTransform;
+            rt.anchorMin = Vector2.zero;
+            rt.anchorMax = Vector2.one;
+            rt.pivot = new Vector2(0.5f, 0.5f);
+            rt.anchoredPosition = Vector2.zero;
+            rt.sizeDelta = Vector2.zero;
+            rt.localScale = Vector3.one;
+            rt.SetAsFirstSibling();
+            imgBg.raycastTarget = false;
+            return;
+        }
+
+        // 2. Jika background masih berupa SpriteRenderer (misal diseret ke dalam Canvas atau ganti resolusi besar),
+        //    lepaskan dari Canvas dan sesuaikan skalanya pas dengan ukuran kamera agar tidak ngezoom
+        SpriteRenderer srBg = objBg.GetComponent<SpriteRenderer>();
+        if (srBg != null && srBg.sprite != null)
+        {
+            if (objBg.GetComponentInParent<Canvas>() != null)
+            {
+                objBg.transform.SetParent(null, false);
+            }
+
+            Camera cam = Camera.main;
+            if (cam != null && cam.orthographic)
+            {
+                float tinggiKamera = cam.orthographicSize * 2f;
+                float lebarKamera = tinggiKamera * cam.aspect;
+                Vector2 ukuranSprite = srBg.sprite.bounds.size;
+
+                if (ukuranSprite.x > 0.01f && ukuranSprite.y > 0.01f)
+                {
+                    objBg.transform.position = new Vector3(cam.transform.position.x, cam.transform.position.y, 0f);
+                    objBg.transform.localScale = new Vector3(
+                        lebarKamera / ukuranSprite.x,
+                        tinggiKamera / ukuranSprite.y,
+                        1f
+                    );
+                }
+            }
+        }
     }
 
     private void Start()

@@ -109,6 +109,7 @@ public class Level1CutsceneController : MonoBehaviour
         MuatSpriteKarakterOtomatis();
         AturPosisiDanSpritePlayer();
         AturKameraTahapAwal();
+        SesuaikanBackgroundCutscene();
     }
 
     void Start()
@@ -312,6 +313,69 @@ public class Level1CutsceneController : MonoBehaviour
         cutsceneCamera.orthographic = true;
         cutsceneCamera.transform.position = posisiKameraWide;
         cutsceneCamera.orthographicSize = ukuranKameraWide;
+    }
+
+    private void SesuaikanBackgroundCutscene()
+    {
+        string namaScene = UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;
+        if (namaScene == "Level1_Cutscene")
+        {
+            return;
+        }
+
+        if (cutsceneCamera == null)
+        {
+            return;
+        }
+
+        SpriteRenderer targetBg = null;
+        SpriteRenderer[] semuaSprite = FindObjectsByType<SpriteRenderer>(FindObjectsSortMode.None);
+        for (int i = 0; i < semuaSprite.Length; i++)
+        {
+            SpriteRenderer sr = semuaSprite[i];
+            if (sr == null || sr.sprite == null)
+            {
+                continue;
+            }
+
+            if (playerObject != null && sr.gameObject == playerObject)
+            {
+                continue;
+            }
+
+            string namaObjek = sr.gameObject.name.ToLowerInvariant();
+            if (namaObjek.StartsWith("bg") || namaObjek.Contains("background"))
+            {
+                targetBg = sr;
+                break;
+            }
+        }
+
+        if (targetBg == null || targetBg.sprite == null)
+        {
+            return;
+        }
+
+        Vector2 ukuranSpriteLokal = targetBg.sprite.bounds.size;
+        if (ukuranSpriteLokal.x <= 0.01f || ukuranSpriteLokal.y <= 0.01f)
+        {
+            return;
+        }
+
+        float tinggiKamera = ukuranKameraWide * 2f;
+        float rasioLayar = cutsceneCamera.aspect > 0.01f ? cutsceneCamera.aspect : (16f / 9f);
+        float lebarKamera = tinggiKamera * rasioLayar;
+
+        float skalaX = lebarKamera / ukuranSpriteLokal.x;
+        float skalaY = tinggiKamera / ukuranSpriteLokal.y;
+        float skalaSeragam = Mathf.Max(skalaX, skalaY) * 1.001f;
+
+        targetBg.transform.position = new Vector3(
+            posisiKameraWide.x,
+            posisiKameraWide.y,
+            targetBg.transform.position.z
+        );
+        targetBg.transform.localScale = new Vector3(skalaSeragam, skalaSeragam, 1f);
     }
 
     private IEnumerator JalankanUrutanKameraPembuka()

@@ -221,6 +221,41 @@ public class GameManager : MonoBehaviour
         return null;
     }
 
+    private void SesuaikanUkuranBackgroundGameplay(SpriteRenderer targetBg)
+    {
+        if (targetBg == null || targetBg.sprite == null)
+        {
+            return;
+        }
+
+        Camera cam = Camera.main;
+        if (cam == null || !cam.orthographic)
+        {
+            return;
+        }
+
+        Vector2 ukuranSpriteLokal = targetBg.sprite.bounds.size;
+        if (ukuranSpriteLokal.x <= 0.01f || ukuranSpriteLokal.y <= 0.01f)
+        {
+            return;
+        }
+
+        float tinggiKamera = cam.orthographicSize * 2f;
+        float rasioLayar = cam.aspect > 0.01f ? cam.aspect : (16f / 9f);
+        float lebarKamera = tinggiKamera * rasioLayar;
+
+        float skalaX = lebarKamera / ukuranSpriteLokal.x;
+        float skalaY = tinggiKamera / ukuranSpriteLokal.y;
+        float skalaSeragam = Mathf.Max(skalaX, skalaY) * 1.001f;
+
+        targetBg.transform.position = new Vector3(
+            cam.transform.position.x,
+            cam.transform.position.y,
+            targetBg.transform.position.z
+        );
+        targetBg.transform.localScale = new Vector3(skalaSeragam, skalaSeragam, 1f);
+    }
+
     void InisialisasiKomponenOtomatis()
     {
 #if UNITY_EDITOR
@@ -315,14 +350,38 @@ public class GameManager : MonoBehaviour
             {
                 bgGameplayRenderer = bgObj.GetComponent<SpriteRenderer>();
             }
+
+            if (bgGameplayRenderer == null)
+            {
+                SpriteRenderer[] semuaSr = FindObjectsByType<SpriteRenderer>(FindObjectsSortMode.None);
+                for (int i = 0; i < semuaSr.Length; i++)
+                {
+                    if (semuaSr[i] != null && semuaSr[i].gameObject.name.StartsWith("Bg", System.StringComparison.OrdinalIgnoreCase))
+                    {
+                        bgGameplayRenderer = semuaSr[i];
+                        break;
+                    }
+                }
+            }
         }
 
         if (bgGameplayRenderer != null)
         {
-            if (spriteBgNormal == null)
+            string sceneAktif = SceneManager.GetActiveScene().name;
+            if (sceneAktif != "Level1_Game" && bgGameplayRenderer.sprite != null)
+            {
+                if (spriteBgNormal != bgGameplayRenderer.sprite)
+                {
+                    spriteBgNormal = bgGameplayRenderer.sprite;
+                    spriteBgBlur = null;
+                }
+                SesuaikanUkuranBackgroundGameplay(bgGameplayRenderer);
+            }
+            else if (spriteBgNormal == null)
             {
                 spriteBgNormal = bgGameplayRenderer.sprite;
             }
+
             if (originalSpriteMaterial == null)
             {
                 originalSpriteMaterial = bgGameplayRenderer.sharedMaterial;
