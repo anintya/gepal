@@ -155,6 +155,10 @@ public class GameManager : MonoBehaviour
         if (bgGameplayRenderer != null && spriteBgNormal != null)
         {
             bgGameplayRenderer.sprite = spriteBgNormal;
+            if (SceneManager.GetActiveScene().name != "Level1_Game")
+            {
+                SesuaikanUkuranBackgroundGameplay(bgGameplayRenderer);
+            }
         }
 
         // Daftarkan aksi klik tombol
@@ -248,10 +252,17 @@ public class GameManager : MonoBehaviour
         float skalaY = tinggiKamera / ukuranSpriteLokal.y;
         float skalaSeragam = Mathf.Max(skalaX, skalaY) * 1.001f;
 
+        // Jika SpriteRenderer background berada di dalam Screen Space Canvas (misal di dalam Menanam),
+        // lepaskan dari Canvas saat runtime agar posisi & skala world-space tidak tergeser oleh Canvas UI
+        if (Application.isPlaying && targetBg.GetComponent<RectTransform>() == null && targetBg.GetComponentInParent<Canvas>() != null)
+        {
+            targetBg.transform.SetParent(null, false);
+        }
+
         targetBg.transform.position = new Vector3(
             cam.transform.position.x,
             cam.transform.position.y,
-            targetBg.transform.position.z
+            0f
         );
         targetBg.transform.localScale = new Vector3(skalaSeragam, skalaSeragam, 1f);
     }
@@ -331,11 +342,27 @@ public class GameManager : MonoBehaviour
         {
             gameOverPanel = CariObjekDiScene("GameOverPanel");
         }
+        if (gameOverPanel == null)
+        {
+            gameOverPanel = CariObjekDiScene("panelGameOver");
+        }
+        if (gameOverPanel == null)
+        {
+            gameOverPanel = CariObjekDiScene("PanelKalah");
+        }
 
         // 2. Cari WinnerPanel jika belum di-assign di Inspector (atau buat otomatis jika belum ada di Hierarchy)
         if (winnerPanel == null)
         {
             winnerPanel = CariObjekDiScene("WinnerPanel");
+        }
+        if (winnerPanel == null)
+        {
+            winnerPanel = CariObjekDiScene("Panel_Menang");
+        }
+        if (winnerPanel == null)
+        {
+            winnerPanel = CariObjekDiScene("PanelMenang");
         }
         if (winnerPanel == null)
         {
@@ -811,6 +838,27 @@ public class GameManager : MonoBehaviour
 
     public int HitungJumlahBintang(int nilaiSkor)
     {
+        int nomorLevelAktif = LevelSelectController.DeteksiNomorLevelDariNamaScene(SceneManager.GetActiveScene().name);
+        if (nomorLevelAktif == 3)
+        {
+            // Khusus Level 3:
+            // Skor 0-50     -> 1 Bintang
+            // Skor 51-150   -> 2 Bintang
+            // Skor 151-210+ -> 3 Bintang
+            if (nilaiSkor >= 151)
+            {
+                return 3;
+            }
+            else if (nilaiSkor >= 51)
+            {
+                return 2;
+            }
+            else
+            {
+                return 1;
+            }
+        }
+
         // Skor 0-50     -> 1 Bintang
         // Skor 60-120   -> 2 Bintang
         // Skor 130-200+ -> 3 Bintang
