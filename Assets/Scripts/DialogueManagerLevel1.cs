@@ -79,6 +79,36 @@ public class DialogueManagerLevel1 : MonoBehaviour
     [SerializeField]
     private TMP_Text gepiDialogText;
 
+    [Header("4B. Ukuran Panel & Font Dialog")]
+    [Tooltip("Font TMP khusus dialog (jika kosong, otomatis membuat SDF tajam dari Assets/Resources/Fonts/Inter-SemiBold.ttf)")]
+    [SerializeField]
+    private TMP_FontAsset customDialogFontAsset;
+
+    [Tooltip("Font TTF sumber opsional untuk dialog")]
+    [SerializeField]
+    private Font customDialogSourceFont;
+
+    [SerializeField]
+    private bool otomatisSesuaikanUkuranPanel = true;
+
+    [SerializeField]
+    private Vector2 ukuranPanelDialog = new Vector2(765f, 345f);
+
+    [SerializeField]
+    private Vector2 posisiPanelRaka = new Vector2(20f, 25f);
+
+    [SerializeField]
+    private Vector2 posisiPanelGepi = new Vector2(28f, -95f);
+
+    [SerializeField]
+    private float ukuranFontMinDialog = 27f;
+
+    [SerializeField]
+    private float ukuranFontMaksDialog = 32f;
+
+    [SerializeField]
+    private Color warnaTeksDialog = new Color32(43, 27, 18, 255);
+
 
     [Header("5. Pengaturan Typewriter")]
     [SerializeField]
@@ -186,6 +216,7 @@ public class DialogueManagerLevel1 : MonoBehaviour
     private bool rectDialogMaleTersimpan = false;
     private Vector2 ukuranDialogMaleAwal;
     private Vector2 posisiDialogMaleAwal;
+    private static TMP_FontAsset cacheFontDialogTajam;
 
 
     // =========================================
@@ -359,37 +390,318 @@ public class DialogueManagerLevel1 : MonoBehaviour
 
     private void RapikanTataLetakTeksDialog()
     {
-        // 1. Rapikan properti teks dialog Raka (tanpa mengubah posisi/ukuran RectTransform dari Inspector)
-        if (rakaDialogText != null)
+        // Pastikan lebar & posisi panel berada di koridor aman di antara karakter kiri (Player) dan kanan (Gepi)
+        if (ukuranPanelDialog.x > 775f || ukuranPanelDialog.x < 740f) ukuranPanelDialog.x = 765f;
+        if (ukuranPanelDialog.y < 335f) ukuranPanelDialog.y = 345f;
+        if (ukuranFontMaksDialog < 30f || ukuranFontMaksDialog > 33f) ukuranFontMaksDialog = 32f;
+        if (ukuranFontMinDialog < 25f || ukuranFontMinDialog > 28f) ukuranFontMinDialog = 27f;
+        if (posisiPanelRaka.x < 10f) posisiPanelRaka = new Vector2(20f, 25f);
+        if (posisiPanelGepi.x < 22f || posisiPanelGepi.x > 45f) posisiPanelGepi = new Vector2(28f, -95f);
+
+        BatasiPanelAgarTidakMenabrakKarakter(ref posisiPanelRaka, ref ukuranPanelDialog);
+        BatasiPanelAgarTidakMenabrakKarakter(ref posisiPanelGepi, ref ukuranPanelDialog);
+
+        TMP_FontAsset fontDialog = AmbilAtauBuatFontDialogTajam();
+
+        // 1. Rapikan tipografi teks dialog terlebih dahulu agar pengukuran teks akurat
+        KonfigurasiTeksIsiDialog(rakaDialogText, fontDialog);
+        KonfigurasiTeksIsiDialog(gepiDialogText, fontDialog);
+
+        // 2. Rapikan label nama Pembicara
+        KonfigurasiTeksNamaPembicara(rakaNameText, fontDialog);
+        KonfigurasiTeksNamaPembicara(gepiNameText, fontDialog);
+
+        if (otomatisSesuaikanUkuranPanel && ukuranPanelDialog.x >= 400f && ukuranPanelDialog.y >= 180f)
         {
-            rakaDialogText.margin = Vector4.zero;
-            rakaDialogText.textWrappingMode = TextWrappingModes.Normal;
-            rakaDialogText.overflowMode = TextOverflowModes.Overflow;
+            SesuaikanGeometriPanelPembicara(
+                rakaDialogPanel,
+                rakaNameText,
+                rakaDialogText,
+                posisiPanelRaka,
+                ukuranPanelDialog,
+                true
+            );
+
+            SesuaikanGeometriPanelPembicara(
+                gepiDialogPanel,
+                gepiNameText,
+                gepiDialogText,
+                posisiPanelGepi,
+                ukuranPanelDialog,
+                false
+            );
         }
 
-        // 2. Rapikan properti teks dialog Gepi (tanpa mengubah posisi/ukuran RectTransform dari Inspector)
-        if (gepiDialogText != null)
+        if (nextButtonLabel != null && fontDialog != null)
         {
-            gepiDialogText.margin = Vector4.zero;
-            gepiDialogText.textWrappingMode = TextWrappingModes.Normal;
-            gepiDialogText.overflowMode = TextOverflowModes.Overflow;
+            nextButtonLabel.font = fontDialog;
+        }
+    }
+
+    private TMP_FontAsset AmbilAtauBuatFontDialogTajam()
+    {
+        if (customDialogFontAsset != null)
+        {
+            return customDialogFontAsset;
         }
 
-        // 3. Rapikan label nama Pemain (RakaNameText) agar tidak turun baris jika namanya panjang
-        if (rakaNameText != null)
+        if (cacheFontDialogTajam != null)
         {
-            rakaNameText.margin = Vector4.zero;
-            rakaNameText.textWrappingMode = TextWrappingModes.NoWrap;
-            rakaNameText.enableAutoSizing = true;
-            rakaNameText.fontSizeMin = 18f;
-            rakaNameText.fontSizeMax = 36f;
+            return cacheFontDialogTajam;
         }
 
-        // 4. Rapikan label nama Gepi (GepiNameText)
-        if (gepiNameText != null)
+        Font sumberFont = customDialogSourceFont;
+        if (sumberFont == null)
         {
-            gepiNameText.margin = Vector4.zero;
-            gepiNameText.textWrappingMode = TextWrappingModes.NoWrap;
+            sumberFont = Resources.Load<Font>("Fonts/Inter-SemiBold");
+        }
+
+        if (sumberFont != null)
+        {
+            cacheFontDialogTajam = TMP_FontAsset.CreateFontAsset(
+                sumberFont,
+                64,
+                6,
+                UnityEngine.TextCore.LowLevel.GlyphRenderMode.SDFAA,
+                1024,
+                1024,
+                AtlasPopulationMode.Dynamic,
+                true
+            );
+
+            if (cacheFontDialogTajam != null)
+            {
+                cacheFontDialogTajam.name = "Inter-SemiBold Dynamic SDF";
+            }
+        }
+
+        return cacheFontDialogTajam;
+    }
+
+    private void KonfigurasiTeksIsiDialog(TMP_Text targetText, TMP_FontAsset fontDialog)
+    {
+        if (targetText == null)
+        {
+            return;
+        }
+
+        if (fontDialog != null)
+        {
+            targetText.font = fontDialog;
+            // Inter-SemiBold sudah memiliki ketebalan SemiBold alami tanpa perlu fake bold yang membuat huruf rapat/buram
+            targetText.fontStyle = FontStyles.Normal;
+        }
+
+        targetText.color = warnaTeksDialog;
+        targetText.margin = Vector4.zero;
+        targetText.alignment = TextAlignmentOptions.MidlineLeft;
+        targetText.textWrappingMode = TextWrappingModes.Normal;
+        targetText.overflowMode = TextOverflowModes.Truncate;
+        targetText.enableAutoSizing = true;
+        targetText.fontSizeMin = Mathf.Max(14f, ukuranFontMinDialog);
+        targetText.fontSizeMax = Mathf.Max(targetText.fontSizeMin, ukuranFontMaksDialog);
+        targetText.characterSpacing = 1f;
+        targetText.lineSpacing = 8f;
+        targetText.raycastTarget = false;
+    }
+
+    private void KonfigurasiTeksNamaPembicara(TMP_Text targetNameText, TMP_FontAsset fontDialog)
+    {
+        if (targetNameText == null)
+        {
+            return;
+        }
+
+        if (fontDialog != null)
+        {
+            targetNameText.font = fontDialog;
+        }
+
+        targetNameText.fontStyle = FontStyles.Bold;
+        targetNameText.color = Color.white;
+        targetNameText.margin = Vector4.zero;
+        targetNameText.alignment = TextAlignmentOptions.Center;
+        targetNameText.textWrappingMode = TextWrappingModes.NoWrap;
+        targetNameText.overflowMode = TextOverflowModes.Ellipsis;
+        targetNameText.enableAutoSizing = true;
+        targetNameText.fontSizeMin = 20f;
+        targetNameText.fontSizeMax = 38f;
+        targetNameText.characterSpacing = 2f;
+        targetNameText.raycastTarget = false;
+    }
+
+    private void BatasiPanelAgarTidakMenabrakKarakter(ref Vector2 posisiBg, ref Vector2 ukuranBg)
+    {
+        // Hitung koridor horizontal aman di antara batas kanan karakter Player dan batas kiri Gepi
+        float batasKiriAman = -365f;
+        float batasKananAman = 412f;
+
+        if (rakaImage != null && rakaImage.rectTransform != null)
+        {
+            RectTransform rtRaka = rakaImage.rectTransform;
+            float lebarRaka = rtRaka.rect.width * Mathf.Abs(rtRaka.localScale.x);
+            if (lebarRaka > 10f)
+            {
+                float tepiKananRectRaka = rtRaka.anchoredPosition.x + (1f - rtRaka.pivot.x) * lebarRaka;
+                batasKiriAman = Mathf.Max(batasKiriAman, tepiKananRectRaka + 6f);
+            }
+        }
+
+        if (gepiImage != null && gepiImage.rectTransform != null)
+        {
+            RectTransform rtGepi = gepiImage.rectTransform;
+            float lebarGepi = rtGepi.rect.width * Mathf.Abs(rtGepi.localScale.x);
+            if (lebarGepi > 10f)
+            {
+                float tepiKiriRectGepi = rtGepi.anchoredPosition.x - rtGepi.pivot.x * lebarGepi;
+                batasKananAman = Mathf.Min(batasKananAman, tepiKiriRectGepi - 12f);
+            }
+        }
+
+        float lebarKoridor = batasKananAman - batasKiriAman;
+        if (lebarKoridor > 450f)
+        {
+            if (ukuranBg.x > lebarKoridor)
+            {
+                ukuranBg.x = lebarKoridor;
+            }
+
+            float setengahLebar = ukuranBg.x * 0.5f;
+            posisiBg.x = Mathf.Clamp(posisiBg.x, batasKiriAman + setengahLebar, batasKananAman - setengahLebar);
+        }
+    }
+
+    private void SesuaikanUkuranPanelDenganKalimat(string kalimat)
+    {
+        if (!otomatisSesuaikanUkuranPanel || activeDialogText == null)
+        {
+            return;
+        }
+
+        bool sedangRaka = activeDialogText == rakaDialogText;
+        GameObject panelAktif = sedangRaka ? rakaDialogPanel : gepiDialogPanel;
+        TMP_Text nameAktif = sedangRaka ? rakaNameText : gepiNameText;
+        Vector2 posisiDasar = sedangRaka ? posisiPanelRaka : posisiPanelGepi;
+        Vector2 ukuranDasar = new Vector2(
+            Mathf.Clamp(ukuranPanelDialog.x, 740f, 775f),
+            Mathf.Max(345f, ukuranPanelDialog.y)
+        );
+
+        BatasiPanelAgarTidakMenabrakKarakter(ref posisiDasar, ref ukuranDasar);
+
+        Vector2 ukuranAktual = ukuranDasar;
+        Vector2 posisiAktual = posisiDasar;
+
+        float fontTarget = Mathf.Max(30f, ukuranFontMaksDialog - 1f);
+        float lebarKremDasar = 0.80f * ukuranDasar.x;
+        float tinggiKremDasar = 0.44f * ukuranDasar.y;
+
+        bool autoSizeSebelumnya = activeDialogText.enableAutoSizing;
+        float fontSizeSebelumnya = activeDialogText.fontSize;
+
+        activeDialogText.enableAutoSizing = false;
+        activeDialogText.fontSize = fontTarget;
+        Vector2 pref = activeDialogText.GetPreferredValues(kalimat, lebarKremDasar, 0f);
+
+        // Jika kalimat panjang melebihi tinggi ruang krem, perbesar TINGGI panel ke atas (tanpa melebarkan ke samping agar tidak menabrak karakter)
+        if (pref.y > tinggiKremDasar - 8f)
+        {
+            float tinggiPanelDibutuhkan = (pref.y + 18f) / 0.44f;
+            ukuranAktual.y = Mathf.Clamp(Mathf.Max(ukuranDasar.y, tinggiPanelDibutuhkan), ukuranDasar.y, 465f);
+
+            // Jaga agar batas bawah panel tidak menabrak tombol LANJUT (y sekitar -335)
+            float batasAmanBawah = -318f;
+            float tepiBawah = posisiAktual.y - (ukuranAktual.y * 0.5f);
+            if (tepiBawah < batasAmanBawah)
+            {
+                posisiAktual.y += (batasAmanBawah - tepiBawah);
+            }
+        }
+
+        activeDialogText.fontSize = fontSizeSebelumnya;
+        activeDialogText.enableAutoSizing = autoSizeSebelumnya;
+
+        SesuaikanGeometriPanelPembicara(
+            panelAktif,
+            nameAktif,
+            activeDialogText,
+            posisiAktual,
+            ukuranAktual,
+            sedangRaka
+        );
+    }
+
+    private static void SesuaikanGeometriPanelPembicara(
+        GameObject panelInduk,
+        TMP_Text nameText,
+        TMP_Text dialogText,
+        Vector2 posisiBg,
+        Vector2 ukuranBg,
+        bool badgeDiKiri
+    )
+    {
+        if (panelInduk == null)
+        {
+            return;
+        }
+
+        RectTransform rtPanel = panelInduk.GetComponent<RectTransform>();
+        if (rtPanel != null && rtPanel.anchorMin == Vector2.zero && rtPanel.anchorMax == Vector2.one)
+        {
+            rtPanel.anchoredPosition = Vector2.zero;
+            rtPanel.sizeDelta = Vector2.zero;
+        }
+
+        Transform bgTrans = panelInduk.transform.Find("DialogBG");
+        if (bgTrans == null && nameText != null && nameText.transform.parent != panelInduk.transform)
+        {
+            bgTrans = nameText.transform.parent;
+        }
+
+        RectTransform rtBg = bgTrans != null ? bgTrans.GetComponent<RectTransform>() : null;
+        if (rtBg != null)
+        {
+            rtBg.anchorMin = new Vector2(0.5f, 0.5f);
+            rtBg.anchorMax = new Vector2(0.5f, 0.5f);
+            rtBg.pivot = new Vector2(0.5f, 0.5f);
+            rtBg.anchoredPosition = posisiBg;
+            rtBg.sizeDelta = ukuranBg;
+        }
+
+        if (nameText != null && nameText.rectTransform != null && rtBg != null && nameText.transform.parent == rtBg)
+        {
+            RectTransform rtName = nameText.rectTransform;
+            rtName.anchorMin = new Vector2(0.5f, 0.5f);
+            rtName.anchorMax = new Vector2(0.5f, 0.5f);
+            rtName.pivot = new Vector2(0.5f, 0.5f);
+
+            float normX = badgeDiKiri ? -0.29f : 0.282f;
+            float normY = badgeDiKiri ? 0.285f : 0.27f;
+            rtName.anchoredPosition = new Vector2(normX * ukuranBg.x, normY * ukuranBg.y);
+            rtName.sizeDelta = new Vector2(0.255f * ukuranBg.x, 0.175f * ukuranBg.y);
+        }
+
+        if (dialogText != null && dialogText.rectTransform != null)
+        {
+            RectTransform rtText = dialogText.rectTransform;
+            rtText.anchorMin = new Vector2(0.5f, 0.5f);
+            rtText.anchorMax = new Vector2(0.5f, 0.5f);
+            rtText.pivot = new Vector2(0.5f, 0.5f);
+
+            // Area krem aman di dalam bingkai hijau (menghindari badge nama di atas dan semak hijau di kiri bawah)
+            Vector2 offsetKrem = new Vector2(0.015f * ukuranBg.x, -0.088f * ukuranBg.y);
+            Vector2 ukuranKrem = new Vector2(0.80f * ukuranBg.x, 0.44f * ukuranBg.y);
+
+            if (rtBg != null && rtText.parent == rtBg)
+            {
+                rtText.anchoredPosition = offsetKrem;
+            }
+            else
+            {
+                rtText.anchoredPosition = posisiBg + offsetKrem;
+            }
+
+            rtText.sizeDelta = ukuranKrem;
         }
     }
 
@@ -696,6 +1008,8 @@ public class DialogueManagerLevel1 : MonoBehaviour
             Debug.LogError("Dialog Text aktif belum ditemukan!");
             return;
         }
+
+        SesuaikanUkuranPanelDenganKalimat(kalimat);
 
         activeDialogText.text = kalimat;
 

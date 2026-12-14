@@ -716,7 +716,7 @@ GameObject:
   - component: {fileID: 1226376044}
   - component: {fileID: 1226376043}
   m_Layer: 5
-  m_Name: bg materi level 1
+  m_Name: bg materi level 3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -761,7 +761,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 8396990912447483483, guid: 6b63754c165fb984bbfd47c97ed93897, type: 3}
+  m_Sprite: {fileID: -609306977321056715, guid: 22a298f60d07452489ec5ca7850b7e05, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
