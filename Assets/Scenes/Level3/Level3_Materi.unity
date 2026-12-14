@@ -131,7 +131,7 @@ GameObject:
   - component: {fileID: 148367299}
   - component: {fileID: 148367298}
   m_Layer: 5
-  m_Name: Text_Materi_Anorganik
+  m_Name: Text_Materi_Slide2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -176,15 +176,25 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Kalau sampah anorganik (non organik), teman-teman tahu nggak artinya apa?
-    \nSampah anorganik itu adalah sampah dari bahan bukan makhluk hidup seperti plastik,
-    logam, dan sterofoam yang sangat sulit terurai hingga ratusan tahun, tapi bisa
-    didaur ulang jadi barang berguna.\n\n Nah, terus apa saja sih jenis-jenis sampah
-    anorganik? \nJenis-jenis sampah anorganik yang ada di game ini adalah botol,
-    botol pop ice, gelas plastik, wadah plastik, plastik kresek, bungkus snack, sterofoam,
-    kaleng botol merah, sendok, dan garpu.   \n\nYuk langsung main dan masukkan semua
-    sampah organik ke tempat sampah HIJAU (Organik) serta sampah anorganik ke tempat
-    sampah KUNING (Non Organik) sebelum waktunya habis!   "
+  m_text: 'Kalau pupuk organik (kompos), teman-teman tahu nggak dibuat dari apa?
+
+    Pupuk
+    organik dibuat dari daun kering dan sisa sayur yang berguna untuk menyuburkan
+    tanah. Jadi, daun kering di taman sebaiknya dibuat kompos, lalu dicampur ke tanah
+    di pot agar tanaman tumbuh subur.
+
+
+    Nah, terus gimana kalau muncul rumput
+    liar dan hama di taman?
+
+    Jika rumput liar (gulma) tumbuh di dekat tanaman,
+    segera dibersihkan supaya tanaman tidak kalah subur. Kalau ada ulat memakan daun
+    tanaman, ambil ulatnya agar daun tidak rusak.
+
+
+    Yuk langsung main dan rawat
+    keempat petak taman sekolah dengan menarik BIBIT, GEMBOR, PUPUK, dan GUNTING
+    sesuai gelembung kebutuhan sebelum waktu dan nyawa habis!'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -460,7 +470,7 @@ GameObject:
   - component: {fileID: 453846193}
   - component: {fileID: 453846192}
   m_Layer: 5
-  m_Name: Text_Materi_Organik
+  m_Name: Text_Materi_Slide1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -482,7 +492,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 178, y: -49}
+  m_AnchoredPosition: {x: 178, y: -26}
   m_SizeDelta: {x: 1116.1499, y: 415.726}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &453846192
@@ -505,13 +515,26 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Halo teman-teman, yuk jaga sekolah tetap bersih dan bebas penyakit dengan
-    memilah sampah organik dan anorganik (non organik)!   \n\nTeman-teman tahu nggak
-    apa itu sampah organik? \nSampah organik itu adalah sampah dari sisa makhluk
-    hidup (tumbuhan dan hewan) yang mudah membusuk, cepat terurai secara alami, dan
-    bisa dijadikan pupuk kompos. \n\nNah, terus apa saja sih jenis-jenis sampah organik?
-    \nJenis-jenis sampah organik adalah apel, pisang, semangka, tomat, kulit jeruk,
-    sawi kering, daun kering, cangkang telur, tulang ayam, dan tulang ikan. "
+  m_text: 'Halo teman-teman, yuk hijaukan taman sekolah kita agar udara sejuk dan
+    nyaman! Merawat tanaman setiap hari melatih sikap tanggung jawab, dan tanaman
+    yang mekar juga bisa mengundang kupu-kupu datang.
+
+
+    Teman-teman tahu nggak
+    cara mulai menanam bibit yang benar?
+
+    Sebelum menanam, petak tanah harus
+    dibersihkan dari rumput liar dulu. Memilih bibit sendiri juga membuat kita lebih
+    semangat merawatnya, lalu setelah bibit ditanam segera siram memakai gembor!
+
+
+    Nah,
+    terus kapan waktu yang tepat untuk menyiram tanaman?
+
+    Agar tumbuh sehat,
+    tanaman butuh air, sinar matahari, dan pupuk. Siram tanaman pada pagi dan sore
+    hari ya, tetapi kalau hujan deras baru turun dan tanah sudah basah, tidak perlu
+    menyiram dulu.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -538,7 +561,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30.15
+  m_fontSize: 29
   m_fontSizeBase: 32
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -601,7 +624,7 @@ GameObject:
   m_Component:
   - component: {fileID: 534279083}
   m_Layer: 5
-  m_Name: Panel_Anorganik
+  m_Name: Panel_Slide2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -792,7 +815,7 @@ GameObject:
   - component: {fileID: 1237495323}
   - component: {fileID: 1237495322}
   m_Layer: 5
-  m_Name: button mulai bermain
+  m_Name: Btn_MulaiBermain
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -814,8 +837,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 164, y: -466}
-  m_SizeDelta: {x: 280, y: 120}
+  m_AnchoredPosition: {x: 170, y: -458}
+  m_SizeDelta: {x: 370, y: 170}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1237495322
 MonoBehaviour:
@@ -863,7 +886,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1370798391}
         m_TargetAssemblyTypeName: PindahScene, Assembly-CSharp
-        m_MethodName: KeLevel1Game
+        m_MethodName: KeLevel3Game
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -895,7 +918,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 7167113600468943566, guid: 4a70fb914286eda45bcbf9a18a915cfc, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -968,7 +991,7 @@ GameObject:
   - component: {fileID: 1422826451}
   - component: {fileID: 1422826450}
   m_Layer: 5
-  m_Name: button kembali
+  m_Name: Btn_Kembali
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -991,7 +1014,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: -217, y: -458}
-  m_SizeDelta: {x: 120, y: 120}
+  m_SizeDelta: {x: 160, y: 160}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1422826450
 MonoBehaviour:
@@ -1071,7 +1094,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 1990242731876512959, guid: c8b854449d4068a4896c794dbbb9aac7, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1192,7 +1215,7 @@ GameObject:
   - component: {fileID: 1696828976}
   - component: {fileID: 1696828975}
   m_Layer: 5
-  m_Name: button lanjut
+  m_Name: Btn_Lanjut
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1214,8 +1237,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 178, y: -458}
-  m_SizeDelta: {x: 120, y: 120}
+  m_AnchoredPosition: {x: 127.06885, y: -460}
+  m_SizeDelta: {x: 200, y: 160}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1696828975
 MonoBehaviour:
@@ -1295,7 +1318,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -244487064320634155, guid: 65385e5ecab2bf543a84ca00439acca6, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1342,6 +1365,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   panelOrganik: {fileID: 2047707680}
   panelAnorganik: {fileID: 534279082}
+  namaSceneGame: Level3_Game
 --- !u!4 &1740592591
 Transform:
   m_ObjectHideFlags: 0
@@ -1367,7 +1391,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2047707681}
   m_Layer: 5
-  m_Name: Panel_Organik
+  m_Name: Panel_Slide1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

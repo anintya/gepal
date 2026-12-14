@@ -68,7 +68,11 @@ public class KuisManager : MonoBehaviour
     [SerializeField] public Button btnUlangiMenang;
     [SerializeField] public Button btnLanjutLevel;
     [SerializeField] public Button btnUlangiKalah;
-    [SerializeField] public string namaSceneLevelBerikutnya = "Level2_Materi";
+    [SerializeField] public string namaSceneLevelBerikutnya = "PilihLevel";
+
+    [Header("Pengaturan Level Kuis")]
+    [Tooltip("1 = Level 1 (Pemilahan Sampah), 2 = Level 2 (Hemat Listrik dan Air), 3 = Level 3 (Hijaukan Taman Sekolah)")]
+    [SerializeField] private int levelKuis = 1;
 
     [Header("Progress Level (0 = Otomatis dari Nama Scene)")]
     [SerializeField] public int nomorLevel = 0;
@@ -172,11 +176,13 @@ public class KuisManager : MonoBehaviour
 
         if (panelMenang != null)
         {
+            RapikanLatarPanel(panelMenang);
             panelMenang.SetActive(false);
         }
 
         if (panelKalah != null)
         {
+            RapikanLatarPanel(panelKalah);
             panelKalah.SetActive(false);
         }
 
@@ -303,7 +309,30 @@ public class KuisManager : MonoBehaviour
 
     private void InisialisasiBankSoal()
     {
-        bankSoal = new List<DataSoalKuis>
+        switch (levelKuis)
+        {
+            case 1:
+                bankSoal = BuatBankSoalLevel1();
+                break;
+
+            case 2:
+                bankSoal = BuatBankSoalLevel2();
+                break;
+
+            case 3:
+                bankSoal = BuatBankSoalLevel3();
+                break;
+
+            default:
+                Debug.LogWarning("[KuisManager] levelKuis (" + levelKuis + ") belum memiliki bank soal. Menggunakan Bank Soal Level 1 sebagai cadangan.");
+                bankSoal = BuatBankSoalLevel1();
+                break;
+        }
+    }
+
+    private List<DataSoalKuis> BuatBankSoalLevel1()
+    {
+        return new List<DataSoalKuis>
         {
             new DataSoalKuis
             {
@@ -473,12 +502,326 @@ public class KuisManager : MonoBehaviour
         };
     }
 
+    private List<DataSoalKuis> BuatBankSoalLevel2()
+    {
+        return new List<DataSoalKuis>
+        {
+            new DataSoalKuis
+            {
+                idSoal = 1,
+                pertanyaan = "Kelas sudah terang oleh cahaya matahari. Lampu kelas sebaiknya...",
+                pilihanJawaban = new string[] { "Dinyalakan terus", "Dimatikan", "Ditambah lagi", "Dibiarkan saja" },
+                indexJawabanBenar = 1
+            },
+            new DataSoalKuis
+            {
+                idSoal = 2,
+                pertanyaan = "Sebelum keluar dari kelas yang kosong, lampu dan kipas angin harus...",
+                pilihanJawaban = new string[] { "Dimatikan", "Dinyalakan", "Dibiarkan berputar", "Diputar lebih kencang" },
+                indexJawabanBenar = 0
+            },
+            new DataSoalKuis
+            {
+                idSoal = 3,
+                pertanyaan = "Pelajaran sudah selesai. Komputer dan proyektor di kelas harus...",
+                pilihanJawaban = new string[] { "Dibiarkan menyala", "Ditutup kain saja", "Dimatikan", "Ditinggal pergi" },
+                indexJawabanBenar = 2
+            },
+            new DataSoalKuis
+            {
+                idSoal = 4,
+                pertanyaan = "Charger HP yang sudah tidak dipakai sebaiknya...",
+                pilihanJawaban = new string[] { "Dibiarkan menancap", "Disiram air", "Ditutup bantal", "Dicabut dari stopkontak" },
+                indexJawabanBenar = 3
+            },
+            new DataSoalKuis
+            {
+                idSoal = 5,
+                pertanyaan = "Agar kelas terang pada siang hari tanpa lampu, kita bisa...",
+                pilihanJawaban = new string[]
+                {
+                    "Membuka jendela dan tirai",
+                    "Menutup semua pintu",
+                    "Mematikan kipas angin",
+                    "Menutup jendela kelas"
+                },
+                indexJawabanBenar = 0
+            },
+            new DataSoalKuis
+            {
+                idSoal = 6,
+                pertanyaan = "Jika baterai HP sudah penuh 100%, apa yang harus dilakukan?",
+                pilihanJawaban = new string[]
+                {
+                    "Terus mengecas seharian",
+                    "Mencabut chargernya",
+                    "Menambah kabel listrik",
+                    "Membiarkannya tercolok"
+                },
+                indexJawabanBenar = 1
+            },
+            new DataSoalKuis
+            {
+                idSoal = 7,
+                pertanyaan = "Benda yang ditempel di dekat saklar agar kita ingat mematikan lampu adalah...",
+                pilihanJawaban = new string[] { "Kertas ulangan", "Bungkus jajan", "Daun kering", "Stiker pengingat" },
+                indexJawabanBenar = 3
+            },
+            new DataSoalKuis
+            {
+                idSoal = 8,
+                pertanyaan = "Setelah selesai mencuci tangan, keran air harus...",
+                pilihanJawaban = new string[] { "Dibiarkan menetes", "Dibuka lebih besar", "Ditutup sampai rapat", "Ditinggal mengalir" },
+                indexJawabanBenar = 2
+            },
+            new DataSoalKuis
+            {
+                idSoal = 9,
+                pertanyaan = "Keran air di sekolah bocor dan menetes terus. Kita harus...",
+                pilihanJawaban = new string[] { "Membiarkannya saja", "Bermain air di sana", "Melapor ke guru", "Menutupnya pakai kertas" },
+                indexJawabanBenar = 2
+            },
+            new DataSoalKuis
+            {
+                idSoal = 10,
+                pertanyaan = "Saat sedang menggosok gigi, keran air sebaiknya...",
+                pilihanJawaban = new string[] { "Dibiarkan mengalir deras", "Dimatikan dulu", "Dibuka paling besar", "Dinyalakan terus" },
+                indexJawabanBenar = 1
+            },
+            new DataSoalKuis
+            {
+                idSoal = 11,
+                pertanyaan = "Jika keran air terus mengalir saat menyikat gigi, air yang terbuang bisa mencapai...",
+                pilihanJawaban = new string[] { "1 sendok", "1 gelas", "Tidak ada", "18 liter" },
+                indexJawabanBenar = 3
+            },
+            new DataSoalKuis
+            {
+                idSoal = 12,
+                pertanyaan = "Cara mandi yang lebih hemat air adalah...",
+                pilihanJawaban = new string[]
+                {
+                    "Mandi pakai shower secukupnya",
+                    "Berendam lama di bak penuh",
+                    "Membuang-buang air bersih",
+                    "Menyalakan keran terus"
+                },
+                indexJawabanBenar = 0
+            },
+            new DataSoalKuis
+            {
+                idSoal = 13,
+                pertanyaan = "Air bekas wudu yang masih bersih bisa dipakai lagi untuk...",
+                pilihanJawaban = new string[] { "Diminum langsung", "Menyiram tanaman", "Mencuci piring", "Dibuang ke jalan" },
+                indexJawabanBenar = 1
+            },
+            new DataSoalKuis
+            {
+                idSoal = 14,
+                pertanyaan = "Di sekolah, kita harus saling mengingatkan untuk hemat listrik dan air bersama...",
+                pilihanJawaban = new string[] { "Teman dan guru", "Orang lewat di jalan", "Penjaga toko", "Tidak ada yang diingatkan" },
+                indexJawabanBenar = 0
+            },
+            new DataSoalKuis
+            {
+                idSoal = 15,
+                pertanyaan = "Supaya listrik dan air tidak cepat habis, sikap hemat harus dilakukan...",
+                pilihanJawaban = new string[]
+                {
+                    "Saat ada guru saja",
+                    "Saat lomba saja",
+                    "Setiap hari di sekolah dan rumah",
+                    "Setahun sekali"
+                },
+                indexJawabanBenar = 2
+            }
+        };
+    }
+
+    private List<DataSoalKuis> BuatBankSoalLevel3()
+    {
+        return new List<DataSoalKuis>
+        {
+            new DataSoalKuis
+            {
+                idSoal = 1,
+                pertanyaan = "Petak tanah penuh rumput liar. Sebelum menanam, tanah harus...",
+                pilihanJawaban = new string[]
+                {
+                    "Dibiarkan saja",
+                    "Dibersihkan dari rumput liar",
+                    "Ditutup plastik",
+                    "Langsung disiram air"
+                },
+                indexJawabanBenar = 1
+            },
+            new DataSoalKuis
+            {
+                idSoal = 2,
+                pertanyaan = "Kamu boleh memilih bibit sendiri. Apa untungnya?",
+                pilihanJawaban = new string[]
+                {
+                    "Tidak perlu disiram",
+                    "Hama tidak datang",
+                    "Lebih semangat merawatnya",
+                    "Tanaman cepat besar"
+                },
+                indexJawabanBenar = 2
+            },
+            new DataSoalKuis
+            {
+                idSoal = 3,
+                pertanyaan = "Bibit sudah ditanam di petak. Apa yang dilakukan berikutnya?",
+                pilihanJawaban = new string[]
+                {
+                    "Menyiram tanaman",
+                    "Mencabut bibit",
+                    "Membakar tanah",
+                    "Menutup dengan plastik"
+                },
+                indexJawabanBenar = 0
+            },
+            new DataSoalKuis
+            {
+                idSoal = 4,
+                pertanyaan = "Tanaman layu karena kurang air. Alat mana yang tepat?",
+                pilihanJawaban = new string[] { "Bibit", "Pupuk", "Gunting", "Gembor" },
+                indexJawabanBenar = 3
+            },
+            new DataSoalKuis
+            {
+                idSoal = 5,
+                pertanyaan = "Agar tumbuh sehat, tanaman butuh...",
+                pilihanJawaban = new string[]
+                {
+                    "Air saja tanpa cahaya",
+                    "Tanah kering dan batu",
+                    "Air, sinar matahari, dan pupuk",
+                    "Pasir pantai saja"
+                },
+                indexJawabanBenar = 2
+            },
+            new DataSoalKuis
+            {
+                idSoal = 6,
+                pertanyaan = "Waktu yang baik untuk menyiram tanaman adalah...",
+                pilihanJawaban = new string[]
+                {
+                    "Tengah malam",
+                    "Pagi dan sore hari",
+                    "Saat hujan lebat",
+                    "Setahun sekali"
+                },
+                indexJawabanBenar = 1
+            },
+            new DataSoalKuis
+            {
+                idSoal = 7,
+                pertanyaan = "Hujan deras baru turun dan tanah sudah basah. Apa yang tepat?",
+                pilihanJawaban = new string[]
+                {
+                    "Tidak perlu menyiram dulu",
+                    "Menyiram lebih banyak",
+                    "Mencabut tanaman",
+                    "Membuang bibit"
+                },
+                indexJawabanBenar = 0
+            },
+            new DataSoalKuis
+            {
+                idSoal = 8,
+                pertanyaan = "Pupuk organik dibuat dari...",
+                pilihanJawaban = new string[]
+                {
+                    "Botol plastik bekas",
+                    "Kaleng minuman",
+                    "Kantong kresek",
+                    "Daun kering dan sisa sayur"
+                },
+                indexJawabanBenar = 3
+            },
+            new DataSoalKuis
+            {
+                idSoal = 9,
+                pertanyaan = "Pupuk organik berguna untuk...",
+                pilihanJawaban = new string[]
+                {
+                    "Menyuburkan tanah",
+                    "Membuat tanah keras",
+                    "Menghalangi matahari",
+                    "Membuat tanaman layu"
+                },
+                indexJawabanBenar = 0
+            },
+            new DataSoalKuis
+            {
+                idSoal = 10,
+                pertanyaan = "Daun kering di taman sebaiknya...",
+                pilihanJawaban = new string[]
+                {
+                    "Dibakar",
+                    "Dibuat kompos",
+                    "Dibuang ke selokan",
+                    "Dibiarkan menumpuk"
+                },
+                indexJawabanBenar = 1
+            },
+            new DataSoalKuis
+            {
+                idSoal = 11,
+                pertanyaan = "Tanah di pot sebaiknya dicampur dengan...",
+                pilihanJawaban = new string[]
+                {
+                    "Kerikil saja",
+                    "Pasir pantai",
+                    "Kompos",
+                    "Serpihan plastik"
+                },
+                indexJawabanBenar = 2
+            },
+            new DataSoalKuis
+            {
+                idSoal = 12,
+                pertanyaan = "Rumput liar (gulma) tumbuh di dekat tanaman. Apa yang dilakukan?",
+                pilihanJawaban = new string[] { "Disiram", "Dipupuk", "Dibiarkan", "Dibersihkan" },
+                indexJawabanBenar = 3
+            },
+            new DataSoalKuis
+            {
+                idSoal = 13,
+                pertanyaan = "Ada ulat memakan daun tanaman. Apa yang sebaiknya dilakukan?",
+                pilihanJawaban = new string[]
+                {
+                    "Mengambil ulatnya",
+                    "Membiarkannya",
+                    "Mencabut tanamannya",
+                    "Menyiram banyak air"
+                },
+                indexJawabanBenar = 0
+            },
+            new DataSoalKuis
+            {
+                idSoal = 14,
+                pertanyaan = "Tanaman yang sudah mekar bisa mengundang...",
+                pilihanJawaban = new string[] { "Tikus got", "Kupu-kupu", "Nyamuk", "Kecoa" },
+                indexJawabanBenar = 1
+            },
+            new DataSoalKuis
+            {
+                idSoal = 15,
+                pertanyaan = "Merawat tanaman setiap hari melatih sikap...",
+                pilihanJawaban = new string[] { "Malas", "Boros", "Tanggung jawab", "Tidak peduli" },
+                indexJawabanBenar = 2
+            }
+        };
+    }
+
     private string GetKeyBlacklist()
     {
         string namaScene = SceneManager.GetActiveScene().name;
         if (string.IsNullOrEmpty(namaScene))
         {
-            namaScene = "Level1_Kuis";
+            namaScene = "Level" + Mathf.Max(1, levelKuis) + "_Kuis";
         }
         return "KuisSalah_" + namaScene;
     }
@@ -488,7 +831,7 @@ public class KuisManager : MonoBehaviour
         string namaScene = SceneManager.GetActiveScene().name;
         if (string.IsNullOrEmpty(namaScene))
         {
-            namaScene = "Level1_Kuis";
+            namaScene = "Level" + Mathf.Max(1, levelKuis) + "_Kuis";
         }
         return "KuisTerakhir_" + namaScene;
     }
@@ -977,7 +1320,15 @@ public class KuisManager : MonoBehaviour
 
     private void TampilkanSoal(int index)
     {
-        if (daftarSoal == null || index < 0 || index >= daftarSoal.Count)
+        if (daftarSoal == null || daftarSoal.Count == 0)
+        {
+            timerAktif = false;
+            AturInteraksiTombol(false);
+            Debug.LogWarning("[KuisManager] Daftar soal kosong untuk levelKuis = " + levelKuis + ".");
+            return;
+        }
+
+        if (index < 0 || index >= daftarSoal.Count)
         {
             SelesaiKuis();
             return;
@@ -1306,8 +1657,11 @@ public class KuisManager : MonoBehaviour
         // Aturan kelulusan berbasis SKOR: Lulus jika skor >= 80 (skor 80 atau 100)
         if (skorSaatIni >= 80)
         {
-            // Buka level selanjutnya karena pemain telah lulus menyelesaikan level ini
-            LevelSelectController.SelesaikanLevel(DapatkanNomorLevelAktif());
+            // Buka level selanjutnya & simpan perolehan bintang karena pemain telah lulus level ini
+            int levelAktif = DapatkanNomorLevelAktif();
+            LevelSelectController.SelesaikanLevel(levelAktif);
+            int bintangKuis = (skorSaatIni >= 100) ? 3 : 2;
+            LevelSelectController.SimpanBintangLevel(levelAktif, bintangKuis);
 
             if (suaraMenang != null)
             {
@@ -1488,7 +1842,7 @@ public class KuisManager : MonoBehaviour
     }
 #endif
 
-    private void PerbaikiTampilanPanelDanPapan(GameObject panelInduk, string namaPapan, Sprite spriteFallback, Vector2 ukuranDefaultPapan)
+    private void RapikanLatarPanel(GameObject panelInduk)
     {
         if (panelInduk == null) return;
 
@@ -1498,8 +1852,8 @@ public class KuisManager : MonoBehaviour
             rtPanel.anchorMin = Vector2.zero;
             rtPanel.anchorMax = Vector2.one;
             rtPanel.pivot = new Vector2(0.5f, 0.5f);
-            rtPanel.anchoredPosition = Vector2.zero;
-            rtPanel.sizeDelta = Vector2.zero;
+            rtPanel.offsetMin = Vector2.zero;
+            rtPanel.offsetMax = Vector2.zero;
             rtPanel.localScale = Vector3.one;
         }
 
@@ -1507,11 +1861,19 @@ public class KuisManager : MonoBehaviour
         if (imgPanel != null)
         {
             imgPanel.enabled = true;
+            imgPanel.sprite = null;
             if (imgPanel.color.a <= 0.05f)
             {
                 imgPanel.color = new Color(0f, 0f, 0f, 0.78f);
             }
         }
+    }
+
+    private void PerbaikiTampilanPanelDanPapan(GameObject panelInduk, string namaPapan, Sprite spriteFallback, Vector2 ukuranDefaultPapan)
+    {
+        if (panelInduk == null) return;
+
+        RapikanLatarPanel(panelInduk);
 
         Transform tPapan = panelInduk.transform.Find(namaPapan);
         if (tPapan == null)
@@ -1607,7 +1969,12 @@ public class KuisManager : MonoBehaviour
         }
 
         int terdeteksi = LevelSelectController.DeteksiNomorLevelDariNamaScene(SceneManager.GetActiveScene().name);
-        return terdeteksi >= 1 ? terdeteksi : 1;
+        if (terdeteksi >= 1)
+        {
+            return terdeteksi;
+        }
+
+        return levelKuis >= 1 ? levelKuis : 1;
     }
 
     public void LanjutLevel()
@@ -1617,25 +1984,19 @@ public class KuisManager : MonoBehaviour
         int levelAktif = DapatkanNomorLevelAktif();
         LevelSelectController.SelesaikanLevel(levelAktif);
 
-        int levelSelanjutnya = levelAktif + 1;
-        string sceneCutsceneBerikutnya = "Level" + levelSelanjutnya + "_Cutscene";
+        string sceneTujuan = string.IsNullOrWhiteSpace(namaSceneLevelBerikutnya)
+            ? "PilihLevel"
+            : namaSceneLevelBerikutnya.Trim();
 
-        if (Application.CanStreamedLevelBeLoaded(sceneCutsceneBerikutnya))
+        // Pastikan alur selalu melewati PilihLevel terlebih dahulu (abaikan nilai lama *_Materi / *_Cutscene)
+        if (sceneTujuan.EndsWith("_Cutscene", System.StringComparison.OrdinalIgnoreCase) ||
+            sceneTujuan.EndsWith("_Materi", System.StringComparison.OrdinalIgnoreCase) ||
+            !Application.CanStreamedLevelBeLoaded(sceneTujuan))
         {
-            SceneManager.LoadScene(sceneCutsceneBerikutnya);
-            return;
+            sceneTujuan = "PilihLevel";
         }
 
-        int levelPadaTarget = LevelSelectController.DeteksiNomorLevelDariNamaScene(namaSceneLevelBerikutnya);
-        if (!string.IsNullOrWhiteSpace(namaSceneLevelBerikutnya) &&
-            levelPadaTarget > levelAktif &&
-            Application.CanStreamedLevelBeLoaded(namaSceneLevelBerikutnya))
-        {
-            SceneManager.LoadScene(namaSceneLevelBerikutnya);
-            return;
-        }
-
-        SceneManager.LoadScene("PilihLevel");
+        SceneManager.LoadScene(sceneTujuan);
     }
 
     // =====================================================

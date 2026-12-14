@@ -286,7 +286,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
+  m_fontSize: 32
   m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -961,7 +961,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: -13.873095, y: -385.0819}
-  m_SizeDelta: {x: 250, y: 100}
+  m_SizeDelta: {x: 400, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &972402902
 MonoBehaviour:
@@ -1029,7 +1029,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -7341654861106205700, guid: 8aad8bb22b80ced41b5d266d6e416f98, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1137,7 +1137,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
+  m_fontSize: 32
   m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -1603,6 +1603,15 @@ MonoBehaviour:
   gepiDialogPanel: {fileID: 1491775447}
   gepiNameText: {fileID: 1100571161}
   gepiDialogText: {fileID: 360627074}
+  customDialogFontAsset: {fileID: 0}
+  customDialogSourceFont: {fileID: 0}
+  otomatisSesuaikanUkuranPanel: 1
+  ukuranPanelDialog: {x: 765, y: 345}
+  posisiPanelRaka: {x: 20, y: 25}
+  posisiPanelGepi: {x: 28, y: -95}
+  ukuranFontMinDialog: 27
+  ukuranFontMaksDialog: 32
+  warnaTeksDialog: {r: 0.16862746, g: 0.105882354, b: 0.07058824, a: 1}
   charactersPerSecond: 35
   clickToRevealText: 1
   audioSourceKetik: {fileID: 0}
@@ -1951,7 +1960,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 32.85
+  m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1

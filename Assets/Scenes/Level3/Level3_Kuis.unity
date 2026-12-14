@@ -158,8 +158,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 472, y: 368}
+  m_AnchoredPosition: {x: -2.8931, y: -17.3589}
+  m_SizeDelta: {x: 499.7743, y: 388.8307}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &57477504
 MonoBehaviour:
@@ -181,7 +181,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1319319708539838730, guid: 18d6ea871d3b02c4ca97b0080bb982d7, type: 3}
+  m_Sprite: {fileID: -847647284015249260, guid: 2caf7240639b1504ab659f5a96a4500b, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -612,8 +612,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 90.4, y: 23.344004}
-  m_SizeDelta: {x: 71.9569, y: 19.841}
+  m_AnchoredPosition: {x: 103.3325, y: 19.399998}
+  m_SizeDelta: {x: 85.528, y: 26.5317}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &210248633
 MonoBehaviour:
@@ -670,7 +670,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &234549413
 RectTransform:
   m_ObjectHideFlags: 0
@@ -711,7 +711,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 0}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1222,8 +1222,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 62.63911, y: -115.5489}
-  m_SizeDelta: {x: 165.2782, y: 42.9022}
+  m_AnchoredPosition: {x: 64.656, y: -130.2105}
+  m_SizeDelta: {x: 136.9584, y: 49.5959}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &578370458
 MonoBehaviour:
@@ -1289,7 +1289,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 8019265613910855559, guid: 737cf1222e11d9845a86628134d4713e, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5017dfc2316d7aa49aaab17acd42e82a, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -1553,7 +1553,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 89.405, y: -2.6539}
+  m_AnchoredPosition: {x: 96.82, y: -6.7370005}
   m_SizeDelta: {x: 73.948, y: 36.6983}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &693675258
@@ -1802,7 +1802,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 0}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2157,7 +2157,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -74.721825, y: -113.789505}
+  m_AnchoredPosition: {x: -74.721825, y: -127.2}
   m_SizeDelta: {x: 170.5563, y: 46.421}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1038114351
@@ -2807,8 +2807,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 90.4, y: 23.344004}
-  m_SizeDelta: {x: 71.9569, y: 19.841}
+  m_AnchoredPosition: {x: 98.8443, y: 21.7}
+  m_SizeDelta: {x: 84.0798, y: 28.7071}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1423661145
 MonoBehaviour:
@@ -2882,7 +2882,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -39.9, y: -2.6539}
+  m_AnchoredPosition: {x: -48.308987, y: -6.736999}
   m_SizeDelta: {x: 74.068, y: 46.5317}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1440702071
@@ -2957,7 +2957,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 89.405, y: -2.6539}
+  m_AnchoredPosition: {x: 95.305, y: -7.572894}
   m_SizeDelta: {x: 73.948, y: 36.6983}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1454212632
@@ -3032,8 +3032,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -35.177, y: 23.344}
-  m_SizeDelta: {x: 70.354, y: 19.841}
+  m_AnchoredPosition: {x: -47.1, y: 19.4}
+  m_SizeDelta: {x: 73.5011, y: 23.419}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1491617704
 MonoBehaviour:
@@ -3057,7 +3057,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 2041222778063406863, guid: dda82d67c22c17c47a3140911d3e1937, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -3382,8 +3382,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -114.4}
-  m_SizeDelta: {x: 170.5563, y: 46.421}
+  m_AnchoredPosition: {x: 4.2, y: -132.4}
+  m_SizeDelta: {x: 147.5793, y: 51.1888}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1616599061
 MonoBehaviour:
@@ -3508,7 +3508,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 455, y: 360}
+  m_SizeDelta: {x: 499.3918, y: 396}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1649407901
 MonoBehaviour:
@@ -3530,7 +3530,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 3332266622731366863, guid: 83377b1469184cb42b40a477aeaf52fe, type: 3}
+  m_Sprite: {fileID: -6409489126221149070, guid: 98472903c1d89ba40b9014e76f180892, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -3582,7 +3582,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -39, y: -2.6539006}
+  m_AnchoredPosition: {x: -52.5, y: -7.5729}
   m_SizeDelta: {x: 70.354, y: 40.8546}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1741061191
@@ -3700,7 +3700,8 @@ MonoBehaviour:
   btnUlangiMenang: {fileID: 1038114351}
   btnLanjutLevel: {fileID: 578370458}
   btnUlangiKalah: {fileID: 1616599061}
-  namaSceneLevelBerikutnya: Level2_Materi
+  namaSceneLevelBerikutnya: PilihLevel
+  levelKuis: 3
   nomorLevel: 0
   spriteSkor0: {fileID: 21300000, guid: a36e3f89d1fd03b43bf9c6c61f509f84, type: 3}
   spriteSkor20: {fileID: 21300000, guid: c5a1d4595d5f7d240ad1211b4b07834e, type: 3}
@@ -3730,51 +3731,46 @@ MonoBehaviour:
   suaraKalah: {fileID: 8300000, guid: 8bceba4d60440b04c9439a7ed0af19ef, type: 3}
   volumeSuaraKuis: 1
   daftarSoal:
-  - idSoal: 0
-    pertanyaan: Sampah yang berasal dari sisa makhluk hidup dan mudah membusuk secara
-      alami disebut sampah...
+  - idSoal: 1
+    pertanyaan: Petak tanah penuh rumput liar. Sebelum menanam, tanah harus...
     pilihanJawaban:
-    - Anorganik
-    - Organik
-    - Plastik
-    - Berbahaya
+    - Dibiarkan saja
+    - Dibersihkan dari rumput liar
+    - Ditutup plastik
+    - Langsung disiram air
     indexJawabanBenar: 1
-  - idSoal: 0
-    pertanyaan: Di antara sampah yang kamu temui di halaman sekolah tadi, manakah
-      yang termasuk sampah organik?
+  - idSoal: 2
+    pertanyaan: Kamu boleh memilih bibit sendiri. Apa untungnya?
     pilihanJawaban:
-    - Bungkus snack dan kaleng
-    - Botol plastik dan styrofoam
-    - Kulit pisang, daun kering, dan cangkang telur
-    - Kantong plastik dan gelas plastik
+    - Tidak perlu disiram
+    - Hama tidak datang
+    - Lebih semangat merawatnya
+    - Tanaman cepat besar
     indexJawabanBenar: 2
-  - idSoal: 0
-    pertanyaan: Mengapa sampah plastik, kaleng, dan styrofoam harus dipisahkan ke
-      tempat sampah anorganik?
+  - idSoal: 3
+    pertanyaan: Bibit sudah ditanam di petak. Apa yang dilakukan berikutnya?
     pilihanJawaban:
-    - Karena sangat sulit terurai oleh tanah
-    - Karena cepat membusuk dalam sehari
-    - Karena bisa langsung menjadi pupuk alami
-    - Karena berasal dari sisa makanan
+    - Menyiram tanaman
+    - Mencabut bibit
+    - Membakar tanah
+    - Menutup dengan plastik
     indexJawabanBenar: 0
-  - idSoal: 0
-    pertanyaan: Manakah kelompok sampah di bawah ini yang semuanya termasuk sampah
-      anorganik?
+  - idSoal: 4
+    pertanyaan: Tanaman layu karena kurang air. Alat mana yang tepat?
     pilihanJawaban:
-    - Tulang ikan, tomat, dan kulit jeruk
-    - Sisa apel, tulang ayam, dan daun kering
-    - Botol plastik, kaleng merah, dan styrofoam
-    - Cangkang telur, semangka, dan bungkus snack
-    indexJawabanBenar: 2
-  - idSoal: 0
-    pertanyaan: Kamu habis makan buah jeruk dan minum dari gelas plastik. Bagaimana
-      cara membuang sampahnya yang benar?
-    pilihanJawaban:
-    - Buang keduanya ke tempat sampah organik
-    - Buang keduanya ke tempat sampah anorganik
-    - Kulit jeruk ke anorganik, gelas plastik ke organik
-    - Kulit jeruk ke organik, gelas plastik ke anorganik
+    - Bibit
+    - Pupuk
+    - Gunting
+    - Gembor
     indexJawabanBenar: 3
+  - idSoal: 5
+    pertanyaan: Agar tumbuh sehat, tanaman butuh...
+    pilihanJawaban:
+    - Air saja tanpa cahaya
+    - Tanah kering dan batu
+    - Air, sinar matahari, dan pupuk
+    - Pasir pantai saja
+    indexJawabanBenar: 2
 --- !u!4 &1778289724
 Transform:
   m_ObjectHideFlags: 0
@@ -3946,8 +3942,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -35.177, y: 23.344}
-  m_SizeDelta: {x: 70.354, y: 19.841}
+  m_AnchoredPosition: {x: -46.161, y: 21.7}
+  m_SizeDelta: {x: 78.3633, y: 26.581}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1878920991
 MonoBehaviour:
@@ -3971,7 +3967,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 2041222778063406863, guid: dda82d67c22c17c47a3140911d3e1937, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1

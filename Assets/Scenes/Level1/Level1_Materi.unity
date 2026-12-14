@@ -761,7 +761,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 8396990912447483483, guid: 6b63754c165fb984bbfd47c97ed93897, type: 3}
+  m_Sprite: {fileID: -7807730844690020454, guid: 45fd42a5ad2f64a428abadadb3218582, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -814,8 +814,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 164, y: -466}
-  m_SizeDelta: {x: 280, y: 120}
+  m_AnchoredPosition: {x: 166, y: -458}
+  m_SizeDelta: {x: 370, y: 170}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1237495322
 MonoBehaviour:
@@ -895,7 +895,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 7167113600468943566, guid: 4a70fb914286eda45bcbf9a18a915cfc, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -990,8 +990,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -217, y: -458}
-  m_SizeDelta: {x: 120, y: 120}
+  m_AnchoredPosition: {x: -208, y: -454.8}
+  m_SizeDelta: {x: 160, y: 160}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1422826450
 MonoBehaviour:
@@ -1071,7 +1071,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 1990242731876512959, guid: c8b854449d4068a4896c794dbbb9aac7, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1214,8 +1214,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 178, y: -458}
-  m_SizeDelta: {x: 120, y: 120}
+  m_AnchoredPosition: {x: 178, y: -455}
+  m_SizeDelta: {x: 160, y: 160}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1696828975
 MonoBehaviour:
@@ -1295,7 +1295,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -244487064320634155, guid: 65385e5ecab2bf543a84ca00439acca6, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1342,6 +1342,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   panelOrganik: {fileID: 2047707680}
   panelAnorganik: {fileID: 534279082}
+  namaSceneGame: 
 --- !u!4 &1740592591
 Transform:
   m_ObjectHideFlags: 0

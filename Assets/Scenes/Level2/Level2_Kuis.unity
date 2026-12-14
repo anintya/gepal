@@ -146,7 +146,7 @@ RectTransform:
   m_GameObject: {fileID: 57477502}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 2.5, y: 2.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1878920990}
@@ -156,10 +156,10 @@ RectTransform:
   - {fileID: 1616599060}
   m_Father: {fileID: 234549413}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0.000061035156}
-  m_SizeDelta: {x: -1095.7435, y: -791.8052}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 472, y: 368}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &57477504
 MonoBehaviour:
@@ -181,7 +181,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2054866334525889268, guid: 025f5239ee57ba74fb5f2c79aee47ce4, type: 3}
+  m_Sprite: {fileID: -847647284015249260, guid: db2b1d5411196704b9018d12910ce6a9, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -612,8 +612,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 90.4, y: 23.344004}
-  m_SizeDelta: {x: 71.9569, y: 19.841}
+  m_AnchoredPosition: {x: 105.1252, y: 17.676}
+  m_SizeDelta: {x: 92.3124, y: 24.33}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &210248633
 MonoBehaviour:
@@ -688,8 +688,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.000061035156, y: 9.610718}
-  m_SizeDelta: {x: 69.196, y: 80.729}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &234549414
 MonoBehaviour:
@@ -711,7 +711,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 0}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1222,8 +1222,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 62.63911, y: -115.5489}
-  m_SizeDelta: {x: 165.2782, y: 42.9022}
+  m_AnchoredPosition: {x: 69.21883, y: -127.7}
+  m_SizeDelta: {x: 144.84, y: 57.9559}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &578370458
 MonoBehaviour:
@@ -1289,7 +1289,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 8019265613910855559, guid: 737cf1222e11d9845a86628134d4713e, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 737cf1222e11d9845a86628134d4713e, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -1546,15 +1546,15 @@ RectTransform:
   m_GameObject: {fileID: 693675256}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 57477503}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 89.405, y: -2.6539}
-  m_SizeDelta: {x: 73.948, y: 36.6983}
+  m_AnchoredPosition: {x: 91.6494, y: -6.5063}
+  m_SizeDelta: {x: 78.3192, y: 37.9601}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &693675258
 MonoBehaviour:
@@ -1761,7 +1761,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &798483967
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1779,8 +1779,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 9.610718}
-  m_SizeDelta: {x: 69.1964, y: 80.7295}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &798483968
 MonoBehaviour:
@@ -1802,7 +1802,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 0}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2157,7 +2157,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -74.721825, y: -113.789505}
+  m_AnchoredPosition: {x: -74.1, y: -125.2}
   m_SizeDelta: {x: 170.5563, y: 46.421}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1038114351
@@ -2807,8 +2807,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 90.4, y: 23.344004}
-  m_SizeDelta: {x: 71.9569, y: 19.841}
+  m_AnchoredPosition: {x: 94, y: 21.758911}
+  m_SizeDelta: {x: 83.0214, y: 20.5232}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1423661145
 MonoBehaviour:
@@ -2882,8 +2882,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -39.9, y: -2.6539}
-  m_SizeDelta: {x: 74.068, y: 46.5317}
+  m_AnchoredPosition: {x: -47.8, y: -6.5063}
+  m_SizeDelta: {x: 71.4095, y: 44.2593}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1440702071
 MonoBehaviour:
@@ -2950,15 +2950,15 @@ RectTransform:
   m_GameObject: {fileID: 1454212630}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1649407900}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 89.405, y: -2.6539}
-  m_SizeDelta: {x: 73.948, y: 36.6983}
+  m_AnchoredPosition: {x: 102.8, y: -10.2}
+  m_SizeDelta: {x: 70.5122, y: 35.172}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1454212632
 MonoBehaviour:
@@ -3032,8 +3032,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -35.177, y: 23.344}
-  m_SizeDelta: {x: 70.354, y: 19.841}
+  m_AnchoredPosition: {x: -52.6, y: 18.1}
+  m_SizeDelta: {x: 76.2959, y: 23.4828}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1491617704
 MonoBehaviour:
@@ -3057,7 +3057,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 2041222778063406863, guid: dda82d67c22c17c47a3140911d3e1937, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -3382,7 +3382,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -114.4}
+  m_AnchoredPosition: {x: 0, y: -123.8}
   m_SizeDelta: {x: 170.5563, y: 46.421}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1616599061
@@ -3494,7 +3494,7 @@ RectTransform:
   m_GameObject: {fileID: 1649407899}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 2.5, y: 2.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1491617703}
@@ -3505,10 +3505,10 @@ RectTransform:
   - {fileID: 578370457}
   m_Father: {fileID: 798483967}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -0.000061035156}
-  m_SizeDelta: {x: -1148.3408, y: -804.4658}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 20, y: 0}
+  m_SizeDelta: {x: 511.8279, y: 384.162}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1649407901
 MonoBehaviour:
@@ -3530,7 +3530,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1489348468718938659, guid: f7e0e8aadb06fa542a0ce20bb66b663c, type: 3}
+  m_Sprite: {fileID: -6409489126221149070, guid: 9fdc7f3504d1ad846bbf0fe3edfe860f, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -3582,7 +3582,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -39, y: -2.6539006}
+  m_AnchoredPosition: {x: -57.3, y: -10.2}
   m_SizeDelta: {x: 70.354, y: 40.8546}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1741061191
@@ -3691,6 +3691,8 @@ MonoBehaviour:
   teksSkorAkhir: {fileID: 0}
   panelMenang: {fileID: 798483966}
   panelKalah: {fileID: 234549412}
+  spritePapanMenang: {fileID: 3332266622731366863, guid: 83377b1469184cb42b40a477aeaf52fe, type: 3}
+  spritePapanKalah: {fileID: -1319319708539838730, guid: 18d6ea871d3b02c4ca97b0080bb982d7, type: 3}
   imgIsiSkorMenang: {fileID: 1741061191}
   imgIsiBenarMenang: {fileID: 1454212632}
   imgIsiSkorKalah: {fileID: 1440702071}
@@ -3698,7 +3700,9 @@ MonoBehaviour:
   btnUlangiMenang: {fileID: 1038114351}
   btnLanjutLevel: {fileID: 578370458}
   btnUlangiKalah: {fileID: 1616599061}
-  namaSceneLevelBerikutnya: Level2_Materi
+  namaSceneLevelBerikutnya: PilihLevel
+  levelKuis: 2
+  nomorLevel: 0
   spriteSkor0: {fileID: 21300000, guid: a36e3f89d1fd03b43bf9c6c61f509f84, type: 3}
   spriteSkor20: {fileID: 21300000, guid: c5a1d4595d5f7d240ad1211b4b07834e, type: 3}
   spriteSkor40: {fileID: 21300000, guid: 783044420fc9adb4d84565797ad5bda0, type: 3}
@@ -3727,51 +3731,46 @@ MonoBehaviour:
   suaraKalah: {fileID: 8300000, guid: 8bceba4d60440b04c9439a7ed0af19ef, type: 3}
   volumeSuaraKuis: 1
   daftarSoal:
-  - idSoal: 0
-    pertanyaan: Sampah yang berasal dari sisa makhluk hidup dan mudah membusuk secara
-      alami disebut sampah...
+  - idSoal: 1
+    pertanyaan: Kelas sudah terang oleh cahaya matahari. Lampu kelas sebaiknya...
     pilihanJawaban:
-    - Anorganik
-    - Organik
-    - Plastik
-    - Berbahaya
+    - Dinyalakan terus
+    - Dimatikan
+    - Ditambah lagi
+    - Dibiarkan saja
     indexJawabanBenar: 1
-  - idSoal: 0
-    pertanyaan: Di antara sampah yang kamu temui di halaman sekolah tadi, manakah
-      yang termasuk sampah organik?
+  - idSoal: 2
+    pertanyaan: Sebelum keluar dari kelas yang kosong, lampu dan kipas angin harus...
     pilihanJawaban:
-    - Bungkus snack dan kaleng
-    - Botol plastik dan styrofoam
-    - Kulit pisang, daun kering, dan cangkang telur
-    - Kantong plastik dan gelas plastik
-    indexJawabanBenar: 2
-  - idSoal: 0
-    pertanyaan: Mengapa sampah plastik, kaleng, dan styrofoam harus dipisahkan ke
-      tempat sampah anorganik?
-    pilihanJawaban:
-    - Karena sangat sulit terurai oleh tanah
-    - Karena cepat membusuk dalam sehari
-    - Karena bisa langsung menjadi pupuk alami
-    - Karena berasal dari sisa makanan
+    - Dimatikan
+    - Dinyalakan
+    - Dibiarkan berputar
+    - Diputar lebih kencang
     indexJawabanBenar: 0
-  - idSoal: 0
-    pertanyaan: Manakah kelompok sampah di bawah ini yang semuanya termasuk sampah
-      anorganik?
+  - idSoal: 3
+    pertanyaan: Pelajaran sudah selesai. Komputer dan proyektor di kelas harus...
     pilihanJawaban:
-    - Tulang ikan, tomat, dan kulit jeruk
-    - Sisa apel, tulang ayam, dan daun kering
-    - Botol plastik, kaleng merah, dan styrofoam
-    - Cangkang telur, semangka, dan bungkus snack
+    - Dibiarkan menyala
+    - Ditutup kain saja
+    - Dimatikan
+    - Ditinggal pergi
     indexJawabanBenar: 2
-  - idSoal: 0
-    pertanyaan: Kamu habis makan buah jeruk dan minum dari gelas plastik. Bagaimana
-      cara membuang sampahnya yang benar?
+  - idSoal: 4
+    pertanyaan: Charger HP yang sudah tidak dipakai sebaiknya...
     pilihanJawaban:
-    - Buang keduanya ke tempat sampah organik
-    - Buang keduanya ke tempat sampah anorganik
-    - Kulit jeruk ke anorganik, gelas plastik ke organik
-    - Kulit jeruk ke organik, gelas plastik ke anorganik
+    - Dibiarkan menancap
+    - Disiram air
+    - Ditutup bantal
+    - Dicabut dari stopkontak
     indexJawabanBenar: 3
+  - idSoal: 5
+    pertanyaan: Agar kelas terang pada siang hari tanpa lampu, kita bisa...
+    pilihanJawaban:
+    - Membuka jendela dan tirai
+    - Menutup semua pintu
+    - Mematikan kipas angin
+    - Menutup jendela kelas
+    indexJawabanBenar: 0
 --- !u!4 &1778289724
 Transform:
   m_ObjectHideFlags: 0
@@ -3943,8 +3942,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -35.177, y: 23.344}
-  m_SizeDelta: {x: 70.354, y: 19.841}
+  m_AnchoredPosition: {x: -43.2, y: 20.717}
+  m_SizeDelta: {x: 76.1012, y: 22.6079}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1878920991
 MonoBehaviour:
@@ -3968,7 +3967,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 2041222778063406863, guid: dda82d67c22c17c47a3140911d3e1937, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1

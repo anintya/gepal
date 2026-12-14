@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 6b63754c165fb984bbfd47c97ed93897
+guid: afb699ccccbe48a4e829aef3ca2f18e7
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8396990912447483483
-    second: 0a72f79c-debc-4b9f-952a-e0775c6c63ac_0
+      213: -2387221920588059289
+    second: bg materi 2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -109,17 +109,43 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 0a72f79c-debc-4b9f-952a-e0775c6c63ac_0
+      name: bg materi 2_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1671
-        height: 941
+        width: 2695
+        height: 1504
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +154,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b5e8d96eeba188470800000000000000
-      internalID: 8396990912447483483
+      spriteID: 76da25faf42eeded0800000000000000
+      internalID: -2387221920588059289
       vertices: []
       indices: 
       edges: []
@@ -148,7 +174,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      0a72f79c-debc-4b9f-952a-e0775c6c63ac_0: 8396990912447483483
+      bg materi 2_0: -2387221920588059289
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
