@@ -524,7 +524,7 @@ GameObject:
   - component: {fileID: 582129087}
   - component: {fileID: 582129086}
   m_Layer: 0
-  m_Name: Bg game level 3
+  m_Name: Bg game level 4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -574,7 +574,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
-  m_Sprite: {fileID: -3787651749798217564, guid: 62d8b84c6b51f464bad98d5665822798, type: 3}
+  m_Sprite: {fileID: -6131761588579157796, guid: a9f3d937545613e49b1812e022c221bd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

@@ -9,12 +9,73 @@ public static class AreaTanamLevel3Helper
     {
         SceneManager.sceneLoaded -= SaatSceneDimuat;
         SceneManager.sceneLoaded += SaatSceneDimuat;
-        PerbaikiAreaTanamJikaPerlu(SceneManager.GetActiveScene());
+        Scene aktif = SceneManager.GetActiveScene();
+        PerbaikiAreaTanamJikaPerlu(aktif);
+        PerbaikiBgLevel2ListrikJikaPerlu(aktif);
     }
 
     private static void SaatSceneDimuat(Scene scene, LoadSceneMode mode)
     {
         PerbaikiAreaTanamJikaPerlu(scene);
+        PerbaikiBgLevel2ListrikJikaPerlu(scene);
+    }
+
+    public static void PerbaikiBgLevel2ListrikJikaPerlu(Scene scene)
+    {
+        if (!scene.IsValid() || !scene.isLoaded)
+        {
+            return;
+        }
+
+        GameObject[] roots = scene.GetRootGameObjects();
+        Transform targetBgTrans = null;
+        for (int i = 0; i < roots.Length; i++)
+        {
+            targetBgTrans = CariRekursif(roots[i].transform, "bg game level 2 listrik");
+            if (targetBgTrans != null)
+            {
+                break;
+            }
+        }
+
+        if (targetBgTrans == null)
+        {
+            return;
+        }
+
+        SpriteRenderer sr = targetBgTrans.GetComponent<SpriteRenderer>();
+        if (sr == null || sr.sprite == null)
+        {
+            return;
+        }
+
+        Vector2 ukuranSprite = sr.sprite.bounds.size;
+        if (ukuranSprite.x <= 0.01f || ukuranSprite.y <= 0.01f)
+        {
+            return;
+        }
+
+        Camera cam = Camera.main;
+        float orthoSize = (cam != null && cam.orthographic) ? cam.orthographicSize : 5f;
+        Vector3 posCam = cam != null ? cam.transform.position : new Vector3(0f, 0f, -10f);
+
+        float tinggiKamera = orthoSize * 2f;
+        float rasio = (Application.isPlaying && cam != null && cam.aspect > 0.01f) ? cam.aspect : (16f / 9f);
+        float lebarKamera = tinggiKamera * rasio;
+
+        float skalaSeragam = Mathf.Max(lebarKamera / ukuranSprite.x, tinggiKamera / ukuranSprite.y) * 1.001f;
+        Vector3 targetPos = new Vector3(posCam.x, posCam.y, 0f);
+        Vector3 targetScale = new Vector3(skalaSeragam, skalaSeragam, 1f);
+
+        if (Vector3.Distance(targetBgTrans.position, targetPos) > 0.005f)
+        {
+            targetBgTrans.position = targetPos;
+        }
+
+        if (Vector3.Distance(targetBgTrans.localScale, targetScale) > 0.005f)
+        {
+            targetBgTrans.localScale = targetScale;
+        }
     }
 
     public static void PerbaikiAreaTanamJikaPerlu(Scene scene)
@@ -161,6 +222,7 @@ public static class AreaTanamLevel3Helper
 
         Scene activeScene = SceneManager.GetActiveScene();
         PerbaikiAreaTanamJikaPerlu(activeScene);
+        PerbaikiBgLevel2ListrikJikaPerlu(activeScene);
     }
 #endif
 }

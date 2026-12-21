@@ -37,13 +37,16 @@ EditorBuildSettings:
     guid: f1ec76fbe57fb9e4a9f440c84f8340ee
   - enabled: 1
     path: Assets/Scenes/Level2/Level2_Materi.unity
-    guid: b3f4dda321b9fa8448a7e170ddfc645a
+    guid: b4642a3f775dbe44181e2db8a576e774
   - enabled: 1
-    path: Assets/Scenes/Level2/Level2_GameAreaKelas.unity
+    path: Assets/Scenes/Level2/Level2_GameHematListrik.unity
+    guid: e4caac228e5ee0343bde8d40443fa570
+  - enabled: 1
+    path: Assets/Scenes/Level2/Level2_GameHematAir.unity
     guid: d7276c279db3d614b8cd2bc86c4cdc2f
   - enabled: 1
     path: Assets/Scenes/Level2/Level2_Kuis.unity
-    guid: 3b7e35c8444c4d4409a95cae9163e92e
+    guid: 0882380def78b3a468bb5e1a071c3f1c
   - enabled: 1
     path: Assets/Scenes/Level3/Level3_Cutscene.unity
     guid: 16e8c8a4ec2a850478ec3bae00bea859
