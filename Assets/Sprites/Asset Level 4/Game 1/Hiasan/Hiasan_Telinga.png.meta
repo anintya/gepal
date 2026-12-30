@@ -1,0 +1,3718 @@
+fileFormatVersion: 2
+guid: 1c9911dc2dade0d4db3d0589aabb231e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7440338816519228447
+    second: Hiasan_Telinga_0
+  - first:
+      213: 3150260402175441756
+    second: Hiasan_Telinga_1
+  - first:
+      213: -1570295481284611205
+    second: Hiasan_Telinga_2
+  - first:
+      213: -7817371690257414058
+    second: Hiasan_Telinga_3
+  - first:
+      213: 3913592275940649708
+    second: Hiasan_Telinga_4
+  - first:
+      213: 3618640947085419358
+    second: Hiasan_Telinga_5
+  - first:
+      213: -7609204205675267850
+    second: Hiasan_Telinga_6
+  - first:
+      213: 1071223002205927303
+    second: Hiasan_Telinga_7
+  - first:
+      213: -2089892860183828568
+    second: Hiasan_Telinga_8
+  - first:
+      213: 5789597987755107023
+    second: Hiasan_Telinga_9
+  - first:
+      213: 246426633055536742
+    second: Hiasan_Telinga_10
+  - first:
+      213: 6683399539576942382
+    second: Hiasan_Telinga_11
+  - first:
+      213: -1993189107904058828
+    second: Hiasan_Telinga_12
+  - first:
+      213: 5298029714663290163
+    second: Hiasan_Telinga_13
+  - first:
+      213: -3358105301720349260
+    second: Hiasan_Telinga_14
+  - first:
+      213: -1788843158216353713
+    second: Hiasan_Telinga_15
+  - first:
+      213: 173326435621807453
+    second: Hiasan_Telinga_16
+  - first:
+      213: -3924184708616334448
+    second: Hiasan_Telinga_17
+  - first:
+      213: 6363488428817302757
+    second: Hiasan_Telinga_18
+  - first:
+      213: -1622026354185931120
+    second: Hiasan_Telinga_19
+  - first:
+      213: 4371722482943682523
+    second: Hiasan_Telinga_20
+  - first:
+      213: -1291903312590321269
+    second: Hiasan_Telinga_21
+  - first:
+      213: -6370334022655230084
+    second: Hiasan_Telinga_22
+  - first:
+      213: 7536035802449141528
+    second: Hiasan_Telinga_23
+  - first:
+      213: -5146067251593825919
+    second: Hiasan_Telinga_24
+  - first:
+      213: -6383706152560909295
+    second: Hiasan_Telinga_25
+  - first:
+      213: 6798556019115197258
+    second: Hiasan_Telinga_26
+  - first:
+      213: 6030408801386731309
+    second: Hiasan_Telinga_27
+  - first:
+      213: -8304631797337978791
+    second: Hiasan_Telinga_28
+  - first:
+      213: 5664833279526367297
+    second: Hiasan_Telinga_29
+  - first:
+      213: -7324338838103832591
+    second: Hiasan_Telinga_30
+  - first:
+      213: -5141859686860910823
+    second: Hiasan_Telinga_31
+  - first:
+      213: 7852240519150995534
+    second: Hiasan_Telinga_32
+  - first:
+      213: -555787325381080564
+    second: Hiasan_Telinga_33
+  - first:
+      213: -7331551810838064626
+    second: Hiasan_Telinga_34
+  - first:
+      213: -6183462481667040662
+    second: Hiasan_Telinga_35
+  - first:
+      213: -238989523713897963
+    second: Hiasan_Telinga_36
+  - first:
+      213: 4340266327046441624
+    second: Hiasan_Telinga_37
+  - first:
+      213: -7363100372428982540
+    second: Hiasan_Telinga_38
+  - first:
+      213: 3869535193194874261
+    second: Hiasan_Telinga_39
+  - first:
+      213: 8709960950096229610
+    second: Hiasan_Telinga_40
+  - first:
+      213: -4466464108710401584
+    second: Hiasan_Telinga_41
+  - first:
+      213: -8657772489922995993
+    second: Hiasan_Telinga_42
+  - first:
+      213: -1271063105486198314
+    second: Hiasan_Telinga_43
+  - first:
+      213: 622430746558893443
+    second: Hiasan_Telinga_44
+  - first:
+      213: 4735819055564433884
+    second: Hiasan_Telinga_45
+  - first:
+      213: -1450035321166401110
+    second: Hiasan_Telinga_46
+  - first:
+      213: -6318834984729562289
+    second: Hiasan_Telinga_47
+  - first:
+      213: 6684565713671674719
+    second: Hiasan_Telinga_48
+  - first:
+      213: -5147088377013147358
+    second: Hiasan_Telinga_49
+  - first:
+      213: -4292032000650314892
+    second: Hiasan_Telinga_50
+  - first:
+      213: -3967200941190742302
+    second: Hiasan_Telinga_51
+  - first:
+      213: -6132081508545793972
+    second: Hiasan_Telinga_52
+  - first:
+      213: -7308245272574835818
+    second: Hiasan_Telinga_53
+  - first:
+      213: -534185310223752841
+    second: Hiasan_Telinga_54
+  - first:
+      213: 5253286270281898366
+    second: Hiasan_Telinga_55
+  - first:
+      213: 5023951162803741704
+    second: Hiasan_Telinga_56
+  - first:
+      213: 8508790622220650296
+    second: Hiasan_Telinga_57
+  - first:
+      213: -3654312549117644960
+    second: Hiasan_Telinga_58
+  - first:
+      213: 3128667467512392715
+    second: Hiasan_Telinga_59
+  - first:
+      213: -3790811639031343744
+    second: Hiasan_Telinga_60
+  - first:
+      213: -9193290638570385318
+    second: Hiasan_Telinga_61
+  - first:
+      213: 2675921148336792872
+    second: Hiasan_Telinga_62
+  - first:
+      213: -8671189232023127117
+    second: Hiasan_Telinga_63
+  - first:
+      213: 14082209443779822
+    second: Hiasan_Telinga_64
+  - first:
+      213: 6920761000941314720
+    second: Hiasan_Telinga_65
+  - first:
+      213: -1550846260385551529
+    second: Hiasan_Telinga_66
+  - first:
+      213: -7187915823101059051
+    second: Hiasan_Telinga_67
+  - first:
+      213: 7725468576042456927
+    second: Hiasan_Telinga_68
+  - first:
+      213: 3074412364732867060
+    second: Hiasan_Telinga_69
+  - first:
+      213: 6835617076375424161
+    second: Hiasan_Telinga_70
+  - first:
+      213: -5592294409178997768
+    second: Hiasan_Telinga_71
+  - first:
+      213: -3509072129436846693
+    second: Hiasan_Telinga_72
+  - first:
+      213: 8966965073250147868
+    second: Hiasan_Telinga_73
+  - first:
+      213: 3218472742713889326
+    second: Hiasan_Telinga_74
+  - first:
+      213: 2628181311101733005
+    second: Hiasan_Telinga_75
+  - first:
+      213: -2857451668166444161
+    second: Hiasan_Telinga_76
+  - first:
+      213: 944717950632989927
+    second: Hiasan_Telinga_77
+  - first:
+      213: -4078413778708444171
+    second: Hiasan_Telinga_78
+  - first:
+      213: -8921986856749680104
+    second: Hiasan_Telinga_79
+  - first:
+      213: -8546369322726557333
+    second: Hiasan_Telinga_80
+  - first:
+      213: -5709589634472850267
+    second: Hiasan_Telinga_81
+  - first:
+      213: 5377191651649315989
+    second: Hiasan_Telinga_82
+  - first:
+      213: 5737315900411695632
+    second: Hiasan_Telinga_83
+  - first:
+      213: -4394019133312313062
+    second: Hiasan_Telinga_84
+  - first:
+      213: 4345342020095295337
+    second: Hiasan_Telinga_85
+  - first:
+      213: 4004991839906861609
+    second: Hiasan_Telinga_86
+  - first:
+      213: -5234738770825197452
+    second: Hiasan_Telinga_87
+  - first:
+      213: 2545247568586376238
+    second: Hiasan_Telinga_88
+  - first:
+      213: 4714069711436099842
+    second: Hiasan_Telinga_89
+  - first:
+      213: 4837252528904666218
+    second: Hiasan_Telinga_90
+  - first:
+      213: 5197110904382436431
+    second: Hiasan_Telinga_91
+  - first:
+      213: -4318558675892193141
+    second: Hiasan_Telinga_92
+  - first:
+      213: -6429499141448598882
+    second: Hiasan_Telinga_93
+  - first:
+      213: 6027015083653614616
+    second: Hiasan_Telinga_94
+  - first:
+      213: 7704170681153024556
+    second: Hiasan_Telinga_95
+  - first:
+      213: 104908541980896711
+    second: Hiasan_Telinga_96
+  - first:
+      213: -1867369732806297959
+    second: Hiasan_Telinga_97
+  - first:
+      213: -7412081513118444102
+    second: Hiasan_Telinga_98
+  - first:
+      213: -4684898987209164664
+    second: Hiasan_Telinga_99
+  - first:
+      213: -2612713455885295543
+    second: Hiasan_Telinga_100
+  - first:
+      213: 5404560287865870329
+    second: Hiasan_Telinga_101
+  - first:
+      213: 4847883148396267661
+    second: Hiasan_Telinga_102
+  - first:
+      213: 4219533246013809322
+    second: Hiasan_Telinga_103
+  - first:
+      213: 5053343707057837019
+    second: Hiasan_Telinga_104
+  - first:
+      213: -7813883329325779743
+    second: Hiasan_Telinga_105
+  - first:
+      213: -1451341301230418669
+    second: Hiasan_Telinga_106
+  - first:
+      213: 8197554407273426180
+    second: Hiasan_Telinga_107
+  - first:
+      213: 6056883640820214644
+    second: Hiasan_Telinga_108
+  - first:
+      213: 5172085919695208527
+    second: Hiasan_Telinga_109
+  - first:
+      213: -2293885866548942740
+    second: Hiasan_Telinga_110
+  - first:
+      213: 467621243241651785
+    second: Hiasan_Telinga_111
+  - first:
+      213: 18903759437639697
+    second: Hiasan_Telinga_112
+  - first:
+      213: -1793139905211375716
+    second: Hiasan_Telinga_113
+  - first:
+      213: 9087492877987461827
+    second: Hiasan_Telinga_114
+  - first:
+      213: -8005515629808670242
+    second: Hiasan_Telinga_115
+  - first:
+      213: 1881436229822073872
+    second: Hiasan_Telinga_116
+  - first:
+      213: 6285625217130440810
+    second: Hiasan_Telinga_117
+  - first:
+      213: -3913676158045876417
+    second: Hiasan_Telinga_118
+  - first:
+      213: -6705791526600627386
+    second: Hiasan_Telinga_119
+  - first:
+      213: 2863385821177094715
+    second: Hiasan_Telinga_120
+  - first:
+      213: 3265843124638592174
+    second: Hiasan_Telinga_121
+  - first:
+      213: 2703744909864097757
+    second: Hiasan_Telinga_122
+  - first:
+      213: -6670113143119961925
+    second: Hiasan_Telinga_123
+  - first:
+      213: 7794421045364241718
+    second: Hiasan_Telinga_124
+  - first:
+      213: -3275859125478339335
+    second: Hiasan_Telinga_125
+  - first:
+      213: -3378222363409215058
+    second: Hiasan_Telinga_126
+  - first:
+      213: 2144934740756584249
+    second: Hiasan_Telinga_127
+  - first:
+      213: 5353676315117848652
+    second: Hiasan_Telinga_128
+  - first:
+      213: 7233784562125953167
+    second: Hiasan_Telinga_129
+  - first:
+      213: 4005858122660333065
+    second: Hiasan_Telinga_130
+  - first:
+      213: 3673947186577169330
+    second: Hiasan_Telinga_131
+  - first:
+      213: 5207592251397161675
+    second: Hiasan_Telinga_132
+  - first:
+      213: 8983534856377060410
+    second: Hiasan_Telinga_133
+  - first:
+      213: -7011766888154408318
+    second: Hiasan_Telinga_134
+  - first:
+      213: 5128426437269152916
+    second: Hiasan_Telinga_135
+  - first:
+      213: -8264012549974728125
+    second: Hiasan_Telinga_136
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hiasan_Telinga_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1938
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e332d8544b9eb890800000000000000
+      internalID: -7440338816519228447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_1
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 2026
+        width: 118
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b75ad1529f7bb20800000000000000
+      internalID: 3150260402175441756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_2
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 0
+        width: 1199
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7331ad5490353ae0800000000000000
+      internalID: -1570295481284611205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_3
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 2016
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658030daddd138390800000000000000
+      internalID: -7817371690257414058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 897
+        height: 1731
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceaa72b907fdf4630800000000000000
+      internalID: 3913592275940649708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 146
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53a5bcd4cef73230800000000000000
+      internalID: 3618640947085419358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 82
+        width: 44
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f83159171da66690800000000000000
+      internalID: -7609204205675267850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 84
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78736b915afbdde00800000000000000
+      internalID: 1071223002205927303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 78
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a72e1234853ff2e0800000000000000
+      internalID: -2089892860183828568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 65
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc2a57cf1b8c85050800000000000000
+      internalID: 5789597987755107023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 55
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666887697bb7b6300800000000000000
+      internalID: 246426633055536742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f2e78987430cc50800000000000000
+      internalID: 6683399539576942382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 66
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a63351115c654e0800000000000000
+      internalID: -1993189107904058828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_13
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 75
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33538ff84f1668940800000000000000
+      internalID: 5298029714663290163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_14
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 149
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b54a94250d9561d0800000000000000
+      internalID: -3358105301720349260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_15
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 80
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4850a310a0cc27e0800000000000000
+      internalID: -1788843158216353713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 52
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d552c619977c76200800000000000000
+      internalID: 173326435621807453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_17
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 144
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09357e97cce7a89c0800000000000000
+      internalID: -3924184708616334448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_18
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 57
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4c6f3c207af4850800000000000000
+      internalID: 6363488428817302757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_19
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 75
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096fc6eef976d79e0800000000000000
+      internalID: -1622026354185931120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_20
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 61
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd762749f6a7bac30800000000000000
+      internalID: 4371722482943682523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_21
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 48
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8947e038cc321ee0800000000000000
+      internalID: -1291903312590321269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_22
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 52
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fbc0735f60897a0800000000000000
+      internalID: -6370334022655230084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_23
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 49
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f5b9b72a0659860800000000000000
+      internalID: 7536035802449141528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_24
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 105
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181ba76891f7598b0800000000000000
+      internalID: -5146067251593825919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_25
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 144
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114a12a93158867a0800000000000000
+      internalID: -6383706152560909295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_26
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 127
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4384f8dda2595e50800000000000000
+      internalID: 6798556019115197258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_27
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 107
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d279b09bad050b350800000000000000
+      internalID: 6030408801386731309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_28
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 74
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9588141516500cc80800000000000000
+      internalID: -8304631797337978791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_29
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 59
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140faf9aad78d9e40800000000000000
+      internalID: 5664833279526367297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_30
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 44
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7493cf1a8ba5a90800000000000000
+      internalID: -7324338838103832591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_31
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 120
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f01c78bd174a8b0800000000000000
+      internalID: -5141859686860910823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_32
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 21
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e488ce23623c8fc60800000000000000
+      internalID: 7852240519150995534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_33
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 52
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a0ffb4f527948f0800000000000000
+      internalID: -555787325381080564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_34
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 100
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0210a6e878114a90800000000000000
+      internalID: -7331551810838064626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_35
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 64
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ad74262adef2aa0800000000000000
+      internalID: -6183462481667040662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_36
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 14
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a4efd5b40feacf0800000000000000
+      internalID: -238989523713897963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_37
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a413e8a39bb3c30800000000000000
+      internalID: 4340266327046441624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_38
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 16
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6f2dff83301d990800000000000000
+      internalID: -7363100372428982540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_39
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595c04ca1c953b530800000000000000
+      internalID: 3869535193194874261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_40
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 5
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae47206365fffd870800000000000000
+      internalID: 8709960950096229610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_41
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 3
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9e846be8ee302c0800000000000000
+      internalID: -4466464108710401584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_42
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 5
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e89dff8ac969d780800000000000000
+      internalID: -8657772489922995993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_43
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 64
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9e36607d64c5ee0800000000000000
+      internalID: -1271063105486198314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_44
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 306
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d8ce9577153a800800000000000000
+      internalID: 622430746558893443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_45
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 207
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9a17fe65209b140800000000000000
+      internalID: 4735819055564433884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_46
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 294
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa17b1ade8070ebe0800000000000000
+      internalID: -1450035321166401110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_47
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 330
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4332ec5f0dfe48a0800000000000000
+      internalID: -6318834984729562289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_48
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 344
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bd729a91954cc50800000000000000
+      internalID: 6684565713671674719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_49
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 117
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229e69c346ed198b0800000000000000
+      internalID: -5147088377013147358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_50
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 67
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bf0a4b2a3af64c0800000000000000
+      internalID: -4292032000650314892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_51
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 3
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eefabb53cba1f8c0800000000000000
+      internalID: -3967200941190742302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_52
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 160
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40f26d6b5876eaa0800000000000000
+      internalID: -6132081508545793972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_53
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 271
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693cfb435a5e39a90800000000000000
+      internalID: -7308245272574835818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_54
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 248
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771a1e36a413698f0800000000000000
+      internalID: -534185310223752841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_55
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 214
+        width: 44
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79d69b970c67e840800000000000000
+      internalID: 5253286270281898366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_56
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 183
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804e3dbe6f8a8b540800000000000000
+      internalID: 5023951162803741704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_57
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 260
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83703a94dfb451670800000000000000
+      internalID: 8508790622220650296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_58
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 211
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f27931916494dc0800000000000000
+      internalID: -3654312549117644960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_59
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 219
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ca56d3c724b6b20800000000000000
+      internalID: 3128667467512392715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_60
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 274
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085de1d16e4546bc0800000000000000
+      internalID: -3790811639031343744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_61
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 267
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5096135fdeda6080800000000000000
+      internalID: -9193290638570385318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_62
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 214
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825e1955b18c22520800000000000000
+      internalID: 2675921148336792872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_63
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 267
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbb11dd55fb9a780800000000000000
+      internalID: -8671189232023127117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_64
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 190
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee49c83e1b7023000800000000000000
+      internalID: 14082209443779822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_65
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 286
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2eb7c667b7b0060800000000000000
+      internalID: 6920761000941314720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_66
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 323
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75be97cfa894a7ae0800000000000000
+      internalID: -1550846260385551529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_67
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 298
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510e6a064a46f3c90800000000000000
+      internalID: -7187915823101059051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_68
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 267
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5714761db0663b60800000000000000
+      internalID: 7725468576042456927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_69
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 285
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1a8fcb1c18aaa20800000000000000
+      internalID: 3074412364732867060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_70
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 236
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac83f9a38dfcde50800000000000000
+      internalID: 6835617076375424161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_71
+      rect:
+        serializedVersion: 2
+        x: 1797
+        y: 237
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb9b753ddd2462b0800000000000000
+      internalID: -5592294409178997768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_72
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 288
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9571b97d754d4fc0800000000000000
+      internalID: -3509072129436846693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_73
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 225
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ed860a93f017c70800000000000000
+      internalID: 8966965073250147868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_74
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 208
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e221db448ef4aac20800000000000000
+      internalID: 3218472742713889326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_75
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 272
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d880a8d4afc297420800000000000000
+      internalID: 2628181311101733005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_76
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 260
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b7714e8da4858d0800000000000000
+      internalID: -2857451668166444161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_77
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 249
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e41a6488ff4c1d00800000000000000
+      internalID: 944717950632989927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_78
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 179
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb4601d6409667c0800000000000000
+      internalID: -4078413778708444171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_79
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 256
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a3bb8793cbe2480800000000000000
+      internalID: -8921986856749680104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_80
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 202
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69769fa162356980800000000000000
+      internalID: -8546369322726557333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_81
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 219
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac4ef76a7673c0b0800000000000000
+      internalID: -5709589634472850267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_82
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 278
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594e0cd415f9f9a40800000000000000
+      internalID: 5377191651649315989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_83
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 227
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0125d30f96a0f9f40800000000000000
+      internalID: 5737315900411695632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_84
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 320
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1956a6f0ee4503c0800000000000000
+      internalID: -4394019133312313062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_85
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 294
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96fbb5f6b81cd4c30800000000000000
+      internalID: 4345342020095295337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_86
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 274
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9229cf9ebd6949730800000000000000
+      internalID: 4004991839906861609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_87
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 38
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478cff0a2d87a57b0800000000000000
+      internalID: -5234738770825197452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_88
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 29
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e248407ad29825320800000000000000
+      internalID: 2545247568586376238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_89
+      rect:
+        serializedVersion: 2
+        x: 1883
+        y: 44
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201b3942d6dbb6140800000000000000
+      internalID: 4714069711436099842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_90
+      rect:
+        serializedVersion: 2
+        x: 1883
+        y: 8
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cf832db8f512340800000000000000
+      internalID: 4837252528904666218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_91
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 42
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44360205d8df1840800000000000000
+      internalID: 5197110904382436431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_92
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 3
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88b3c5d3c56114c0800000000000000
+      internalID: -4318558675892193141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_93
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 24
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9af6468894d5c6a0800000000000000
+      internalID: -6429499141448598882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_94
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 36
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c481d394244a350800000000000000
+      internalID: 6027015083653614616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_95
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 2
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22fa138a66baea60800000000000000
+      internalID: 7704170681153024556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_96
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 31
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdecaa53c5b47100800000000000000
+      internalID: 104908541980896711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_97
+      rect:
+        serializedVersion: 2
+        x: 1899
+        y: 18
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996b3cb2f15c516e0800000000000000
+      internalID: -1867369732806297959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_98
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 32
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5d55c722ff22990800000000000000
+      internalID: -7412081513118444102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_99
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 19
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8887fca5135ebfeb0800000000000000
+      internalID: -4684898987209164664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_100
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 12
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940e21264f6cdbbd0800000000000000
+      internalID: -2612713455885295543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_101
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 3
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f79d6d72fad00b40800000000000000
+      internalID: 5404560287865870329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_102
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 50
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8803ccc904274340800000000000000
+      internalID: 4847883148396267661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_103
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 47
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2aa96912bce8a30800000000000000
+      internalID: 4219533246013809322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_104
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 0
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3532be355112640800000000000000
+      internalID: 5053343707057837019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_105
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 19
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4b03ff2828f8390800000000000000
+      internalID: -7813883329325779743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_106
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 37
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315ce4ca6cccbdbe0800000000000000
+      internalID: -1451341301230418669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_107
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 48
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d68780d4093c170800000000000000
+      internalID: 8197554407273426180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_108
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 32
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ba6f0a49f5e0450800000000000000
+      internalID: 6056883640820214644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_109
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 17
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f408b37bdb0f6c740800000000000000
+      internalID: 5172085919695208527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_110
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 6
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68af0935fa7a20e0800000000000000
+      internalID: -2293885866548942740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_111
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 33
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e58dc0b035d7600800000000000000
+      internalID: 467621243241651785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_112
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 24
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110333a7ed8234000800000000000000
+      internalID: 18903759437639697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_113
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 46
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f5c45b1cc7d17e0800000000000000
+      internalID: -1793139905211375716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_114
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 16
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cab55bff924d1e70800000000000000
+      internalID: 9087492877987461827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_115
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 9
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9aa6123f1b6e090800000000000000
+      internalID: -8005515629808670242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_116
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 27
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c481268443c1a10800000000000000
+      internalID: 1881436229822073872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_117
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 0
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a682c4215d60b3750800000000000000
+      internalID: 6285625217130440810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_118
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 20
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f82c11544dfa9c0800000000000000
+      internalID: -3913676158045876417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_119
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 85
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b2527a22e30f2a0800000000000000
+      internalID: -6705791526600627386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_120
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 20
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32a626cb3accb720800000000000000
+      internalID: 2863385821177094715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_121
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 0
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac2c38c40b925d20800000000000000
+      internalID: 3265843124638592174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_122
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 24
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd758b3aba1a58520800000000000000
+      internalID: 2703744909864097757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_123
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 3
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0aba4af6ffe63a0800000000000000
+      internalID: -6670113143119961925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_124
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 17
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635b3c6e4a85b2c60800000000000000
+      internalID: 7794421045364241718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_125
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 0
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc44ab4b7fc982d0800000000000000
+      internalID: -3275859125478339335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_126
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 2
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea196b8b8a42e11d0800000000000000
+      internalID: -3378222363409215058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_127
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 43
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937d03948c654cd10800000000000000
+      internalID: 2144934740756584249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_128
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 71
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48850d5e341c4a40800000000000000
+      internalID: 5353676315117848652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_129
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 57
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88d837abb0936460800000000000000
+      internalID: 7233784562125953167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_130
+      rect:
+        serializedVersion: 2
+        x: 1996
+        y: 36
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90648c51dbaa79730800000000000000
+      internalID: 4005858122660333065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_131
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 44
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb5a73308b7cf230800000000000000
+      internalID: 3673947186577169330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_132
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 40
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2ca97cf85154840800000000000000
+      internalID: 5207592251397161675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_133
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 296
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cc1b5ea5debac70800000000000000
+      internalID: 8983534856377060410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_134
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 40
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ad5b74a2331be90800000000000000
+      internalID: -7011766888154408318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_135
+      rect:
+        serializedVersion: 2
+        x: 2021
+        y: 43
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49466225ca4db2740800000000000000
+      internalID: 5128426437269152916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Telinga_136
+      rect:
+        serializedVersion: 2
+        x: 2031
+        y: 34
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342e263de54505d80800000000000000
+      internalID: -8264012549974728125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hiasan_Telinga_0: -7440338816519228447
+      Hiasan_Telinga_1: 3150260402175441756
+      Hiasan_Telinga_10: 246426633055536742
+      Hiasan_Telinga_100: -2612713455885295543
+      Hiasan_Telinga_101: 5404560287865870329
+      Hiasan_Telinga_102: 4847883148396267661
+      Hiasan_Telinga_103: 4219533246013809322
+      Hiasan_Telinga_104: 5053343707057837019
+      Hiasan_Telinga_105: -7813883329325779743
+      Hiasan_Telinga_106: -1451341301230418669
+      Hiasan_Telinga_107: 8197554407273426180
+      Hiasan_Telinga_108: 6056883640820214644
+      Hiasan_Telinga_109: 5172085919695208527
+      Hiasan_Telinga_11: 6683399539576942382
+      Hiasan_Telinga_110: -2293885866548942740
+      Hiasan_Telinga_111: 467621243241651785
+      Hiasan_Telinga_112: 18903759437639697
+      Hiasan_Telinga_113: -1793139905211375716
+      Hiasan_Telinga_114: 9087492877987461827
+      Hiasan_Telinga_115: -8005515629808670242
+      Hiasan_Telinga_116: 1881436229822073872
+      Hiasan_Telinga_117: 6285625217130440810
+      Hiasan_Telinga_118: -3913676158045876417
+      Hiasan_Telinga_119: -6705791526600627386
+      Hiasan_Telinga_12: -1993189107904058828
+      Hiasan_Telinga_120: 2863385821177094715
+      Hiasan_Telinga_121: 3265843124638592174
+      Hiasan_Telinga_122: 2703744909864097757
+      Hiasan_Telinga_123: -6670113143119961925
+      Hiasan_Telinga_124: 7794421045364241718
+      Hiasan_Telinga_125: -3275859125478339335
+      Hiasan_Telinga_126: -3378222363409215058
+      Hiasan_Telinga_127: 2144934740756584249
+      Hiasan_Telinga_128: 5353676315117848652
+      Hiasan_Telinga_129: 7233784562125953167
+      Hiasan_Telinga_13: 5298029714663290163
+      Hiasan_Telinga_130: 4005858122660333065
+      Hiasan_Telinga_131: 3673947186577169330
+      Hiasan_Telinga_132: 5207592251397161675
+      Hiasan_Telinga_133: 8983534856377060410
+      Hiasan_Telinga_134: -7011766888154408318
+      Hiasan_Telinga_135: 5128426437269152916
+      Hiasan_Telinga_136: -8264012549974728125
+      Hiasan_Telinga_14: -3358105301720349260
+      Hiasan_Telinga_15: -1788843158216353713
+      Hiasan_Telinga_16: 173326435621807453
+      Hiasan_Telinga_17: -3924184708616334448
+      Hiasan_Telinga_18: 6363488428817302757
+      Hiasan_Telinga_19: -1622026354185931120
+      Hiasan_Telinga_2: -1570295481284611205
+      Hiasan_Telinga_20: 4371722482943682523
+      Hiasan_Telinga_21: -1291903312590321269
+      Hiasan_Telinga_22: -6370334022655230084
+      Hiasan_Telinga_23: 7536035802449141528
+      Hiasan_Telinga_24: -5146067251593825919
+      Hiasan_Telinga_25: -6383706152560909295
+      Hiasan_Telinga_26: 6798556019115197258
+      Hiasan_Telinga_27: 6030408801386731309
+      Hiasan_Telinga_28: -8304631797337978791
+      Hiasan_Telinga_29: 5664833279526367297
+      Hiasan_Telinga_3: -7817371690257414058
+      Hiasan_Telinga_30: -7324338838103832591
+      Hiasan_Telinga_31: -5141859686860910823
+      Hiasan_Telinga_32: 7852240519150995534
+      Hiasan_Telinga_33: -555787325381080564
+      Hiasan_Telinga_34: -7331551810838064626
+      Hiasan_Telinga_35: -6183462481667040662
+      Hiasan_Telinga_36: -238989523713897963
+      Hiasan_Telinga_37: 4340266327046441624
+      Hiasan_Telinga_38: -7363100372428982540
+      Hiasan_Telinga_39: 3869535193194874261
+      Hiasan_Telinga_4: 3913592275940649708
+      Hiasan_Telinga_40: 8709960950096229610
+      Hiasan_Telinga_41: -4466464108710401584
+      Hiasan_Telinga_42: -8657772489922995993
+      Hiasan_Telinga_43: -1271063105486198314
+      Hiasan_Telinga_44: 622430746558893443
+      Hiasan_Telinga_45: 4735819055564433884
+      Hiasan_Telinga_46: -1450035321166401110
+      Hiasan_Telinga_47: -6318834984729562289
+      Hiasan_Telinga_48: 6684565713671674719
+      Hiasan_Telinga_49: -5147088377013147358
+      Hiasan_Telinga_5: 3618640947085419358
+      Hiasan_Telinga_50: -4292032000650314892
+      Hiasan_Telinga_51: -3967200941190742302
+      Hiasan_Telinga_52: -6132081508545793972
+      Hiasan_Telinga_53: -7308245272574835818
+      Hiasan_Telinga_54: -534185310223752841
+      Hiasan_Telinga_55: 5253286270281898366
+      Hiasan_Telinga_56: 5023951162803741704
+      Hiasan_Telinga_57: 8508790622220650296
+      Hiasan_Telinga_58: -3654312549117644960
+      Hiasan_Telinga_59: 3128667467512392715
+      Hiasan_Telinga_6: -7609204205675267850
+      Hiasan_Telinga_60: -3790811639031343744
+      Hiasan_Telinga_61: -9193290638570385318
+      Hiasan_Telinga_62: 2675921148336792872
+      Hiasan_Telinga_63: -8671189232023127117
+      Hiasan_Telinga_64: 14082209443779822
+      Hiasan_Telinga_65: 6920761000941314720
+      Hiasan_Telinga_66: -1550846260385551529
+      Hiasan_Telinga_67: -7187915823101059051
+      Hiasan_Telinga_68: 7725468576042456927
+      Hiasan_Telinga_69: 3074412364732867060
+      Hiasan_Telinga_7: 1071223002205927303
+      Hiasan_Telinga_70: 6835617076375424161
+      Hiasan_Telinga_71: -5592294409178997768
+      Hiasan_Telinga_72: -3509072129436846693
+      Hiasan_Telinga_73: 8966965073250147868
+      Hiasan_Telinga_74: 3218472742713889326
+      Hiasan_Telinga_75: 2628181311101733005
+      Hiasan_Telinga_76: -2857451668166444161
+      Hiasan_Telinga_77: 944717950632989927
+      Hiasan_Telinga_78: -4078413778708444171
+      Hiasan_Telinga_79: -8921986856749680104
+      Hiasan_Telinga_8: -2089892860183828568
+      Hiasan_Telinga_80: -8546369322726557333
+      Hiasan_Telinga_81: -5709589634472850267
+      Hiasan_Telinga_82: 5377191651649315989
+      Hiasan_Telinga_83: 5737315900411695632
+      Hiasan_Telinga_84: -4394019133312313062
+      Hiasan_Telinga_85: 4345342020095295337
+      Hiasan_Telinga_86: 4004991839906861609
+      Hiasan_Telinga_87: -5234738770825197452
+      Hiasan_Telinga_88: 2545247568586376238
+      Hiasan_Telinga_89: 4714069711436099842
+      Hiasan_Telinga_9: 5789597987755107023
+      Hiasan_Telinga_90: 4837252528904666218
+      Hiasan_Telinga_91: 5197110904382436431
+      Hiasan_Telinga_92: -4318558675892193141
+      Hiasan_Telinga_93: -6429499141448598882
+      Hiasan_Telinga_94: 6027015083653614616
+      Hiasan_Telinga_95: 7704170681153024556
+      Hiasan_Telinga_96: 104908541980896711
+      Hiasan_Telinga_97: -1867369732806297959
+      Hiasan_Telinga_98: -7412081513118444102
+      Hiasan_Telinga_99: -4684898987209164664
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

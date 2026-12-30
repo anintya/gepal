@@ -1,0 +1,832 @@
+fileFormatVersion: 2
+guid: cd8ade9018f73c844966d96189c79889
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8798159003942252752
+    second: Kaleng_Warna_Biru_0
+  - first:
+      213: 6651281754488606115
+    second: Kaleng_Warna_Biru_1
+  - first:
+      213: 195401378253589049
+    second: Kaleng_Warna_Biru_2
+  - first:
+      213: 4148737141595171154
+    second: Kaleng_Warna_Biru_3
+  - first:
+      213: 747560635111431536
+    second: Kaleng_Warna_Biru_4
+  - first:
+      213: -1411614571087646143
+    second: Kaleng_Warna_Biru_5
+  - first:
+      213: 6334928810718477585
+    second: Kaleng_Warna_Biru_6
+  - first:
+      213: -1367867177048071434
+    second: Kaleng_Warna_Biru_7
+  - first:
+      213: -3147778421065625309
+    second: Kaleng_Warna_Biru_8
+  - first:
+      213: -4642078881283300262
+    second: Kaleng_Warna_Biru_9
+  - first:
+      213: -637230847370276748
+    second: Kaleng_Warna_Biru_10
+  - first:
+      213: -4625717290705627351
+    second: Kaleng_Warna_Biru_11
+  - first:
+      213: -8112808580482927715
+    second: Kaleng_Warna_Biru_12
+  - first:
+      213: 3222048627623571276
+    second: Kaleng_Warna_Biru_13
+  - first:
+      213: -2248979951688029693
+    second: Kaleng_Warna_Biru_14
+  - first:
+      213: -5604687274036706473
+    second: Kaleng_Warna_Biru_15
+  - first:
+      213: -3010774256389038225
+    second: Kaleng_Warna_Biru_16
+  - first:
+      213: -5636362487650637499
+    second: Kaleng_Warna_Biru_17
+  - first:
+      213: -7965687030887184580
+    second: Kaleng_Warna_Biru_18
+  - first:
+      213: -7935875691812961592
+    second: Kaleng_Warna_Biru_19
+  - first:
+      213: -3414191056768641401
+    second: Kaleng_Warna_Biru_20
+  - first:
+      213: 8806120937042522229
+    second: Kaleng_Warna_Biru_21
+  - first:
+      213: 9068928512887116546
+    second: Kaleng_Warna_Biru_22
+  - first:
+      213: -2703061347122454520
+    second: Kaleng_Warna_Biru_23
+  - first:
+      213: 3684255198855783661
+    second: Kaleng_Warna_Biru_24
+  - first:
+      213: 5234623617453679293
+    second: Kaleng_Warna_Biru_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1933
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f0e942009a6e580800000000000000
+      internalID: -8798159003942252752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1959
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad845504891e4c50800000000000000
+      internalID: 6651281754488606115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_2
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1934
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a4d6ba48436b200800000000000000
+      internalID: 195401378253589049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_3
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1914
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259ef370376439930800000000000000
+      internalID: 4148737141595171154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_4
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1957
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07dd1e7df6edf5a00800000000000000
+      internalID: 747560635111431536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_5
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1928
+        width: 104
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1423e82d600f86ce0800000000000000
+      internalID: -1411614571087646143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_6
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1939
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d334080303ae750800000000000000
+      internalID: 6334928810718477585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_7
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1951
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2222cbc0c540de0800000000000000
+      internalID: -1367867177048071434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_8
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1931
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3215eb42438d054d0800000000000000
+      internalID: -3147778421065625309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_9
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1963
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5424cd2ad5049fb0800000000000000
+      internalID: -4642078881283300262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_10
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1950
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470d296abe91827f0800000000000000
+      internalID: -637230847370276748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_11
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1961
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927db18d1a62ecfb0800000000000000
+      internalID: -4625717290705627351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_12
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1946
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93f29d5493896f80800000000000000
+      internalID: -8112808580482927715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_13
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1997
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fa98ad72407bc20800000000000000
+      internalID: 3222048627623571276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_14
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1969
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ae8a846a40ac0e0800000000000000
+      internalID: -2248979951688029693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_15
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1988
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753c3e18e962832b0800000000000000
+      internalID: -5604687274036706473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_16
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 55
+        width: 1393
+        height: 1993
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f5a0df3c49736d0800000000000000
+      internalID: -3010774256389038225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_17
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1921
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5492f322e2e97c1b0800000000000000
+      internalID: -5636362487650637499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_18
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1762
+        width: 114
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37880479d1347190800000000000000
+      internalID: -7965687030887184580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1794
+        width: 54
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2c4d7ba1b1ed190800000000000000
+      internalID: -7935875691812961592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_20
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1874
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7865df1b25b5e90d0800000000000000
+      internalID: -3414191056768641401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_21
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1874
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570bc8dd550a53a70800000000000000
+      internalID: 8806120937042522229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1283
+        width: 61
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2035c08ee6e4bdd70800000000000000
+      internalID: 9068928512887116546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 652
+        width: 134
+        height: 447
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8006da6b60ccc7ad0800000000000000
+      internalID: -2703061347122454520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 254
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de46fa5559a112330800000000000000
+      internalID: 3684255198855783661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Biru_25
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 133
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db26233227e15a840800000000000000
+      internalID: 5234623617453679293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Kaleng_Warna_Biru_0: -8798159003942252752
+      Kaleng_Warna_Biru_1: 6651281754488606115
+      Kaleng_Warna_Biru_10: -637230847370276748
+      Kaleng_Warna_Biru_11: -4625717290705627351
+      Kaleng_Warna_Biru_12: -8112808580482927715
+      Kaleng_Warna_Biru_13: 3222048627623571276
+      Kaleng_Warna_Biru_14: -2248979951688029693
+      Kaleng_Warna_Biru_15: -5604687274036706473
+      Kaleng_Warna_Biru_16: -3010774256389038225
+      Kaleng_Warna_Biru_17: -5636362487650637499
+      Kaleng_Warna_Biru_18: -7965687030887184580
+      Kaleng_Warna_Biru_19: -7935875691812961592
+      Kaleng_Warna_Biru_2: 195401378253589049
+      Kaleng_Warna_Biru_20: -3414191056768641401
+      Kaleng_Warna_Biru_21: 8806120937042522229
+      Kaleng_Warna_Biru_22: 9068928512887116546
+      Kaleng_Warna_Biru_23: -2703061347122454520
+      Kaleng_Warna_Biru_24: 3684255198855783661
+      Kaleng_Warna_Biru_25: 5234623617453679293
+      Kaleng_Warna_Biru_3: 4148737141595171154
+      Kaleng_Warna_Biru_4: 747560635111431536
+      Kaleng_Warna_Biru_5: -1411614571087646143
+      Kaleng_Warna_Biru_6: 6334928810718477585
+      Kaleng_Warna_Biru_7: -1367867177048071434
+      Kaleng_Warna_Biru_8: -3147778421065625309
+      Kaleng_Warna_Biru_9: -4642078881283300262
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

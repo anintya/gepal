@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 09a95680933c55e4dbc5a995562137b0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7401329747063676593
+    second: Kaleng_Warna_Pink_0
+  - first:
+      213: 4287113902785106569
+    second: Kaleng_Warna_Pink_1
+  - first:
+      213: 2976862132089889018
+    second: Kaleng_Warna_Pink_2
+  - first:
+      213: 6907341138736983803
+    second: Kaleng_Warna_Pink_3
+  - first:
+      213: 7207850848333951209
+    second: Kaleng_Warna_Pink_4
+  - first:
+      213: -6017135339914561190
+    second: Kaleng_Warna_Pink_5
+  - first:
+      213: 1195523052990633374
+    second: Kaleng_Warna_Pink_6
+  - first:
+      213: -1187502177694155803
+    second: Kaleng_Warna_Pink_7
+  - first:
+      213: 7773973127576677178
+    second: Kaleng_Warna_Pink_8
+  - first:
+      213: 7804882584819784948
+    second: Kaleng_Warna_Pink_9
+  - first:
+      213: 3065179412109377137
+    second: Kaleng_Warna_Pink_10
+  - first:
+      213: -9155515867704881250
+    second: Kaleng_Warna_Pink_11
+  - first:
+      213: 237667585798587028
+    second: Kaleng_Warna_Pink_12
+  - first:
+      213: -277810306061115106
+    second: Kaleng_Warna_Pink_13
+  - first:
+      213: -3606957465973288537
+    second: Kaleng_Warna_Pink_14
+  - first:
+      213: 6165430684257102704
+    second: Kaleng_Warna_Pink_15
+  - first:
+      213: -2802751558699241153
+    second: Kaleng_Warna_Pink_16
+  - first:
+      213: -1411656520513133136
+    second: Kaleng_Warna_Pink_17
+  - first:
+      213: -2493713813477888158
+    second: Kaleng_Warna_Pink_18
+  - first:
+      213: 6077305106763234880
+    second: Kaleng_Warna_Pink_19
+  - first:
+      213: 2568780698549450145
+    second: Kaleng_Warna_Pink_20
+  - first:
+      213: -1211895659538540703
+    second: Kaleng_Warna_Pink_21
+  - first:
+      213: -7140636767549010643
+    second: Kaleng_Warna_Pink_22
+  - first:
+      213: -3013333546033040665
+    second: Kaleng_Warna_Pink_23
+  - first:
+      213: -8711705141494713556
+    second: Kaleng_Warna_Pink_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_0
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 1629
+        width: 105
+        height: 419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be1347e03ec6b660800000000000000
+      internalID: 7401329747063676593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_1
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 1889
+        width: 318
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98215276163ee7b30800000000000000
+      internalID: 4287113902785106569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1982
+        height: 1881
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0a7884650ff4920800000000000000
+      internalID: 2976862132089889018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_3
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 69
+        width: 133
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe2cd44b2ecbdf50800000000000000
+      internalID: 6907341138736983803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_4
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e071f0682e670460800000000000000
+      internalID: 7207850848333951209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_5
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 75
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5971fad947de7ca0800000000000000
+      internalID: -6017135339914561190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_6
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 0
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e951c4ee1e9579010800000000000000
+      internalID: 1195523052990633374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_7
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb7980af05258fe0800000000000000
+      internalID: -1187502177694155803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_8
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 64
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3be3aa0f53b2eb60800000000000000
+      internalID: 7773973127576677178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_9
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 73
+        width: 57
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcd0dddb53805c60800000000000000
+      internalID: 7804882584819784948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_10
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 73
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ebe9f6f64b98a20800000000000000
+      internalID: 3065179412109377137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_11
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 51
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f8ff983d211f080800000000000000
+      internalID: -9155515867704881250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_12
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 84
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492462af86d5c4300800000000000000
+      internalID: 237667585798587028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_13
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 77
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11e840aff4052cf0800000000000000
+      internalID: -277810306061115106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_14
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 70
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a118b09b4381fdc0800000000000000
+      internalID: -3606957465973288537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_15
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 95
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b207e9a82009550800000000000000
+      internalID: 6165430684257102704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_16
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 133
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f313f069e40aa19d0800000000000000
+      internalID: -2802751558699241153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_17
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 74
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b563f5bfd9c86ce0800000000000000
+      internalID: -1411656520513133136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_18
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 67
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f6a28bf7c846dd0800000000000000
+      internalID: -2493713813477888158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_19
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 62
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e3a40bbcce65450800000000000000
+      internalID: 6077305106763234880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_20
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 81
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a57be27f6426a320800000000000000
+      internalID: 2568780698549450145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_21
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 73
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1671e5c815b7e2fe0800000000000000
+      internalID: -1211895659538540703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_22
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 70
+        width: 58
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2dc52051bc57ec90800000000000000
+      internalID: -7140636767549010643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_23
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 70
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2beeeea1d7e26d0800000000000000
+      internalID: -3013333546033040665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Warna_Pink_24
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 69
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c237345945ec91780800000000000000
+      internalID: -8711705141494713556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Kaleng_Warna_Pink_0: 7401329747063676593
+      Kaleng_Warna_Pink_1: 4287113902785106569
+      Kaleng_Warna_Pink_10: 3065179412109377137
+      Kaleng_Warna_Pink_11: -9155515867704881250
+      Kaleng_Warna_Pink_12: 237667585798587028
+      Kaleng_Warna_Pink_13: -277810306061115106
+      Kaleng_Warna_Pink_14: -3606957465973288537
+      Kaleng_Warna_Pink_15: 6165430684257102704
+      Kaleng_Warna_Pink_16: -2802751558699241153
+      Kaleng_Warna_Pink_17: -1411656520513133136
+      Kaleng_Warna_Pink_18: -2493713813477888158
+      Kaleng_Warna_Pink_19: 6077305106763234880
+      Kaleng_Warna_Pink_2: 2976862132089889018
+      Kaleng_Warna_Pink_20: 2568780698549450145
+      Kaleng_Warna_Pink_21: -1211895659538540703
+      Kaleng_Warna_Pink_22: -7140636767549010643
+      Kaleng_Warna_Pink_23: -3013333546033040665
+      Kaleng_Warna_Pink_24: -8711705141494713556
+      Kaleng_Warna_Pink_3: 6907341138736983803
+      Kaleng_Warna_Pink_4: 7207850848333951209
+      Kaleng_Warna_Pink_5: -6017135339914561190
+      Kaleng_Warna_Pink_6: 1195523052990633374
+      Kaleng_Warna_Pink_7: -1187502177694155803
+      Kaleng_Warna_Pink_8: 7773973127576677178
+      Kaleng_Warna_Pink_9: 7804882584819784948
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

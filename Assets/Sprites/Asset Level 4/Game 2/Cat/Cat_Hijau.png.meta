@@ -1,0 +1,1586 @@
+fileFormatVersion: 2
+guid: 24240d5087874fa45a37223d5c84a5b6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5378146991743807132
+    second: Cat_Hijau_0
+  - first:
+      213: 157996793831672291
+    second: Cat_Hijau_1
+  - first:
+      213: -7901711808411298943
+    second: Cat_Hijau_2
+  - first:
+      213: 232329142734818169
+    second: Cat_Hijau_3
+  - first:
+      213: -2276022180712369859
+    second: Cat_Hijau_4
+  - first:
+      213: 2911456754975668760
+    second: Cat_Hijau_5
+  - first:
+      213: 3052451259435560789
+    second: Cat_Hijau_6
+  - first:
+      213: -5108731124590827529
+    second: Cat_Hijau_7
+  - first:
+      213: 6583232668539906771
+    second: Cat_Hijau_8
+  - first:
+      213: 3209183496524164179
+    second: Cat_Hijau_9
+  - first:
+      213: -5808661118901641016
+    second: Cat_Hijau_10
+  - first:
+      213: 925397298682614624
+    second: Cat_Hijau_11
+  - first:
+      213: -3999255359814473690
+    second: Cat_Hijau_12
+  - first:
+      213: 5416544360435867178
+    second: Cat_Hijau_13
+  - first:
+      213: -992533472087075893
+    second: Cat_Hijau_14
+  - first:
+      213: 8701673745585579821
+    second: Cat_Hijau_15
+  - first:
+      213: 2253015081433352804
+    second: Cat_Hijau_16
+  - first:
+      213: -8804245457298239322
+    second: Cat_Hijau_17
+  - first:
+      213: 1828637254770918545
+    second: Cat_Hijau_18
+  - first:
+      213: 8024752718360144484
+    second: Cat_Hijau_19
+  - first:
+      213: -328173879779868445
+    second: Cat_Hijau_20
+  - first:
+      213: -3398182622042711925
+    second: Cat_Hijau_21
+  - first:
+      213: 3162038004398004138
+    second: Cat_Hijau_22
+  - first:
+      213: -1808778615672873132
+    second: Cat_Hijau_23
+  - first:
+      213: 1365968686577842204
+    second: Cat_Hijau_24
+  - first:
+      213: -3868242420203183514
+    second: Cat_Hijau_25
+  - first:
+      213: 7272730089029610828
+    second: Cat_Hijau_26
+  - first:
+      213: -8461631025317942871
+    second: Cat_Hijau_27
+  - first:
+      213: 9086425351701813063
+    second: Cat_Hijau_28
+  - first:
+      213: -8145439173182959031
+    second: Cat_Hijau_29
+  - first:
+      213: -367941061180249359
+    second: Cat_Hijau_30
+  - first:
+      213: 5652487879030824902
+    second: Cat_Hijau_31
+  - first:
+      213: -6957322386677632219
+    second: Cat_Hijau_32
+  - first:
+      213: 3821576967193319700
+    second: Cat_Hijau_33
+  - first:
+      213: 2257588131237274331
+    second: Cat_Hijau_34
+  - first:
+      213: 7981593984170114015
+    second: Cat_Hijau_35
+  - first:
+      213: 8154112057513521016
+    second: Cat_Hijau_36
+  - first:
+      213: 28312184184642857
+    second: Cat_Hijau_37
+  - first:
+      213: -7387142665363274314
+    second: Cat_Hijau_38
+  - first:
+      213: -4510863406618746335
+    second: Cat_Hijau_39
+  - first:
+      213: 1148658537510310582
+    second: Cat_Hijau_40
+  - first:
+      213: -257431391839350151
+    second: Cat_Hijau_41
+  - first:
+      213: 8918994333906919988
+    second: Cat_Hijau_42
+  - first:
+      213: -3647935071787395838
+    second: Cat_Hijau_43
+  - first:
+      213: -2676694087843126855
+    second: Cat_Hijau_44
+  - first:
+      213: -1680516000348094853
+    second: Cat_Hijau_45
+  - first:
+      213: -8507226947357397860
+    second: Cat_Hijau_46
+  - first:
+      213: -594396995621056625
+    second: Cat_Hijau_47
+  - first:
+      213: 6005783719071400622
+    second: Cat_Hijau_48
+  - first:
+      213: 1272554392794772900
+    second: Cat_Hijau_49
+  - first:
+      213: 1136547736294230434
+    second: Cat_Hijau_50
+  - first:
+      213: -7541199519747941710
+    second: Cat_Hijau_51
+  - first:
+      213: 3042946277666156596
+    second: Cat_Hijau_52
+  - first:
+      213: 7937824029321350081
+    second: Cat_Hijau_53
+  - first:
+      213: 8871788345464253360
+    second: Cat_Hijau_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cat_Hijau_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1948
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461564f3ecbfc55b0800000000000000
+      internalID: -5378146991743807132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2007
+        width: 69
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9ccf33f31513200800000000000000
+      internalID: 157996793831672291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_2
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 2040
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183922ea9fa775290800000000000000
+      internalID: -7901711808411298943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_3
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 2025
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b0ea7df16693300800000000000000
+      internalID: 232329142734818169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_4
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1973
+        width: 54
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31bab1b2e1f960e0800000000000000
+      internalID: -2276022180712369859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 2038
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a7c3b3e72976820800000000000000
+      internalID: 2911456754975668760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_6
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 2043
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fa9d47f3c7c5a20800000000000000
+      internalID: 3052451259435560789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_7
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1947
+        width: 107
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f728c10c142a19b0800000000000000
+      internalID: -5108731124590827529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 2034
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da611a8b375c5b50800000000000000
+      internalID: 6583232668539906771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_9
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 2007
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c6e59136f498c20800000000000000
+      internalID: 3209183496524164179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_10
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 2017
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0ae3bec7d736fa0800000000000000
+      internalID: -5808661118901641016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_11
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 2018
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0635510b0fba7dc00800000000000000
+      internalID: 925397298682614624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_12
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 2010
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6286e20707acf78c0800000000000000
+      internalID: -3999255359814473690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_13
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 2006
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2edce1d56e6b2b40800000000000000
+      internalID: 5416544360435867178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_14
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1994
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc39098d010d932f0800000000000000
+      internalID: -992533472087075893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_15
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1991
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27a8fc0b2e82c870800000000000000
+      internalID: 8701673745585579821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_16
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1989
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ace629741544f10800000000000000
+      internalID: 2253015081433352804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_17
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1984
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0546a476901d580800000000000000
+      internalID: -8804245457298239322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_18
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1920
+        width: 39
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1948aa905ef906910800000000000000
+      internalID: 1828637254770918545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1845
+        width: 22
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ae4349416ad5f60800000000000000
+      internalID: 8024752718360144484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_20
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1959
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0c8275897127bf0800000000000000
+      internalID: -328173879779868445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_21
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1926
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b881d3bd8ea37d0d0800000000000000
+      internalID: -3398182622042711925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_22
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1890
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa79d62dfc0d1eb20800000000000000
+      internalID: 3162038004398004138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_23
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1957
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fde7fae6de5e6e0800000000000000
+      internalID: -1808778615672873132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_24
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1931
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1877c18845e4f210800000000000000
+      internalID: 1365968686577842204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_25
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1933
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66221be730e315ac0800000000000000
+      internalID: -3868242420203183514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_26
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 1923
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4da7efbb7dede460800000000000000
+      internalID: 7272730089029610828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_27
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 1922
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9ef730a6f329a80800000000000000
+      internalID: -8461631025317942871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_28
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1707
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7475a4627b7791e70800000000000000
+      internalID: 9086425351701813063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_29
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 1709
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942d0e67a3695fe80800000000000000
+      internalID: -8145439173182959031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_30
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 1709
+        width: 40
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa2216ed8fc4eaf0800000000000000
+      internalID: -367941061180249359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_31
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 769
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf55de17cba17e40800000000000000
+      internalID: 5652487879030824902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_32
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 576
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523f43a9620a27f90800000000000000
+      internalID: -6957322386677632219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_33
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 577
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4195f5b0108f80530800000000000000
+      internalID: 3821576967193319700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_34
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 289
+        width: 36
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd22983b170945f10800000000000000
+      internalID: 2257588131237274331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_35
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 290
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbbad7b07154ce60800000000000000
+      internalID: 7981593984170114015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_36
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 285
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fa2d6c6b9392170800000000000000
+      internalID: 8154112057513521016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_37
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 289
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d142118c5946000800000000000000
+      internalID: 28312184184642857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_38
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 197
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5c3e572e89b7990800000000000000
+      internalID: -7387142665363274314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_39
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 180
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1226e2a91a13661c0800000000000000
+      internalID: -4510863406618746335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_40
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 178
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b29580aadad0ff00800000000000000
+      internalID: 1148658537510310582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_41
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 161
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9729167538b6d6cf0800000000000000
+      internalID: -257431391839350151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_42
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 150
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4326e328712a6cb70800000000000000
+      internalID: 8918994333906919988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_43
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 131
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2055c6a316eef5dc0800000000000000
+      internalID: -3647935071787395838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_44
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 126
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1e8b9a8e87adad0800000000000000
+      internalID: -2676694087843126855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_45
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 121
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e34e7f99b9da8e0800000000000000
+      internalID: -1680516000348094853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_46
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 107
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ca1232a2240f980800000000000000
+      internalID: -8507226947357397860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_47
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 88
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f827ce41740c7f0800000000000000
+      internalID: -594396995621056625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_48
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 77
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea24315f874d85350800000000000000
+      internalID: 6005783719071400622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_49
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 65
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a535eb5a7509a110800000000000000
+      internalID: 1272554392794772900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_50
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 65
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9871cf424d5cf00800000000000000
+      internalID: 1136547736294230434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_51
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 24
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bad315edf6485790800000000000000
+      internalID: -7541199519747941710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_52
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 7
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43073ee6487ba3a20800000000000000
+      internalID: 3042946277666156596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_53
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 14
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb4245f5e0d82e60800000000000000
+      internalID: 7937824029321350081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Hijau_54
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 12
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbe8d5de7cee1b70800000000000000
+      internalID: 8871788345464253360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cat_Hijau_0: -5378146991743807132
+      Cat_Hijau_1: 157996793831672291
+      Cat_Hijau_10: -5808661118901641016
+      Cat_Hijau_11: 925397298682614624
+      Cat_Hijau_12: -3999255359814473690
+      Cat_Hijau_13: 5416544360435867178
+      Cat_Hijau_14: -992533472087075893
+      Cat_Hijau_15: 8701673745585579821
+      Cat_Hijau_16: 2253015081433352804
+      Cat_Hijau_17: -8804245457298239322
+      Cat_Hijau_18: 1828637254770918545
+      Cat_Hijau_19: 8024752718360144484
+      Cat_Hijau_2: -7901711808411298943
+      Cat_Hijau_20: -328173879779868445
+      Cat_Hijau_21: -3398182622042711925
+      Cat_Hijau_22: 3162038004398004138
+      Cat_Hijau_23: -1808778615672873132
+      Cat_Hijau_24: 1365968686577842204
+      Cat_Hijau_25: -3868242420203183514
+      Cat_Hijau_26: 7272730089029610828
+      Cat_Hijau_27: -8461631025317942871
+      Cat_Hijau_28: 9086425351701813063
+      Cat_Hijau_29: -8145439173182959031
+      Cat_Hijau_3: 232329142734818169
+      Cat_Hijau_30: -367941061180249359
+      Cat_Hijau_31: 5652487879030824902
+      Cat_Hijau_32: -6957322386677632219
+      Cat_Hijau_33: 3821576967193319700
+      Cat_Hijau_34: 2257588131237274331
+      Cat_Hijau_35: 7981593984170114015
+      Cat_Hijau_36: 8154112057513521016
+      Cat_Hijau_37: 28312184184642857
+      Cat_Hijau_38: -7387142665363274314
+      Cat_Hijau_39: -4510863406618746335
+      Cat_Hijau_4: -2276022180712369859
+      Cat_Hijau_40: 1148658537510310582
+      Cat_Hijau_41: -257431391839350151
+      Cat_Hijau_42: 8918994333906919988
+      Cat_Hijau_43: -3647935071787395838
+      Cat_Hijau_44: -2676694087843126855
+      Cat_Hijau_45: -1680516000348094853
+      Cat_Hijau_46: -8507226947357397860
+      Cat_Hijau_47: -594396995621056625
+      Cat_Hijau_48: 6005783719071400622
+      Cat_Hijau_49: 1272554392794772900
+      Cat_Hijau_5: 2911456754975668760
+      Cat_Hijau_50: 1136547736294230434
+      Cat_Hijau_51: -7541199519747941710
+      Cat_Hijau_52: 3042946277666156596
+      Cat_Hijau_53: 7937824029321350081
+      Cat_Hijau_54: 8871788345464253360
+      Cat_Hijau_6: 3052451259435560789
+      Cat_Hijau_7: -5108731124590827529
+      Cat_Hijau_8: 6583232668539906771
+      Cat_Hijau_9: 3209183496524164179
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

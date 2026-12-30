@@ -1,0 +1,6110 @@
+fileFormatVersion: 2
+guid: d1bfe45676b205b419f8cd3e0f8055b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4390209168887000810
+    second: Hiasan_Mata_0
+  - first:
+      213: 7537843406857867470
+    second: Hiasan_Mata_1
+  - first:
+      213: -2221584329986905511
+    second: Hiasan_Mata_2
+  - first:
+      213: -8873646097154689430
+    second: Hiasan_Mata_3
+  - first:
+      213: -3067318606308831945
+    second: Hiasan_Mata_4
+  - first:
+      213: -6531476231209325978
+    second: Hiasan_Mata_5
+  - first:
+      213: -2218064973184829584
+    second: Hiasan_Mata_6
+  - first:
+      213: -3205061504442630517
+    second: Hiasan_Mata_7
+  - first:
+      213: 3868080136980282409
+    second: Hiasan_Mata_8
+  - first:
+      213: -3309548786033539197
+    second: Hiasan_Mata_9
+  - first:
+      213: -8800442744292644554
+    second: Hiasan_Mata_10
+  - first:
+      213: 5311155737084472389
+    second: Hiasan_Mata_11
+  - first:
+      213: 4057304681492475178
+    second: Hiasan_Mata_12
+  - first:
+      213: 2854663709853517646
+    second: Hiasan_Mata_13
+  - first:
+      213: 3840357390703054692
+    second: Hiasan_Mata_14
+  - first:
+      213: -4016198943877314108
+    second: Hiasan_Mata_15
+  - first:
+      213: -4711333612505760137
+    second: Hiasan_Mata_16
+  - first:
+      213: -5590956427321561922
+    second: Hiasan_Mata_17
+  - first:
+      213: 2174161804791060718
+    second: Hiasan_Mata_18
+  - first:
+      213: 4080382775968462856
+    second: Hiasan_Mata_19
+  - first:
+      213: -4677975410218376340
+    second: Hiasan_Mata_20
+  - first:
+      213: -9148873616147915539
+    second: Hiasan_Mata_21
+  - first:
+      213: 5865438018519987163
+    second: Hiasan_Mata_22
+  - first:
+      213: -4325078220724104068
+    second: Hiasan_Mata_23
+  - first:
+      213: 1611822582262327580
+    second: Hiasan_Mata_24
+  - first:
+      213: 6251792299512711699
+    second: Hiasan_Mata_25
+  - first:
+      213: 7641764091325731923
+    second: Hiasan_Mata_26
+  - first:
+      213: -8830219331595958328
+    second: Hiasan_Mata_27
+  - first:
+      213: 7984030546160262498
+    second: Hiasan_Mata_28
+  - first:
+      213: -6745545148310180421
+    second: Hiasan_Mata_29
+  - first:
+      213: 476922105722604460
+    second: Hiasan_Mata_30
+  - first:
+      213: 3240534455709539972
+    second: Hiasan_Mata_31
+  - first:
+      213: -5968102067416515448
+    second: Hiasan_Mata_32
+  - first:
+      213: 13003255211636490
+    second: Hiasan_Mata_33
+  - first:
+      213: -672655569338349152
+    second: Hiasan_Mata_34
+  - first:
+      213: 741351677149789131
+    second: Hiasan_Mata_35
+  - first:
+      213: -5872635711467752360
+    second: Hiasan_Mata_36
+  - first:
+      213: 5557583530237002828
+    second: Hiasan_Mata_37
+  - first:
+      213: -8830413851053470076
+    second: Hiasan_Mata_38
+  - first:
+      213: 8344800810045057316
+    second: Hiasan_Mata_39
+  - first:
+      213: 1133771767294989942
+    second: Hiasan_Mata_40
+  - first:
+      213: -6715724918145026108
+    second: Hiasan_Mata_41
+  - first:
+      213: -4202533842021975970
+    second: Hiasan_Mata_42
+  - first:
+      213: 4602298989040391647
+    second: Hiasan_Mata_43
+  - first:
+      213: 5430044475458500342
+    second: Hiasan_Mata_44
+  - first:
+      213: -6734240353977766908
+    second: Hiasan_Mata_45
+  - first:
+      213: -2485444135204572803
+    second: Hiasan_Mata_46
+  - first:
+      213: -1947873410002241187
+    second: Hiasan_Mata_47
+  - first:
+      213: -7696415558311923400
+    second: Hiasan_Mata_48
+  - first:
+      213: 7231945757865183716
+    second: Hiasan_Mata_49
+  - first:
+      213: 7242938248126404097
+    second: Hiasan_Mata_50
+  - first:
+      213: -2444748267387783501
+    second: Hiasan_Mata_51
+  - first:
+      213: -3266199857939928058
+    second: Hiasan_Mata_52
+  - first:
+      213: 1751569510143833619
+    second: Hiasan_Mata_53
+  - first:
+      213: -4008010665836517477
+    second: Hiasan_Mata_54
+  - first:
+      213: 7220501708002542317
+    second: Hiasan_Mata_55
+  - first:
+      213: 3077651771958812838
+    second: Hiasan_Mata_56
+  - first:
+      213: -3920916250595165668
+    second: Hiasan_Mata_57
+  - first:
+      213: 1812718079921685765
+    second: Hiasan_Mata_58
+  - first:
+      213: -4152902726001494613
+    second: Hiasan_Mata_59
+  - first:
+      213: 5011879125016329398
+    second: Hiasan_Mata_60
+  - first:
+      213: -9207145029556385469
+    second: Hiasan_Mata_61
+  - first:
+      213: -4242184546890595171
+    second: Hiasan_Mata_62
+  - first:
+      213: 2325195453186388762
+    second: Hiasan_Mata_63
+  - first:
+      213: -763541974573020819
+    second: Hiasan_Mata_64
+  - first:
+      213: -5934982427984381308
+    second: Hiasan_Mata_65
+  - first:
+      213: 5514816401400211346
+    second: Hiasan_Mata_66
+  - first:
+      213: -5383596582469559192
+    second: Hiasan_Mata_67
+  - first:
+      213: 3488144453549496372
+    second: Hiasan_Mata_68
+  - first:
+      213: 7745660215876734998
+    second: Hiasan_Mata_69
+  - first:
+      213: 6562149780895245768
+    second: Hiasan_Mata_70
+  - first:
+      213: -3756517492611890962
+    second: Hiasan_Mata_71
+  - first:
+      213: 4898642106974433229
+    second: Hiasan_Mata_72
+  - first:
+      213: -8951529569530751147
+    second: Hiasan_Mata_73
+  - first:
+      213: -6871160785347093671
+    second: Hiasan_Mata_74
+  - first:
+      213: 5962084786139167780
+    second: Hiasan_Mata_75
+  - first:
+      213: -8158006009775981768
+    second: Hiasan_Mata_76
+  - first:
+      213: 7202812083378334281
+    second: Hiasan_Mata_77
+  - first:
+      213: 2693758485610427132
+    second: Hiasan_Mata_78
+  - first:
+      213: -3602796311547073178
+    second: Hiasan_Mata_79
+  - first:
+      213: -2418223062680823758
+    second: Hiasan_Mata_80
+  - first:
+      213: -900051231810835214
+    second: Hiasan_Mata_81
+  - first:
+      213: -725357167979732795
+    second: Hiasan_Mata_82
+  - first:
+      213: 5610226380651599839
+    second: Hiasan_Mata_83
+  - first:
+      213: -4057957304964974643
+    second: Hiasan_Mata_84
+  - first:
+      213: 8051085663840050547
+    second: Hiasan_Mata_85
+  - first:
+      213: 7449899808077086000
+    second: Hiasan_Mata_86
+  - first:
+      213: -1362401131429219999
+    second: Hiasan_Mata_87
+  - first:
+      213: 4826941202798900131
+    second: Hiasan_Mata_88
+  - first:
+      213: 8631474514477784213
+    second: Hiasan_Mata_89
+  - first:
+      213: 4439223290471179484
+    second: Hiasan_Mata_90
+  - first:
+      213: 3001950499386463299
+    second: Hiasan_Mata_91
+  - first:
+      213: -6566504237061973192
+    second: Hiasan_Mata_92
+  - first:
+      213: 3538570745841392086
+    second: Hiasan_Mata_93
+  - first:
+      213: -5500635411042313712
+    second: Hiasan_Mata_94
+  - first:
+      213: 8569561791305910957
+    second: Hiasan_Mata_95
+  - first:
+      213: -2195046632501922014
+    second: Hiasan_Mata_96
+  - first:
+      213: 8394737957949692099
+    second: Hiasan_Mata_97
+  - first:
+      213: -7606222780756254216
+    second: Hiasan_Mata_98
+  - first:
+      213: 6678433491057585581
+    second: Hiasan_Mata_99
+  - first:
+      213: -1660590390990543003
+    second: Hiasan_Mata_100
+  - first:
+      213: 255108061541388201
+    second: Hiasan_Mata_101
+  - first:
+      213: 3304586992473610305
+    second: Hiasan_Mata_102
+  - first:
+      213: -3006678671708203753
+    second: Hiasan_Mata_103
+  - first:
+      213: 5146822464054303011
+    second: Hiasan_Mata_104
+  - first:
+      213: -5644316289119921047
+    second: Hiasan_Mata_105
+  - first:
+      213: 9104067207241565127
+    second: Hiasan_Mata_106
+  - first:
+      213: -6378596269050432497
+    second: Hiasan_Mata_107
+  - first:
+      213: 1649221886211090718
+    second: Hiasan_Mata_108
+  - first:
+      213: -3532459209083191662
+    second: Hiasan_Mata_109
+  - first:
+      213: 2569125285468176707
+    second: Hiasan_Mata_110
+  - first:
+      213: 356067634998822937
+    second: Hiasan_Mata_111
+  - first:
+      213: 7653926582048551867
+    second: Hiasan_Mata_112
+  - first:
+      213: 4751730780141232737
+    second: Hiasan_Mata_113
+  - first:
+      213: 3538916525729276430
+    second: Hiasan_Mata_114
+  - first:
+      213: -2555931648696902364
+    second: Hiasan_Mata_115
+  - first:
+      213: 1673311222986642349
+    second: Hiasan_Mata_116
+  - first:
+      213: -2708608776239766211
+    second: Hiasan_Mata_117
+  - first:
+      213: 7777955284497474640
+    second: Hiasan_Mata_118
+  - first:
+      213: -5598302779718577088
+    second: Hiasan_Mata_119
+  - first:
+      213: -6800266050201538106
+    second: Hiasan_Mata_120
+  - first:
+      213: 7866896753010976999
+    second: Hiasan_Mata_121
+  - first:
+      213: 7144387653852463243
+    second: Hiasan_Mata_122
+  - first:
+      213: 4857168797012051067
+    second: Hiasan_Mata_123
+  - first:
+      213: 2666081907416557143
+    second: Hiasan_Mata_124
+  - first:
+      213: 2541218789849637155
+    second: Hiasan_Mata_125
+  - first:
+      213: 4181403837092584292
+    second: Hiasan_Mata_126
+  - first:
+      213: 1007399319878343883
+    second: Hiasan_Mata_127
+  - first:
+      213: -8428928882251553892
+    second: Hiasan_Mata_128
+  - first:
+      213: -6741701384854075351
+    second: Hiasan_Mata_129
+  - first:
+      213: 8063417733347661047
+    second: Hiasan_Mata_130
+  - first:
+      213: 7356772505020623588
+    second: Hiasan_Mata_131
+  - first:
+      213: 1525750982942301077
+    second: Hiasan_Mata_132
+  - first:
+      213: 5464282517531460236
+    second: Hiasan_Mata_133
+  - first:
+      213: 8888107348937611761
+    second: Hiasan_Mata_134
+  - first:
+      213: -620626122046266366
+    second: Hiasan_Mata_135
+  - first:
+      213: -4839207644085299947
+    second: Hiasan_Mata_136
+  - first:
+      213: -3985988066711148469
+    second: Hiasan_Mata_137
+  - first:
+      213: 315906595850578996
+    second: Hiasan_Mata_138
+  - first:
+      213: 8464211966651394515
+    second: Hiasan_Mata_139
+  - first:
+      213: -4014428290635512813
+    second: Hiasan_Mata_140
+  - first:
+      213: 979310032160806137
+    second: Hiasan_Mata_141
+  - first:
+      213: -4218211963842235854
+    second: Hiasan_Mata_142
+  - first:
+      213: 6076691795680672065
+    second: Hiasan_Mata_143
+  - first:
+      213: -106768176187767164
+    second: Hiasan_Mata_144
+  - first:
+      213: -4455650393044678732
+    second: Hiasan_Mata_145
+  - first:
+      213: 7388438426113756494
+    second: Hiasan_Mata_146
+  - first:
+      213: 7760725774350906866
+    second: Hiasan_Mata_147
+  - first:
+      213: 4070540795544784483
+    second: Hiasan_Mata_148
+  - first:
+      213: 4552070075158729448
+    second: Hiasan_Mata_149
+  - first:
+      213: -1202645091385301619
+    second: Hiasan_Mata_150
+  - first:
+      213: 237043363911788029
+    second: Hiasan_Mata_151
+  - first:
+      213: 7620377632243846067
+    second: Hiasan_Mata_152
+  - first:
+      213: 8668421499565222333
+    second: Hiasan_Mata_153
+  - first:
+      213: -1208915033523580818
+    second: Hiasan_Mata_154
+  - first:
+      213: -5130886142458935881
+    second: Hiasan_Mata_155
+  - first:
+      213: -67116623041958290
+    second: Hiasan_Mata_156
+  - first:
+      213: -4453607280550504152
+    second: Hiasan_Mata_157
+  - first:
+      213: -868776830521227530
+    second: Hiasan_Mata_158
+  - first:
+      213: -561905613980045828
+    second: Hiasan_Mata_159
+  - first:
+      213: 1328073625277640604
+    second: Hiasan_Mata_160
+  - first:
+      213: -1733160956911016610
+    second: Hiasan_Mata_161
+  - first:
+      213: -5568034867566826734
+    second: Hiasan_Mata_162
+  - first:
+      213: -5464541073132201037
+    second: Hiasan_Mata_163
+  - first:
+      213: -5979604497679338028
+    second: Hiasan_Mata_164
+  - first:
+      213: -3825954211703673556
+    second: Hiasan_Mata_165
+  - first:
+      213: -8166912491641291596
+    second: Hiasan_Mata_166
+  - first:
+      213: 3553972318003338476
+    second: Hiasan_Mata_167
+  - first:
+      213: -5996001242060987769
+    second: Hiasan_Mata_168
+  - first:
+      213: -1492743598541938995
+    second: Hiasan_Mata_169
+  - first:
+      213: -7470110141527328117
+    second: Hiasan_Mata_170
+  - first:
+      213: -3593936424954833802
+    second: Hiasan_Mata_171
+  - first:
+      213: 4302487390463880936
+    second: Hiasan_Mata_172
+  - first:
+      213: -8659472669710852867
+    second: Hiasan_Mata_173
+  - first:
+      213: 4180066307776833108
+    second: Hiasan_Mata_174
+  - first:
+      213: -1783139169977218623
+    second: Hiasan_Mata_175
+  - first:
+      213: 5281123617275949676
+    second: Hiasan_Mata_176
+  - first:
+      213: 4230057656535840593
+    second: Hiasan_Mata_177
+  - first:
+      213: 8650271481294873471
+    second: Hiasan_Mata_178
+  - first:
+      213: 4426095854214586891
+    second: Hiasan_Mata_179
+  - first:
+      213: 648525530931939670
+    second: Hiasan_Mata_180
+  - first:
+      213: -304450404521064693
+    second: Hiasan_Mata_181
+  - first:
+      213: -4399559881356486074
+    second: Hiasan_Mata_182
+  - first:
+      213: -8833498259128748179
+    second: Hiasan_Mata_183
+  - first:
+      213: 6852140661844333796
+    second: Hiasan_Mata_184
+  - first:
+      213: 3033440079899376480
+    second: Hiasan_Mata_185
+  - first:
+      213: 8367003805386132863
+    second: Hiasan_Mata_186
+  - first:
+      213: -876854733041366598
+    second: Hiasan_Mata_187
+  - first:
+      213: 5281762225376284916
+    second: Hiasan_Mata_188
+  - first:
+      213: 6340090473670919495
+    second: Hiasan_Mata_189
+  - first:
+      213: -2763729664057253447
+    second: Hiasan_Mata_190
+  - first:
+      213: 6436657173956769384
+    second: Hiasan_Mata_191
+  - first:
+      213: 4383998588504780021
+    second: Hiasan_Mata_192
+  - first:
+      213: 4593768826727216398
+    second: Hiasan_Mata_193
+  - first:
+      213: 6386775851039180489
+    second: Hiasan_Mata_194
+  - first:
+      213: -1805472358230947185
+    second: Hiasan_Mata_195
+  - first:
+      213: 3704697092785699583
+    second: Hiasan_Mata_196
+  - first:
+      213: 9016857164423251163
+    second: Hiasan_Mata_197
+  - first:
+      213: 9167629727402251031
+    second: Hiasan_Mata_198
+  - first:
+      213: -8573313319106824269
+    second: Hiasan_Mata_199
+  - first:
+      213: 1559221047306460256
+    second: Hiasan_Mata_200
+  - first:
+      213: -6908269403019956648
+    second: Hiasan_Mata_201
+  - first:
+      213: 9194809626532122257
+    second: Hiasan_Mata_202
+  - first:
+      213: 8974771073497630195
+    second: Hiasan_Mata_203
+  - first:
+      213: -4203561372036039772
+    second: Hiasan_Mata_204
+  - first:
+      213: -315583766592524620
+    second: Hiasan_Mata_205
+  - first:
+      213: 7932645259953536381
+    second: Hiasan_Mata_206
+  - first:
+      213: 7683905230506546418
+    second: Hiasan_Mata_207
+  - first:
+      213: 1153584280507610065
+    second: Hiasan_Mata_208
+  - first:
+      213: -3179542183599064521
+    second: Hiasan_Mata_209
+  - first:
+      213: 5236083283629379674
+    second: Hiasan_Mata_210
+  - first:
+      213: 373443078659906177
+    second: Hiasan_Mata_211
+  - first:
+      213: -5986335973937918867
+    second: Hiasan_Mata_212
+  - first:
+      213: -9066374030746604685
+    second: Hiasan_Mata_213
+  - first:
+      213: 1488323234709415704
+    second: Hiasan_Mata_214
+  - first:
+      213: 2793831855520054488
+    second: Hiasan_Mata_215
+  - first:
+      213: -7522002499772107143
+    second: Hiasan_Mata_216
+  - first:
+      213: 1568234115660163219
+    second: Hiasan_Mata_217
+  - first:
+      213: -7592134052283144359
+    second: Hiasan_Mata_218
+  - first:
+      213: 5012245284765143243
+    second: Hiasan_Mata_219
+  - first:
+      213: 3875924334920154831
+    second: Hiasan_Mata_220
+  - first:
+      213: 6050087591909603686
+    second: Hiasan_Mata_221
+  - first:
+      213: 8877367421328378148
+    second: Hiasan_Mata_222
+  - first:
+      213: 7158018084569422291
+    second: Hiasan_Mata_223
+  - first:
+      213: -1068891109646732385
+    second: Hiasan_Mata_224
+  - first:
+      213: -1327128606006570603
+    second: Hiasan_Mata_225
+  - first:
+      213: 8304424450338570289
+    second: Hiasan_Mata_226
+  - first:
+      213: 4169358336515938363
+    second: Hiasan_Mata_227
+  - first:
+      213: -2841120421782394984
+    second: Hiasan_Mata_228
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hiasan_Mata_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1806
+        width: 44
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611d3de6508d213c0800000000000000
+      internalID: -4390209168887000810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 450
+        height: 1807
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0984e24accb9860800000000000000
+      internalID: 7537843406857867470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_2
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 0
+        width: 1587
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a6e8482d85b21e0800000000000000
+      internalID: -2221584329986905511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_3
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 1540
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a663094a3e97ad480800000000000000
+      internalID: -8873646097154689430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_4
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 744
+        width: 574
+        height: 467
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d040a9af1be65d0800000000000000
+      internalID: -3067318606308831945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_5
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1140
+        width: 138
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a6cd319f88b55a0800000000000000
+      internalID: -6531476231209325978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_6
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 744
+        width: 574
+        height: 467
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077f490a8a9d731e0800000000000000
+      internalID: -2218064973184829584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_7
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 1140
+        width: 138
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8efa68fa855583d0800000000000000
+      internalID: -3205061504442630517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_8
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 192
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c347ff36e2ea530800000000000000
+      internalID: 3868080136980282409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_9
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 183
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38745a1f9ee1212d0800000000000000
+      internalID: -3309548786033539197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_10
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 188
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639e54863fb8ed580800000000000000
+      internalID: -8800442744292644554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_11
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 166
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ca2bfc00405b940800000000000000
+      internalID: 5311155737084472389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_12
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 160
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d63ed7c117e4830800000000000000
+      internalID: 4057304681492475178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_13
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 163
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47840bf48dcd9720800000000000000
+      internalID: 2854663709853517646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_14
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 148
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fc66323b0bb4530800000000000000
+      internalID: 3840357390703054692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_15
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 128
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9c4ead6589348c0800000000000000
+      internalID: -4016198943877314108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_16
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 151
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e7c388a0bfd9eb0800000000000000
+      internalID: -4711333612505760137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_17
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 144
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebcafc260cee862b0800000000000000
+      internalID: -5590956427321561922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_18
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 149
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee81bca64ac2c2e10800000000000000
+      internalID: 2174161804791060718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_19
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 137
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808f835148e60a830800000000000000
+      internalID: 4080382775968462856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_20
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 126
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63ebed362e741fb0800000000000000
+      internalID: -4677975410218376340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_21
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 142
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec5f8e3beba80180800000000000000
+      internalID: -9148873616147915539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_22
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 138
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd374f92dc8366150800000000000000
+      internalID: 5865438018519987163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_23
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 144
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7416f3064c3af3c0800000000000000
+      internalID: -4325078220724104068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_24
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 120
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19e2b849185e5610800000000000000
+      internalID: 1611822582262327580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_25
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 120
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a4af519f3d2c650800000000000000
+      internalID: 6251792299512711699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_26
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 133
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3545ec804fffc0a60800000000000000
+      internalID: 7641764091325731923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_27
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 130
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c78f6b6d42c47580800000000000000
+      internalID: -8830219331595958328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_28
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 119
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d10c30b79fcce60800000000000000
+      internalID: 7984030546160262498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_29
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 127
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdac925d620362a0800000000000000
+      internalID: -6745545148310180421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_30
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 126
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab8029d02e5e9600800000000000000
+      internalID: 476922105722604460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_31
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 112
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e1bfa1be0b8fc20800000000000000
+      internalID: 3240534455709539972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_32
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 129
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c3d504aca0d2da0800000000000000
+      internalID: -5968102067416515448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_33
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 129
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0730d744623e2000800000000000000
+      internalID: 13003255211636490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_34
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 117
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a94665d25f3aa6f0800000000000000
+      internalID: -672655569338349152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_35
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 127
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb372a2c6fc94a00800000000000000
+      internalID: 741351677149789131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_36
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 114
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854f0ba5fe4308ea0800000000000000
+      internalID: -5872635711467752360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_37
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 127
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44865186c0802d40800000000000000
+      internalID: 5557583530237002828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_38
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 113
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ec4445361147580800000000000000
+      internalID: -8830413851053470076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_39
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 110
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429a024cf10bec370800000000000000
+      internalID: 8344800810045057316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_40
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 107
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6761cf55a67fbbf00800000000000000
+      internalID: 1133771767294989942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_41
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 112
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7f9b4b4c3fcc2a0800000000000000
+      internalID: -6715724918145026108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_42
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 96
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58f8b59cb99da5c0800000000000000
+      internalID: -4202533842021975970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_43
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 108
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd554e7eb86aedf30800000000000000
+      internalID: 4602298989040391647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_44
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 102
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6b64a4ea46b5b40800000000000000
+      internalID: 5430044475458500342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_45
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 103
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ced0dd31c2b82a0800000000000000
+      internalID: -6734240353977766908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_46
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 111
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d71bd0c3abde18dd0800000000000000
+      internalID: -2485444135204572803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_47
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 111
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5933613473c7f4e0800000000000000
+      internalID: -1947873410002241187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_48
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 92
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831370bb3d6d03590800000000000000
+      internalID: -7696415558311923400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_49
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 110
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9827ca9580d5460800000000000000
+      internalID: 7231945757865183716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_50
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 94
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1061aa146f5148460800000000000000
+      internalID: 7242938248126404097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_51
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 108
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b679155762821ed0800000000000000
+      internalID: -2444748267387783501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_52
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 100
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c2f06c8802ca2d0800000000000000
+      internalID: -3266199857939928058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_53
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 95
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31637837033de4810800000000000000
+      internalID: 1751569510143833619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_54
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 94
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9766d6e88fa068c0800000000000000
+      internalID: -4008010665836517477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_55
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 94
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2c79d2c00643460800000000000000
+      internalID: 7220501708002542317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_56
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 96
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0e4f10bf306ba20800000000000000
+      internalID: 3077651771958812838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_57
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 60
+        width: 55
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1af739a17b1699c0800000000000000
+      internalID: -3920916250595165668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_58
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 102
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50509af4d71182910800000000000000
+      internalID: 1812718079921685765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_59
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 102
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5fde549fced56c0800000000000000
+      internalID: -4152902726001494613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_60
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 96
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc3bc79285cd8540800000000000000
+      internalID: 5011879125016329398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_61
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 100
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349c9cd8066a93080800000000000000
+      internalID: -9207145029556385469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_62
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 99
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d944fe271abb025c0800000000000000
+      internalID: -4242184546890595171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_63
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 99
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13378cf1f0c44020800000000000000
+      internalID: 2325195453186388762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 60
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69897a9e9a5765f0800000000000000
+      internalID: -763541974573020819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_65
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 78
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a3ec73de4b2ada0800000000000000
+      internalID: -5934982427984381308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_66
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 68
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29725fe5c40988c40800000000000000
+      internalID: 5514816401400211346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_67
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 72
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c15e78e6f9945b0800000000000000
+      internalID: -5383596582469559192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_68
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 73
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438111746e0686030800000000000000
+      internalID: 3488144453549496372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_69
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 66
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61055369dec1e7b60800000000000000
+      internalID: 7745660215876734998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_70
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 78
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c52b2d3570711b50800000000000000
+      internalID: 6562149780895245768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_71
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 68
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0c35c4e3b2edbc0800000000000000
+      internalID: -3756517492611890962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_72
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 76
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf6bfbca097bf340800000000000000
+      internalID: 4898642106974433229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_73
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 48
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557d6b3a847c5c380800000000000000
+      internalID: -8951529569530751147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_74
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 76
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95bdac2bbabb4a0a0800000000000000
+      internalID: -6871160785347093671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_75
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 82
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42cf59646849db250800000000000000
+      internalID: 5962084786139167780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_76
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 70
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83bfccfc1c0f8ce80800000000000000
+      internalID: -8158006009775981768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_77
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 76
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a28ad7d6785f360800000000000000
+      internalID: 7202812083378334281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_78
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 81
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2f08d0217226520800000000000000
+      internalID: 2693758485610427132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_79
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 70
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d2624d7db400ec0800000000000000
+      internalID: -3602796311547073178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_80
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 60
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2389041dfeeb07ed0800000000000000
+      internalID: -2418223062680823758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_81
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 79
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc23406c206283f0800000000000000
+      internalID: -900051231810835214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_82
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 24
+        width: 61
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0e843bf730fe5f0800000000000000
+      internalID: -725357167979732795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_83
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 94
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd793404b278bdd40800000000000000
+      internalID: 5610226380651599839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_84
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 93
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc77cd3c45d3fa7c0800000000000000
+      internalID: -4057957304964974643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_85
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 85
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d1d6931c33bbf60800000000000000
+      internalID: 8051085663840050547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_86
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 92
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d7fa8776c536760800000000000000
+      internalID: 7449899808077086000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_87
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 68
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1613297a367c71de0800000000000000
+      internalID: -1362401131429219999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_88
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 75
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a37680237dbcf240800000000000000
+      internalID: 4826941202798900131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_89
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 68
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c1943e65829c770800000000000000
+      internalID: 8631474514477784213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_90
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 88
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4ec2b001a4b9d30800000000000000
+      internalID: 4439223290471179484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_91
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 85
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3449c3df21219a920800000000000000
+      internalID: 3001950499386463299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_92
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83bd2ddef271fd4a0800000000000000
+      internalID: -6566504237061973192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_93
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 68
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9177e58578b1130800000000000000
+      internalID: 3538570745841392086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_94
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 65
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a53edbc31d9a3b0800000000000000
+      internalID: -5500635411042313712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_95
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 68
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa8c83bb033de670800000000000000
+      internalID: 8569561791305910957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_96
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 64
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2273e44b7b0a981e0800000000000000
+      internalID: -2195046632501922014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_97
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 63
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8541e02b9108470800000000000000
+      internalID: 8394737957949692099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_98
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 65
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f12a8e2ea4417690800000000000000
+      internalID: -7606222780756254216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_99
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 66
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad2f8250ef8eac50800000000000000
+      internalID: 6678433491057585581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_100
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 62
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567e49b66d564f8e0800000000000000
+      internalID: -1660590390990543003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_101
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 68
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af438b2e635a8300800000000000000
+      internalID: 255108061541388201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_102
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 64
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14814c77c504cdd20800000000000000
+      internalID: 3304586992473610305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_103
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 59
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715d61b9da12646d0800000000000000
+      internalID: -3006678671708203753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_104
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 63
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32915f313cf2d6740800000000000000
+      internalID: 5146822464054303011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_105
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 58
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c5e0b6d3c5ba1b0800000000000000
+      internalID: -5644316289119921047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_106
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 59
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c38aeab3e4285e70800000000000000
+      internalID: 9104067207241565127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_107
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 65
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04fd911d7caa77a0800000000000000
+      internalID: -6378596269050432497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_108
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 66
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19696b419633e610800000000000000
+      internalID: 1649221886211090718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_109
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 62
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ef90ba01f2afec0800000000000000
+      internalID: -3532459209083191662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_110
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 50
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3410ec7d5dd57a320800000000000000
+      internalID: 2569125285468176707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_111
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 59
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9184e14a0a101f400800000000000000
+      internalID: 356067634998822937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_112
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 57
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb37ce39ca5383a60800000000000000
+      internalID: 7653926582048551867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_113
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 53
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162ab9208f981f140800000000000000
+      internalID: 4751730780141232737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_114
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 22
+        width: 22
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e026ad584d1cc1130800000000000000
+      internalID: 3538916525729276430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_115
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 53
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d1e3915b1878cd0800000000000000
+      internalID: -2555931648696902364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_116
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 53
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da31bc411bbc83710800000000000000
+      internalID: 1673311222986642349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_117
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 53
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3529b83ba6196ad0800000000000000
+      internalID: -2708608776239766211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_118
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 54
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05428533f19d0fb60800000000000000
+      internalID: 7777955284497474640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_119
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 48
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044dacd6845de42b0800000000000000
+      internalID: -5598302779718577088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_120
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 52
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1b6938e0a90a1a0800000000000000
+      internalID: -6800266050201538106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_121
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 58
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8a4ef8ae4dc2d60800000000000000
+      internalID: 7866896753010976999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_122
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 42
+        width: 42
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b800095f7b6f52360800000000000000
+      internalID: 7144387653852463243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_123
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 60
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74c3085941286340800000000000000
+      internalID: 4857168797012051067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_124
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 50
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756e8a98e53dff420800000000000000
+      internalID: 2666081907416557143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_125
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 53
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32129818609344320800000000000000
+      internalID: 2541218789849637155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_126
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 52
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46bdb54c2a4570a30800000000000000
+      internalID: 4181403837092584292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_127
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 58
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc915018500bfd00800000000000000
+      internalID: 1007399319878343883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_128
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 51
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93ad5807dd660b80800000000000000
+      internalID: -8428928882251553892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_129
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 54
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928830e3f4aa072a0800000000000000
+      internalID: -6741701384854075351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_130
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 58
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4d5c7e4b307ef60800000000000000
+      internalID: 8063417733347661047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_131
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 57
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea6d1f8d91881660800000000000000
+      internalID: 7356772505020623588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_132
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 52
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b9af96f6e8c2510800000000000000
+      internalID: 1525750982942301077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_133
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 50
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8207d9aff705db40800000000000000
+      internalID: 5464282517531460236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_134
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 42
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f917faea86e85b70800000000000000
+      internalID: 8888107348937611761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_135
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 32
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204aa1984d71367f0800000000000000
+      internalID: -620626122046266366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_136
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 19
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515d0f3794ea7dcb0800000000000000
+      internalID: -4839207644085299947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_137
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 40
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b486cb4d8fceea8c0800000000000000
+      internalID: -3985988066711148469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_138
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 44
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c60eb0063526400800000000000000
+      internalID: 315906595850578996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_139
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 49
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9edd730fbe67570800000000000000
+      internalID: 8464211966651394515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_140
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 44
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31444603db2e948c0800000000000000
+      internalID: -4014428290635512813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_141
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 18
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4dbef1945379d00800000000000000
+      internalID: 979310032160806137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_142
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 44
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23271e36196e575c0800000000000000
+      internalID: -4218211963842235854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_143
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 42
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149b3131efeb45450800000000000000
+      internalID: 6076691795680672065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_144
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 34
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4860301d8eea48ef0800000000000000
+      internalID: -106768176187767164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_145
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 44
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b70e3713995a22c0800000000000000
+      internalID: -4455650393044678732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_146
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 46
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d4b595a91098660800000000000000
+      internalID: 7388438426113756494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_147
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 41
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5776349f2a3bb60800000000000000
+      internalID: 7760725774350906866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_148
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 48
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ece2279477d7830800000000000000
+      internalID: 4070540795544784483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_149
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 33
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2958e8d933c2f30800000000000000
+      internalID: 4552070075158729448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_150
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 34
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85ac1949a85f4fe0800000000000000
+      internalID: -1202645091385301619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_151
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 37
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5635efea52a4300800000000000000
+      internalID: 237043363911788029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_152
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 32
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb0a30051501c960800000000000000
+      internalID: 7620377632243846067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_153
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9a1f43d6b6c4870800000000000000
+      internalID: 8668421499565222333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_154
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 35
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60923f9e22193fe0800000000000000
+      internalID: -1208915033523580818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_155
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 30
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5c2cfec3e6bc8b0800000000000000
+      internalID: -5130886142458935881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_156
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 36
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e6f0579cd811ff0800000000000000
+      internalID: -67116623041958290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_157
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 31
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82991b946cb9132c0800000000000000
+      internalID: -4453607280550504152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_158
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 40
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f641bb531c71f3f0800000000000000
+      internalID: -868776830521227530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_159
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 35
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdeb6932d5b338f0800000000000000
+      internalID: -561905613980045828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_160
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 32
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f2d3efce34e6210800000000000000
+      internalID: 1328073625277640604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_161
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 37
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e552eb8da4392f7e0800000000000000
+      internalID: -1733160956911016610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_162
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 40
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ba0b5e9cd5ab2b0800000000000000
+      internalID: -5568034867566826734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_163
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 32
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb5c6ba8dc0a24b0800000000000000
+      internalID: -5464541073132201037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_164
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 19
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5be72046d240da0800000000000000
+      internalID: -5979604497679338028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_165
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 26
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d2e7c4aea77eac0800000000000000
+      internalID: -3825954211703673556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_166
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc3508eb5c49ae80800000000000000
+      internalID: -8166912491641291596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_167
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 25
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec19245efe325130800000000000000
+      internalID: 3553972318003338476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_168
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 17
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782672673ace9cca0800000000000000
+      internalID: -5996001242060987769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_169
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 19
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce5b242b95b84be0800000000000000
+      internalID: -1492743598541938995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_170
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 26
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a78359766d45890800000000000000
+      internalID: -7470110141527328117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_171
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 25
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674da3decd5cf1ec0800000000000000
+      internalID: -3593936424954833802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_172
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 30
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee623f6c7185bb30800000000000000
+      internalID: 4302487390463880936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_173
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 27
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc5eab9c7f53d780800000000000000
+      internalID: -8659472669710852867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_174
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 17
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456ed94f824920a30800000000000000
+      internalID: 4180066307776833108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_175
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 9
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c94c645f540147e0800000000000000
+      internalID: -1783139169977218623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_176
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62b8a603f15a4940800000000000000
+      internalID: 5281123617275949676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_177
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 32
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1577d3dd60f24ba30800000000000000
+      internalID: 4230057656535840593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_178
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 30
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73e545c410fb0870800000000000000
+      internalID: 8650271481294873471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_179
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 16
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b022a4c9ab6ac6d30800000000000000
+      internalID: 4426095854214586891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_180
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 22
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65948fac886000900800000000000000
+      internalID: 648525530931939670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_181
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 12
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b074cca58ff56cbf0800000000000000
+      internalID: -304450404521064693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_182
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 15
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64adfa7099f91f2c0800000000000000
+      internalID: -4399559881356486074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_183
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 9
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67799c922c196580800000000000000
+      internalID: -8833498259128748179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_184
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 22
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4dd34b0a1b71f50800000000000000
+      internalID: 6852140661844333796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_185
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 18
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06bb5d94ea1f81a20800000000000000
+      internalID: 3033440079899376480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_186
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 14
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7dc16671a19d1470800000000000000
+      internalID: 8367003805386132863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_187
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 19
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9037d1449c4d3f0800000000000000
+      internalID: -876854733041366598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_188
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 25
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f051af82c69c4940800000000000000
+      internalID: 5281762225376284916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_189
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 24
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7454efec1b68cf750800000000000000
+      internalID: 6340090473670919495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_190
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 10
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b168ae638245a9d0800000000000000
+      internalID: -2763729664057253447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_191
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 10
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866b9aac899935950800000000000000
+      internalID: 6436657173956769384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_192
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 16
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc24a32d7717dc30800000000000000
+      internalID: 4383998588504780021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_193
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 16
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05b659b86850cf30800000000000000
+      internalID: 4593768826727216398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_194
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 9
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6cb354cc262a850800000000000000
+      internalID: 6386775851039180489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_195
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a8bdbb47ca1f6e0800000000000000
+      internalID: -1805472358230947185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_196
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 10
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffaf9e7a06ab96330800000000000000
+      internalID: 3704697092785699583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_197
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 3
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd442e351df422d70800000000000000
+      internalID: 9016857164423251163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_198
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 14
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7135f163aa6f93f70800000000000000
+      internalID: 9167629727402251031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_199
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 6
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7338aa5f8750980800000000000000
+      internalID: -8573313319106824269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_200
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 11
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c930b084773a510800000000000000
+      internalID: 1559221047306460256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_201
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 4
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85eab4c5495e020a0800000000000000
+      internalID: -6908269403019956648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_202
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 9
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e0ace93a68a9f70800000000000000
+      internalID: 9194809626532122257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_203
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 0
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f50740bdbacc8c70800000000000000
+      internalID: 8974771073497630195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_204
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 2
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4abfc3c1433f9a5c0800000000000000
+      internalID: -4203561372036039772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_205
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 10
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be6f5f7c32de9bf0800000000000000
+      internalID: -315583766592524620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_206
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 2
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d77b0c5da661e60800000000000000
+      internalID: 7932645259953536381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_207
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4db189817b2aa60800000000000000
+      internalID: 7683905230506546418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_208
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 5
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3712a8aca520010800000000000000
+      internalID: 1153584280507610065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_209
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 6
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a353eda3fffd3d0800000000000000
+      internalID: -3179542183599064521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_210
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 8
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a501717210e4aa840800000000000000
+      internalID: 5236083283629379674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_211
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 6
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a1a5f508cbe2500800000000000000
+      internalID: 373443078659906177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_212
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 5
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cc94f06234ceca0800000000000000
+      internalID: -5986335973937918867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_213
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 0
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ba580dad4cd2280800000000000000
+      internalID: -9066374030746604685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_214
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 7
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817a0d3b81697a410800000000000000
+      internalID: 1488323234709415704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_215
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 5
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc717e254fa5c620800000000000000
+      internalID: 2793831855520054488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_216
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 3
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976bb79649a7c9790800000000000000
+      internalID: -7522002499772107143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_217
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 5
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398a29c8e9c73c510800000000000000
+      internalID: 1568234115660163219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_218
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 0
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9572486ed4253a690800000000000000
+      internalID: -7592134052283144359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_219
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 5
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc09d8dc7821f8540800000000000000
+      internalID: 5012245284765143243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_220
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 2
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce3537a5ac0ac530800000000000000
+      internalID: 3875924334920154831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_221
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 8
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66935cf2c9a36f350800000000000000
+      internalID: 6050087591909603686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_222
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 2
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42947e8a2aeb23b70800000000000000
+      internalID: 8877367421328378148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_223
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 2
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9159ae583665360800000000000000
+      internalID: 7158018084569422291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_224
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f93fee1f2398a21f0800000000000000
+      internalID: -1068891109646732385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_225
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 5
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59118b37097159de0800000000000000
+      internalID: -1327128606006570603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_226
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 2
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130cf72f90e3f3370800000000000000
+      internalID: 8304424450338570289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_227
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38985d11598cd930800000000000000
+      internalID: 4169358336515938363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Mata_228
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8976d8f77005298d0800000000000000
+      internalID: -2841120421782394984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hiasan_Mata_0: -4390209168887000810
+      Hiasan_Mata_1: 7537843406857867470
+      Hiasan_Mata_10: -8800442744292644554
+      Hiasan_Mata_100: -1660590390990543003
+      Hiasan_Mata_101: 255108061541388201
+      Hiasan_Mata_102: 3304586992473610305
+      Hiasan_Mata_103: -3006678671708203753
+      Hiasan_Mata_104: 5146822464054303011
+      Hiasan_Mata_105: -5644316289119921047
+      Hiasan_Mata_106: 9104067207241565127
+      Hiasan_Mata_107: -6378596269050432497
+      Hiasan_Mata_108: 1649221886211090718
+      Hiasan_Mata_109: -3532459209083191662
+      Hiasan_Mata_11: 5311155737084472389
+      Hiasan_Mata_110: 2569125285468176707
+      Hiasan_Mata_111: 356067634998822937
+      Hiasan_Mata_112: 7653926582048551867
+      Hiasan_Mata_113: 4751730780141232737
+      Hiasan_Mata_114: 3538916525729276430
+      Hiasan_Mata_115: -2555931648696902364
+      Hiasan_Mata_116: 1673311222986642349
+      Hiasan_Mata_117: -2708608776239766211
+      Hiasan_Mata_118: 7777955284497474640
+      Hiasan_Mata_119: -5598302779718577088
+      Hiasan_Mata_12: 4057304681492475178
+      Hiasan_Mata_120: -6800266050201538106
+      Hiasan_Mata_121: 7866896753010976999
+      Hiasan_Mata_122: 7144387653852463243
+      Hiasan_Mata_123: 4857168797012051067
+      Hiasan_Mata_124: 2666081907416557143
+      Hiasan_Mata_125: 2541218789849637155
+      Hiasan_Mata_126: 4181403837092584292
+      Hiasan_Mata_127: 1007399319878343883
+      Hiasan_Mata_128: -8428928882251553892
+      Hiasan_Mata_129: -6741701384854075351
+      Hiasan_Mata_13: 2854663709853517646
+      Hiasan_Mata_130: 8063417733347661047
+      Hiasan_Mata_131: 7356772505020623588
+      Hiasan_Mata_132: 1525750982942301077
+      Hiasan_Mata_133: 5464282517531460236
+      Hiasan_Mata_134: 8888107348937611761
+      Hiasan_Mata_135: -620626122046266366
+      Hiasan_Mata_136: -4839207644085299947
+      Hiasan_Mata_137: -3985988066711148469
+      Hiasan_Mata_138: 315906595850578996
+      Hiasan_Mata_139: 8464211966651394515
+      Hiasan_Mata_14: 3840357390703054692
+      Hiasan_Mata_140: -4014428290635512813
+      Hiasan_Mata_141: 979310032160806137
+      Hiasan_Mata_142: -4218211963842235854
+      Hiasan_Mata_143: 6076691795680672065
+      Hiasan_Mata_144: -106768176187767164
+      Hiasan_Mata_145: -4455650393044678732
+      Hiasan_Mata_146: 7388438426113756494
+      Hiasan_Mata_147: 7760725774350906866
+      Hiasan_Mata_148: 4070540795544784483
+      Hiasan_Mata_149: 4552070075158729448
+      Hiasan_Mata_15: -4016198943877314108
+      Hiasan_Mata_150: -1202645091385301619
+      Hiasan_Mata_151: 237043363911788029
+      Hiasan_Mata_152: 7620377632243846067
+      Hiasan_Mata_153: 8668421499565222333
+      Hiasan_Mata_154: -1208915033523580818
+      Hiasan_Mata_155: -5130886142458935881
+      Hiasan_Mata_156: -67116623041958290
+      Hiasan_Mata_157: -4453607280550504152
+      Hiasan_Mata_158: -868776830521227530
+      Hiasan_Mata_159: -561905613980045828
+      Hiasan_Mata_16: -4711333612505760137
+      Hiasan_Mata_160: 1328073625277640604
+      Hiasan_Mata_161: -1733160956911016610
+      Hiasan_Mata_162: -5568034867566826734
+      Hiasan_Mata_163: -5464541073132201037
+      Hiasan_Mata_164: -5979604497679338028
+      Hiasan_Mata_165: -3825954211703673556
+      Hiasan_Mata_166: -8166912491641291596
+      Hiasan_Mata_167: 3553972318003338476
+      Hiasan_Mata_168: -5996001242060987769
+      Hiasan_Mata_169: -1492743598541938995
+      Hiasan_Mata_17: -5590956427321561922
+      Hiasan_Mata_170: -7470110141527328117
+      Hiasan_Mata_171: -3593936424954833802
+      Hiasan_Mata_172: 4302487390463880936
+      Hiasan_Mata_173: -8659472669710852867
+      Hiasan_Mata_174: 4180066307776833108
+      Hiasan_Mata_175: -1783139169977218623
+      Hiasan_Mata_176: 5281123617275949676
+      Hiasan_Mata_177: 4230057656535840593
+      Hiasan_Mata_178: 8650271481294873471
+      Hiasan_Mata_179: 4426095854214586891
+      Hiasan_Mata_18: 2174161804791060718
+      Hiasan_Mata_180: 648525530931939670
+      Hiasan_Mata_181: -304450404521064693
+      Hiasan_Mata_182: -4399559881356486074
+      Hiasan_Mata_183: -8833498259128748179
+      Hiasan_Mata_184: 6852140661844333796
+      Hiasan_Mata_185: 3033440079899376480
+      Hiasan_Mata_186: 8367003805386132863
+      Hiasan_Mata_187: -876854733041366598
+      Hiasan_Mata_188: 5281762225376284916
+      Hiasan_Mata_189: 6340090473670919495
+      Hiasan_Mata_19: 4080382775968462856
+      Hiasan_Mata_190: -2763729664057253447
+      Hiasan_Mata_191: 6436657173956769384
+      Hiasan_Mata_192: 4383998588504780021
+      Hiasan_Mata_193: 4593768826727216398
+      Hiasan_Mata_194: 6386775851039180489
+      Hiasan_Mata_195: -1805472358230947185
+      Hiasan_Mata_196: 3704697092785699583
+      Hiasan_Mata_197: 9016857164423251163
+      Hiasan_Mata_198: 9167629727402251031
+      Hiasan_Mata_199: -8573313319106824269
+      Hiasan_Mata_2: -2221584329986905511
+      Hiasan_Mata_20: -4677975410218376340
+      Hiasan_Mata_200: 1559221047306460256
+      Hiasan_Mata_201: -6908269403019956648
+      Hiasan_Mata_202: 9194809626532122257
+      Hiasan_Mata_203: 8974771073497630195
+      Hiasan_Mata_204: -4203561372036039772
+      Hiasan_Mata_205: -315583766592524620
+      Hiasan_Mata_206: 7932645259953536381
+      Hiasan_Mata_207: 7683905230506546418
+      Hiasan_Mata_208: 1153584280507610065
+      Hiasan_Mata_209: -3179542183599064521
+      Hiasan_Mata_21: -9148873616147915539
+      Hiasan_Mata_210: 5236083283629379674
+      Hiasan_Mata_211: 373443078659906177
+      Hiasan_Mata_212: -5986335973937918867
+      Hiasan_Mata_213: -9066374030746604685
+      Hiasan_Mata_214: 1488323234709415704
+      Hiasan_Mata_215: 2793831855520054488
+      Hiasan_Mata_216: -7522002499772107143
+      Hiasan_Mata_217: 1568234115660163219
+      Hiasan_Mata_218: -7592134052283144359
+      Hiasan_Mata_219: 5012245284765143243
+      Hiasan_Mata_22: 5865438018519987163
+      Hiasan_Mata_220: 3875924334920154831
+      Hiasan_Mata_221: 6050087591909603686
+      Hiasan_Mata_222: 8877367421328378148
+      Hiasan_Mata_223: 7158018084569422291
+      Hiasan_Mata_224: -1068891109646732385
+      Hiasan_Mata_225: -1327128606006570603
+      Hiasan_Mata_226: 8304424450338570289
+      Hiasan_Mata_227: 4169358336515938363
+      Hiasan_Mata_228: -2841120421782394984
+      Hiasan_Mata_23: -4325078220724104068
+      Hiasan_Mata_24: 1611822582262327580
+      Hiasan_Mata_25: 6251792299512711699
+      Hiasan_Mata_26: 7641764091325731923
+      Hiasan_Mata_27: -8830219331595958328
+      Hiasan_Mata_28: 7984030546160262498
+      Hiasan_Mata_29: -6745545148310180421
+      Hiasan_Mata_3: -8873646097154689430
+      Hiasan_Mata_30: 476922105722604460
+      Hiasan_Mata_31: 3240534455709539972
+      Hiasan_Mata_32: -5968102067416515448
+      Hiasan_Mata_33: 13003255211636490
+      Hiasan_Mata_34: -672655569338349152
+      Hiasan_Mata_35: 741351677149789131
+      Hiasan_Mata_36: -5872635711467752360
+      Hiasan_Mata_37: 5557583530237002828
+      Hiasan_Mata_38: -8830413851053470076
+      Hiasan_Mata_39: 8344800810045057316
+      Hiasan_Mata_4: -3067318606308831945
+      Hiasan_Mata_40: 1133771767294989942
+      Hiasan_Mata_41: -6715724918145026108
+      Hiasan_Mata_42: -4202533842021975970
+      Hiasan_Mata_43: 4602298989040391647
+      Hiasan_Mata_44: 5430044475458500342
+      Hiasan_Mata_45: -6734240353977766908
+      Hiasan_Mata_46: -2485444135204572803
+      Hiasan_Mata_47: -1947873410002241187
+      Hiasan_Mata_48: -7696415558311923400
+      Hiasan_Mata_49: 7231945757865183716
+      Hiasan_Mata_5: -6531476231209325978
+      Hiasan_Mata_50: 7242938248126404097
+      Hiasan_Mata_51: -2444748267387783501
+      Hiasan_Mata_52: -3266199857939928058
+      Hiasan_Mata_53: 1751569510143833619
+      Hiasan_Mata_54: -4008010665836517477
+      Hiasan_Mata_55: 7220501708002542317
+      Hiasan_Mata_56: 3077651771958812838
+      Hiasan_Mata_57: -3920916250595165668
+      Hiasan_Mata_58: 1812718079921685765
+      Hiasan_Mata_59: -4152902726001494613
+      Hiasan_Mata_6: -2218064973184829584
+      Hiasan_Mata_60: 5011879125016329398
+      Hiasan_Mata_61: -9207145029556385469
+      Hiasan_Mata_62: -4242184546890595171
+      Hiasan_Mata_63: 2325195453186388762
+      Hiasan_Mata_64: -763541974573020819
+      Hiasan_Mata_65: -5934982427984381308
+      Hiasan_Mata_66: 5514816401400211346
+      Hiasan_Mata_67: -5383596582469559192
+      Hiasan_Mata_68: 3488144453549496372
+      Hiasan_Mata_69: 7745660215876734998
+      Hiasan_Mata_7: -3205061504442630517
+      Hiasan_Mata_70: 6562149780895245768
+      Hiasan_Mata_71: -3756517492611890962
+      Hiasan_Mata_72: 4898642106974433229
+      Hiasan_Mata_73: -8951529569530751147
+      Hiasan_Mata_74: -6871160785347093671
+      Hiasan_Mata_75: 5962084786139167780
+      Hiasan_Mata_76: -8158006009775981768
+      Hiasan_Mata_77: 7202812083378334281
+      Hiasan_Mata_78: 2693758485610427132
+      Hiasan_Mata_79: -3602796311547073178
+      Hiasan_Mata_8: 3868080136980282409
+      Hiasan_Mata_80: -2418223062680823758
+      Hiasan_Mata_81: -900051231810835214
+      Hiasan_Mata_82: -725357167979732795
+      Hiasan_Mata_83: 5610226380651599839
+      Hiasan_Mata_84: -4057957304964974643
+      Hiasan_Mata_85: 8051085663840050547
+      Hiasan_Mata_86: 7449899808077086000
+      Hiasan_Mata_87: -1362401131429219999
+      Hiasan_Mata_88: 4826941202798900131
+      Hiasan_Mata_89: 8631474514477784213
+      Hiasan_Mata_9: -3309548786033539197
+      Hiasan_Mata_90: 4439223290471179484
+      Hiasan_Mata_91: 3001950499386463299
+      Hiasan_Mata_92: -6566504237061973192
+      Hiasan_Mata_93: 3538570745841392086
+      Hiasan_Mata_94: -5500635411042313712
+      Hiasan_Mata_95: 8569561791305910957
+      Hiasan_Mata_96: -2195046632501922014
+      Hiasan_Mata_97: 8394737957949692099
+      Hiasan_Mata_98: -7606222780756254216
+      Hiasan_Mata_99: 6678433491057585581
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

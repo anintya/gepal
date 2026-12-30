@@ -1,0 +1,1690 @@
+fileFormatVersion: 2
+guid: f06fa103185cce9458113f1987f8aa4a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1417026971341925929
+    second: Hiasan_Robot_0
+  - first:
+      213: 6722037627958500128
+    second: Hiasan_Robot_1
+  - first:
+      213: 2680759461918637691
+    second: Hiasan_Robot_2
+  - first:
+      213: -1491555509847710214
+    second: Hiasan_Robot_3
+  - first:
+      213: -7073666920817854096
+    second: Hiasan_Robot_4
+  - first:
+      213: 2908567959690608450
+    second: Hiasan_Robot_5
+  - first:
+      213: -5598073837511451342
+    second: Hiasan_Robot_6
+  - first:
+      213: 204807795610330998
+    second: Hiasan_Robot_7
+  - first:
+      213: 3201565427969357464
+    second: Hiasan_Robot_8
+  - first:
+      213: -5693225993936500242
+    second: Hiasan_Robot_9
+  - first:
+      213: 544062817617109234
+    second: Hiasan_Robot_10
+  - first:
+      213: -3606832820648039657
+    second: Hiasan_Robot_11
+  - first:
+      213: -9162459999981746576
+    second: Hiasan_Robot_12
+  - first:
+      213: 8420590985852948402
+    second: Hiasan_Robot_13
+  - first:
+      213: -6806996952156362389
+    second: Hiasan_Robot_14
+  - first:
+      213: -5279555451586123595
+    second: Hiasan_Robot_15
+  - first:
+      213: -3166516780749429060
+    second: Hiasan_Robot_16
+  - first:
+      213: -8302825343944616225
+    second: Hiasan_Robot_17
+  - first:
+      213: -3909140979987231022
+    second: Hiasan_Robot_18
+  - first:
+      213: -1005497308283929922
+    second: Hiasan_Robot_19
+  - first:
+      213: -1884909943979466875
+    second: Hiasan_Robot_20
+  - first:
+      213: -8355086242576107253
+    second: Hiasan_Robot_21
+  - first:
+      213: -532984384852167191
+    second: Hiasan_Robot_22
+  - first:
+      213: 6427601384472642298
+    second: Hiasan_Robot_23
+  - first:
+      213: 7612770475131924482
+    second: Hiasan_Robot_24
+  - first:
+      213: 860518158012717620
+    second: Hiasan_Robot_25
+  - first:
+      213: 77462259164147462
+    second: Hiasan_Robot_26
+  - first:
+      213: -8504948031685028556
+    second: Hiasan_Robot_27
+  - first:
+      213: 3929523352194003481
+    second: Hiasan_Robot_28
+  - first:
+      213: -7155054799421398571
+    second: Hiasan_Robot_29
+  - first:
+      213: 3755900197619198939
+    second: Hiasan_Robot_30
+  - first:
+      213: -152914447568015939
+    second: Hiasan_Robot_31
+  - first:
+      213: -4471328300465592784
+    second: Hiasan_Robot_32
+  - first:
+      213: -417560855528496221
+    second: Hiasan_Robot_33
+  - first:
+      213: 2248746284350516147
+    second: Hiasan_Robot_34
+  - first:
+      213: 4820628037564028314
+    second: Hiasan_Robot_35
+  - first:
+      213: 7729431827151252445
+    second: Hiasan_Robot_36
+  - first:
+      213: 2246341548643704273
+    second: Hiasan_Robot_37
+  - first:
+      213: -8895963530160744342
+    second: Hiasan_Robot_38
+  - first:
+      213: 1346856996942038435
+    second: Hiasan_Robot_39
+  - first:
+      213: -4213865440853349324
+    second: Hiasan_Robot_40
+  - first:
+      213: 8092273056117667558
+    second: Hiasan_Robot_41
+  - first:
+      213: -4033234376565289959
+    second: Hiasan_Robot_42
+  - first:
+      213: -4644453852088195798
+    second: Hiasan_Robot_43
+  - first:
+      213: -6665708972090648661
+    second: Hiasan_Robot_44
+  - first:
+      213: 7871579315255891391
+    second: Hiasan_Robot_45
+  - first:
+      213: -4758657776120030497
+    second: Hiasan_Robot_46
+  - first:
+      213: 4095692428169415167
+    second: Hiasan_Robot_47
+  - first:
+      213: 1047238899544179215
+    second: Hiasan_Robot_48
+  - first:
+      213: 3726089100670235324
+    second: Hiasan_Robot_49
+  - first:
+      213: -1204342342563637193
+    second: Hiasan_Robot_50
+  - first:
+      213: 7842254857338425274
+    second: Hiasan_Robot_51
+  - first:
+      213: 7737484157056977152
+    second: Hiasan_Robot_52
+  - first:
+      213: -2670805182084351146
+    second: Hiasan_Robot_53
+  - first:
+      213: -8693734992320279213
+    second: Hiasan_Robot_54
+  - first:
+      213: 2612617745288657135
+    second: Hiasan_Robot_55
+  - first:
+      213: -8758986543854277827
+    second: Hiasan_Robot_56
+  - first:
+      213: -697221257012055925
+    second: Hiasan_Robot_57
+  - first:
+      213: 4257799477391341442
+    second: Hiasan_Robot_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hiasan_Robot_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 669
+        width: 1023
+        height: 1379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d154003a75b55ce0800000000000000
+      internalID: -1417026971341925929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_1
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 1863
+        width: 275
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b96459b99794d50800000000000000
+      internalID: 6722037627958500128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_2
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 1997
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e7deff688f33520800000000000000
+      internalID: 2680759461918637691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_3
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 1990
+        width: 68
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af520c89a2eec4be0800000000000000
+      internalID: -1491555509847710214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_4
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 1953
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0797835d96945dd90800000000000000
+      internalID: -7073666920817854096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_5
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 1937
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ff07a262f4d5820800000000000000
+      internalID: 2908567959690608450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_6
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 1969
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23dd8b03185af42b0800000000000000
+      internalID: -5598073837511451342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_7
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 1904
+        width: 128
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677a590ea9f97d200800000000000000
+      internalID: 204807795610330998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_8
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 1421
+        width: 174
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896f84b4bce3e6c20800000000000000
+      internalID: 3201565427969357464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_9
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 565
+        width: 163
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9056d5f199df0b0800000000000000
+      internalID: -5693225993936500242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_10
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 723
+        width: 731
+        height: 434
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0e0930046ec8700800000000000000
+      internalID: 544062817617109234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_11
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 513
+        width: 387
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71bad01d8a4f1fdc0800000000000000
+      internalID: -3606832820648039657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_12
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 70
+        width: 608
+        height: 645
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076cc50cc2768d080800000000000000
+      internalID: -9162459999981746576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_13
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 569
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf0f9e23e2fbd470800000000000000
+      internalID: 8420590985852948402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_14
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 560
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69ad874650b881a0800000000000000
+      internalID: -6806996952156362389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 150
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b86b300a404bb6b0800000000000000
+      internalID: -5279555451586123595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 133
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6ed1cc3c54e04d0800000000000000
+      internalID: -3166516780749429060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 91
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd61216075076cc80800000000000000
+      internalID: -8302825343944616225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_18
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 82
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de40fe7df0ffb9c0800000000000000
+      internalID: -3909140979987231022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_19
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebaff158681cb02f0800000000000000
+      internalID: -1005497308283929922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_20
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 116
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f9083846477d5e0800000000000000
+      internalID: -1884909943979466875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_21
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 78
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b097f7b5455cc0c80800000000000000
+      internalID: -8355086242576107253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_22
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 21
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e57e0e96857a98f0800000000000000
+      internalID: -532984384852167191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_23
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 153
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af20d4f776d633950800000000000000
+      internalID: 6427601384472642298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_24
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 130
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200f1d6b96ef5a960800000000000000
+      internalID: 7612770475131924482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_25
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 145
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a1f1b94bc21fb00800000000000000
+      internalID: 860518158012717620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_26
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 193
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f6af8a383331100800000000000000
+      internalID: 77462259164147462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_27
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 137
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435914a83da58f980800000000000000
+      internalID: -8504948031685028556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_28
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 110
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91230285ba8788630800000000000000
+      internalID: 3929523352194003481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_29
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 66
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1a80ca19324bc90800000000000000
+      internalID: -7155054799421398571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_30
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 57
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb69e28453af1430800000000000000
+      internalID: 3755900197619198939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_31
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 102
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdeeafbe1db0edf0800000000000000
+      internalID: -152914447568015939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_32
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 94
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036e890d996a2f1c0800000000000000
+      internalID: -4471328300465592784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_33
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 81
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3ad1e3d96843af0800000000000000
+      internalID: -417560855528496221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_34
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 203
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb21bcc4d6253f10800000000000000
+      internalID: 2248746284350516147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_35
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 111
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95da4dc8af46e240800000000000000
+      internalID: 4820628037564028314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_36
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 84
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbe2f46b45744b60800000000000000
+      internalID: 7729431827151252445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_37
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 64
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dddb13acbb9c2f10800000000000000
+      internalID: 2246341548643704273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_38
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 125
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6850f95d403b8480800000000000000
+      internalID: -8895963530160744342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_39
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5caf18d4ff0b210800000000000000
+      internalID: 1346856996942038435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_40
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 117
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c24a225b75585c0800000000000000
+      internalID: -4213865440853349324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_41
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 96
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6bb5748778d4070800000000000000
+      internalID: 8092273056117667558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_42
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 78
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c8ee814b21708c0800000000000000
+      internalID: -4033234376565289959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_43
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 90
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25a69234d59b8fb0800000000000000
+      internalID: -4644453852088195798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_44
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 73
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7176e9105ae73a0800000000000000
+      internalID: -6665708972090648661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_45
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 53
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5d32b8ea77d3d60800000000000000
+      internalID: 7871579315255891391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_46
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 11
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda17be07f9d5fdb0800000000000000
+      internalID: -4758657776120030497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_47
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 140
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff98b424092d6d830800000000000000
+      internalID: 4095692428169415167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_48
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 127
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f024d4a0b3a888e00800000000000000
+      internalID: 1047238899544179215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_49
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 119
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb277ee9b4ab5b330800000000000000
+      internalID: 3726089100670235324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_50
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 29
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73858833501594fe0800000000000000
+      internalID: -1204342342563637193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_51
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 62
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf0db12e3945dc60800000000000000
+      internalID: 7842254857338425274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_52
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 90
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009089c88d0116b60800000000000000
+      internalID: 7737484157056977152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_53
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 138
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bf69166d46fead0800000000000000
+      internalID: -2670805182084351146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_54
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 121
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35dcd5bf516a95780800000000000000
+      internalID: -8693734992320279213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_55
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 104
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8ffc14ff1e14420800000000000000
+      internalID: 2612617745288657135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_56
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 64
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ba32d3524d17680800000000000000
+      internalID: -8758986543854277827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_57
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 117
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80f1f5f5f8f256f0800000000000000
+      internalID: -697221257012055925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Robot_58
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 74
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28731ced01eb61b30800000000000000
+      internalID: 4257799477391341442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hiasan_Robot_0: -1417026971341925929
+      Hiasan_Robot_1: 6722037627958500128
+      Hiasan_Robot_10: 544062817617109234
+      Hiasan_Robot_11: -3606832820648039657
+      Hiasan_Robot_12: -9162459999981746576
+      Hiasan_Robot_13: 8420590985852948402
+      Hiasan_Robot_14: -6806996952156362389
+      Hiasan_Robot_15: -5279555451586123595
+      Hiasan_Robot_16: -3166516780749429060
+      Hiasan_Robot_17: -8302825343944616225
+      Hiasan_Robot_18: -3909140979987231022
+      Hiasan_Robot_19: -1005497308283929922
+      Hiasan_Robot_2: 2680759461918637691
+      Hiasan_Robot_20: -1884909943979466875
+      Hiasan_Robot_21: -8355086242576107253
+      Hiasan_Robot_22: -532984384852167191
+      Hiasan_Robot_23: 6427601384472642298
+      Hiasan_Robot_24: 7612770475131924482
+      Hiasan_Robot_25: 860518158012717620
+      Hiasan_Robot_26: 77462259164147462
+      Hiasan_Robot_27: -8504948031685028556
+      Hiasan_Robot_28: 3929523352194003481
+      Hiasan_Robot_29: -7155054799421398571
+      Hiasan_Robot_3: -1491555509847710214
+      Hiasan_Robot_30: 3755900197619198939
+      Hiasan_Robot_31: -152914447568015939
+      Hiasan_Robot_32: -4471328300465592784
+      Hiasan_Robot_33: -417560855528496221
+      Hiasan_Robot_34: 2248746284350516147
+      Hiasan_Robot_35: 4820628037564028314
+      Hiasan_Robot_36: 7729431827151252445
+      Hiasan_Robot_37: 2246341548643704273
+      Hiasan_Robot_38: -8895963530160744342
+      Hiasan_Robot_39: 1346856996942038435
+      Hiasan_Robot_4: -7073666920817854096
+      Hiasan_Robot_40: -4213865440853349324
+      Hiasan_Robot_41: 8092273056117667558
+      Hiasan_Robot_42: -4033234376565289959
+      Hiasan_Robot_43: -4644453852088195798
+      Hiasan_Robot_44: -6665708972090648661
+      Hiasan_Robot_45: 7871579315255891391
+      Hiasan_Robot_46: -4758657776120030497
+      Hiasan_Robot_47: 4095692428169415167
+      Hiasan_Robot_48: 1047238899544179215
+      Hiasan_Robot_49: 3726089100670235324
+      Hiasan_Robot_5: 2908567959690608450
+      Hiasan_Robot_50: -1204342342563637193
+      Hiasan_Robot_51: 7842254857338425274
+      Hiasan_Robot_52: 7737484157056977152
+      Hiasan_Robot_53: -2670805182084351146
+      Hiasan_Robot_54: -8693734992320279213
+      Hiasan_Robot_55: 2612617745288657135
+      Hiasan_Robot_56: -8758986543854277827
+      Hiasan_Robot_57: -697221257012055925
+      Hiasan_Robot_58: 4257799477391341442
+      Hiasan_Robot_6: -5598073837511451342
+      Hiasan_Robot_7: 204807795610330998
+      Hiasan_Robot_8: 3201565427969357464
+      Hiasan_Robot_9: -5693225993936500242
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

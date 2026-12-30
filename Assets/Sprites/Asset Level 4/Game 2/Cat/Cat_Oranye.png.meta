@@ -1,0 +1,3822 @@
+fileFormatVersion: 2
+guid: 51768d7db1eec1b418198e9840394660
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6670444539759521819
+    second: Cat_Oranye_0
+  - first:
+      213: 6088472439945018925
+    second: Cat_Oranye_1
+  - first:
+      213: 8965979461777071174
+    second: Cat_Oranye_2
+  - first:
+      213: -8024427207105631294
+    second: Cat_Oranye_3
+  - first:
+      213: -4373108367984578416
+    second: Cat_Oranye_4
+  - first:
+      213: 1325468891816633819
+    second: Cat_Oranye_5
+  - first:
+      213: -824686632965167593
+    second: Cat_Oranye_6
+  - first:
+      213: -1112386680973862107
+    second: Cat_Oranye_7
+  - first:
+      213: 1106729370415016666
+    second: Cat_Oranye_8
+  - first:
+      213: 8477302969209168626
+    second: Cat_Oranye_9
+  - first:
+      213: -7010867199537968930
+    second: Cat_Oranye_10
+  - first:
+      213: 6375516518488445873
+    second: Cat_Oranye_11
+  - first:
+      213: 8491491073200026840
+    second: Cat_Oranye_12
+  - first:
+      213: 8884306758149711379
+    second: Cat_Oranye_13
+  - first:
+      213: 580732166870168459
+    second: Cat_Oranye_14
+  - first:
+      213: 5767889343213419694
+    second: Cat_Oranye_15
+  - first:
+      213: 2987404586028048246
+    second: Cat_Oranye_16
+  - first:
+      213: -2837816170913057315
+    second: Cat_Oranye_17
+  - first:
+      213: -2309695158455797454
+    second: Cat_Oranye_18
+  - first:
+      213: -8143945760219006440
+    second: Cat_Oranye_19
+  - first:
+      213: 5502861297535443263
+    second: Cat_Oranye_20
+  - first:
+      213: 2420735122199560158
+    second: Cat_Oranye_21
+  - first:
+      213: -5768117423676942746
+    second: Cat_Oranye_22
+  - first:
+      213: -2276852551587843487
+    second: Cat_Oranye_23
+  - first:
+      213: 4332962994970511593
+    second: Cat_Oranye_24
+  - first:
+      213: 7599887604655542629
+    second: Cat_Oranye_25
+  - first:
+      213: -7411594919431906522
+    second: Cat_Oranye_26
+  - first:
+      213: -1065156003855130876
+    second: Cat_Oranye_27
+  - first:
+      213: 475390240307074405
+    second: Cat_Oranye_28
+  - first:
+      213: -6521800261133446771
+    second: Cat_Oranye_29
+  - first:
+      213: 5036342035353564097
+    second: Cat_Oranye_30
+  - first:
+      213: -2094079369656698120
+    second: Cat_Oranye_31
+  - first:
+      213: -5685351917768528037
+    second: Cat_Oranye_32
+  - first:
+      213: -5644807948478221246
+    second: Cat_Oranye_33
+  - first:
+      213: 666042978738191756
+    second: Cat_Oranye_34
+  - first:
+      213: -7877119920469731366
+    second: Cat_Oranye_35
+  - first:
+      213: 171745474600620018
+    second: Cat_Oranye_36
+  - first:
+      213: 149647382209069670
+    second: Cat_Oranye_37
+  - first:
+      213: 4073096967996501036
+    second: Cat_Oranye_38
+  - first:
+      213: 6070031826570558540
+    second: Cat_Oranye_39
+  - first:
+      213: 2623831415568791086
+    second: Cat_Oranye_40
+  - first:
+      213: 422787558618715420
+    second: Cat_Oranye_41
+  - first:
+      213: -2048560321698183853
+    second: Cat_Oranye_42
+  - first:
+      213: -6042163324169726023
+    second: Cat_Oranye_43
+  - first:
+      213: -5179462783925371080
+    second: Cat_Oranye_44
+  - first:
+      213: 9172998960515215136
+    second: Cat_Oranye_45
+  - first:
+      213: 5868583378669798836
+    second: Cat_Oranye_46
+  - first:
+      213: -8289716395497609554
+    second: Cat_Oranye_47
+  - first:
+      213: -7556841313738164338
+    second: Cat_Oranye_48
+  - first:
+      213: 6568231919451808311
+    second: Cat_Oranye_49
+  - first:
+      213: 2028909408991787579
+    second: Cat_Oranye_50
+  - first:
+      213: 8650759745012992772
+    second: Cat_Oranye_51
+  - first:
+      213: 1885909254830945155
+    second: Cat_Oranye_52
+  - first:
+      213: -2642863697972245235
+    second: Cat_Oranye_53
+  - first:
+      213: 3589472344385148531
+    second: Cat_Oranye_54
+  - first:
+      213: 5604750739578437719
+    second: Cat_Oranye_55
+  - first:
+      213: 1856198261961303756
+    second: Cat_Oranye_56
+  - first:
+      213: -5921146438381009000
+    second: Cat_Oranye_57
+  - first:
+      213: -7209800560796608864
+    second: Cat_Oranye_58
+  - first:
+      213: 4564317015036650244
+    second: Cat_Oranye_59
+  - first:
+      213: -6891555983685733129
+    second: Cat_Oranye_60
+  - first:
+      213: 647403606151788339
+    second: Cat_Oranye_61
+  - first:
+      213: -3520312099391809755
+    second: Cat_Oranye_62
+  - first:
+      213: -8122803306599037176
+    second: Cat_Oranye_63
+  - first:
+      213: 7176459671302424718
+    second: Cat_Oranye_64
+  - first:
+      213: 5198091462278553045
+    second: Cat_Oranye_65
+  - first:
+      213: -8023485028313476356
+    second: Cat_Oranye_66
+  - first:
+      213: 2669425362524472092
+    second: Cat_Oranye_67
+  - first:
+      213: -8631314741163836831
+    second: Cat_Oranye_68
+  - first:
+      213: -7511737919022162635
+    second: Cat_Oranye_69
+  - first:
+      213: -5240772261802162989
+    second: Cat_Oranye_70
+  - first:
+      213: 273841688379786753
+    second: Cat_Oranye_71
+  - first:
+      213: -409858291264300981
+    second: Cat_Oranye_72
+  - first:
+      213: 818561137015800585
+    second: Cat_Oranye_73
+  - first:
+      213: -943679595477478444
+    second: Cat_Oranye_74
+  - first:
+      213: 2312883799353714259
+    second: Cat_Oranye_75
+  - first:
+      213: -7173533011766006309
+    second: Cat_Oranye_76
+  - first:
+      213: -8622155777421898898
+    second: Cat_Oranye_77
+  - first:
+      213: -3988676684852518846
+    second: Cat_Oranye_78
+  - first:
+      213: 5267201896953223009
+    second: Cat_Oranye_79
+  - first:
+      213: 8039491876844922036
+    second: Cat_Oranye_80
+  - first:
+      213: 132993147909238393
+    second: Cat_Oranye_81
+  - first:
+      213: 5432836913211251191
+    second: Cat_Oranye_82
+  - first:
+      213: 453302389347348788
+    second: Cat_Oranye_83
+  - first:
+      213: -1385533285408892277
+    second: Cat_Oranye_84
+  - first:
+      213: 1920609950340532611
+    second: Cat_Oranye_85
+  - first:
+      213: -4806001173880623216
+    second: Cat_Oranye_86
+  - first:
+      213: 8240792204750637871
+    second: Cat_Oranye_87
+  - first:
+      213: -8461353263459055235
+    second: Cat_Oranye_88
+  - first:
+      213: 714838511500147546
+    second: Cat_Oranye_89
+  - first:
+      213: -5116767144192467742
+    second: Cat_Oranye_90
+  - first:
+      213: -2639636802819999419
+    second: Cat_Oranye_91
+  - first:
+      213: 3930950845336756573
+    second: Cat_Oranye_92
+  - first:
+      213: 4129686987577572482
+    second: Cat_Oranye_93
+  - first:
+      213: -885651554054504010
+    second: Cat_Oranye_94
+  - first:
+      213: -1599419681675893830
+    second: Cat_Oranye_95
+  - first:
+      213: -9022903550697716492
+    second: Cat_Oranye_96
+  - first:
+      213: -6575573862658791891
+    second: Cat_Oranye_97
+  - first:
+      213: 1367274710714994367
+    second: Cat_Oranye_98
+  - first:
+      213: -8506441350701285095
+    second: Cat_Oranye_99
+  - first:
+      213: 2617461888241186112
+    second: Cat_Oranye_100
+  - first:
+      213: -6980885319316956644
+    second: Cat_Oranye_101
+  - first:
+      213: -7201700625332566141
+    second: Cat_Oranye_102
+  - first:
+      213: 3652558528494497502
+    second: Cat_Oranye_103
+  - first:
+      213: -4522003117844414591
+    second: Cat_Oranye_104
+  - first:
+      213: 2560975949323073725
+    second: Cat_Oranye_105
+  - first:
+      213: 2147674031460842991
+    second: Cat_Oranye_106
+  - first:
+      213: 670004241811049425
+    second: Cat_Oranye_107
+  - first:
+      213: -7418860748420209362
+    second: Cat_Oranye_108
+  - first:
+      213: 7409679302903336048
+    second: Cat_Oranye_109
+  - first:
+      213: 7236326914335101773
+    second: Cat_Oranye_110
+  - first:
+      213: 2614904299450482368
+    second: Cat_Oranye_111
+  - first:
+      213: -8121361808574960702
+    second: Cat_Oranye_112
+  - first:
+      213: 4495800107851197381
+    second: Cat_Oranye_113
+  - first:
+      213: -3258070833533063975
+    second: Cat_Oranye_114
+  - first:
+      213: -8233422689480047635
+    second: Cat_Oranye_115
+  - first:
+      213: -3617114906962247647
+    second: Cat_Oranye_116
+  - first:
+      213: 3748963854019547042
+    second: Cat_Oranye_117
+  - first:
+      213: 2359637460027106133
+    second: Cat_Oranye_118
+  - first:
+      213: 6276927712997909550
+    second: Cat_Oranye_119
+  - first:
+      213: -606717558786754996
+    second: Cat_Oranye_120
+  - first:
+      213: 586244023679032185
+    second: Cat_Oranye_121
+  - first:
+      213: 8234012962789034072
+    second: Cat_Oranye_122
+  - first:
+      213: 2574616395518649581
+    second: Cat_Oranye_123
+  - first:
+      213: 3385065417577484992
+    second: Cat_Oranye_124
+  - first:
+      213: 4490829791623808365
+    second: Cat_Oranye_125
+  - first:
+      213: -7618605155081723163
+    second: Cat_Oranye_126
+  - first:
+      213: -2437378151789922455
+    second: Cat_Oranye_127
+  - first:
+      213: -6091469809423739738
+    second: Cat_Oranye_128
+  - first:
+      213: -6521275297213403297
+    second: Cat_Oranye_129
+  - first:
+      213: -6081037700207042130
+    second: Cat_Oranye_130
+  - first:
+      213: 8689478436858340472
+    second: Cat_Oranye_131
+  - first:
+      213: 4025086473589192877
+    second: Cat_Oranye_132
+  - first:
+      213: -5353797646513586103
+    second: Cat_Oranye_133
+  - first:
+      213: -4449056977652286484
+    second: Cat_Oranye_134
+  - first:
+      213: -4254160665938642597
+    second: Cat_Oranye_135
+  - first:
+      213: -391758720884370243
+    second: Cat_Oranye_136
+  - first:
+      213: -7499704518947183539
+    second: Cat_Oranye_137
+  - first:
+      213: -6138475782581693986
+    second: Cat_Oranye_138
+  - first:
+      213: -5177272986107598049
+    second: Cat_Oranye_139
+  - first:
+      213: -2537448393999716054
+    second: Cat_Oranye_140
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cat_Oranye_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2019
+        width: 47
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef80b95802dd63a0800000000000000
+      internalID: -6670444539759521819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_1
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 2038
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ebdaf0d699e7450800000000000000
+      internalID: 6088472439945018925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_2
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 2028
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c9ba211de8d6c70800000000000000
+      internalID: 8965979461777071174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1824
+        width: 196
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb2d7a68f183a090800000000000000
+      internalID: -8024427207105631294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_4
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 2003
+        width: 70
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090bdf9eb199f43c0800000000000000
+      internalID: -4373108367984578416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 2031
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5af893fe2056210800000000000000
+      internalID: 1325468891816633819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_6
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 2043
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716291f60ef1e84f0800000000000000
+      internalID: -824686632965167593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_7
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 2043
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b5da315320090f0800000000000000
+      internalID: -1112386680973862107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_8
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2039
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada241aaf74eb5f00800000000000000
+      internalID: 1106729370415016666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_9
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 2029
+        width: 132
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2a315c22e65a570800000000000000
+      internalID: 8477302969209168626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_10
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 1825
+        width: 943
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed80a1c5d6564be90800000000000000
+      internalID: -7010867199537968930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_11
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 1857
+        width: 336
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b39320ae726a7850800000000000000
+      internalID: 6375516518488445873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_12
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2021
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4fc772426d7d570800000000000000
+      internalID: 8491491073200026840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_13
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 2016
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316ad1bece56b4b70800000000000000
+      internalID: 8884306758149711379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_14
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 2027
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8370f334dc2f0800800000000000000
+      internalID: 580732166870168459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1855
+        width: 26
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac3ffd4cc8ab0050800000000000000
+      internalID: 5767889343213419694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_16
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 2020
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f139e94a4657920800000000000000
+      internalID: 2987404586028048246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_17
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1997
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd53eda5a3d0e98d0800000000000000
+      internalID: -2837816170913057315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_18
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 2007
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2397dcc9d7052ffd0800000000000000
+      internalID: -2309695158455797454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_19
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2005
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81af814ca74eafe80800000000000000
+      internalID: -8143945760219006440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_20
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1996
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3168d7d1371e5c40800000000000000
+      internalID: 5502861297535443263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_21
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1997
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf340e94cd289120800000000000000
+      internalID: 2420735122199560158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_22
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 2009
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6669ef293c783ffa0800000000000000
+      internalID: -5768117423676942746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_23
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2003
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1623aa8eaaef660e0800000000000000
+      internalID: -2276852551587843487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_24
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2000
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8412c03e6c12c30800000000000000
+      internalID: 4332962994970511593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_25
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 1987
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5615360b289387960800000000000000
+      internalID: 7599887604655542629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_26
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1994
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bdb2860b9b42990800000000000000
+      internalID: -7411594919431906522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_27
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1991
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f17d7024ec731f0800000000000000
+      internalID: -1065156003855130876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_28
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1897
+        width: 46
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565d033a7ece89600800000000000000
+      internalID: 475390240307074405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_29
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1992
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81571b6739ed75a0800000000000000
+      internalID: -6521800261133446771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_30
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1989
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3fd90c56ea4e540800000000000000
+      internalID: 5036342035353564097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_31
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 1985
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa732088e550f2e0800000000000000
+      internalID: -2094079369656698120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_32
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1975
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f22569d829911b0800000000000000
+      internalID: -5685351917768528037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_33
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1969
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24477ad041d99a1b0800000000000000
+      internalID: -5644807948478221246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_34
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1968
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d35d07f824e3900800000000000000
+      internalID: 666042978738191756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_35
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 1945
+        width: 24
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad79f37ca29dea290800000000000000
+      internalID: -7877119920469731366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_36
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1964
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffc9556999226200800000000000000
+      internalID: 171745474600620018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_37
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1957
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66283225087a31200800000000000000
+      internalID: 149647382209069670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_38
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1956
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ce629bc1c868830800000000000000
+      internalID: 4073096967996501036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_39
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1953
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cbd0e29c51d3450800000000000000
+      internalID: 6070031826570558540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_40
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1959
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26fc7355c8b96420800000000000000
+      internalID: 2623831415568791086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_41
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 1956
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c155ce66b0b0ed500800000000000000
+      internalID: 422787558618715420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_42
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 1946
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355483cbd3d0293e0800000000000000
+      internalID: -2048560321698183853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_43
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1954
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b758fb287ce52ca0800000000000000
+      internalID: -6042163324169726023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_44
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1948
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fb5cc3a0ade18b0800000000000000
+      internalID: -5179462783925371080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_45
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1947
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f698634f90d4f70800000000000000
+      internalID: 9172998960515215136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_46
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 1928
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b500646d75617150800000000000000
+      internalID: 5868583378669798836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_47
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1951
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea622adebd205fc80800000000000000
+      internalID: -8289716395497609554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_48
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1944
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87f3aeecd4b02790800000000000000
+      internalID: -7556841313738164338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_49
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1941
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732ae49712c072b50800000000000000
+      internalID: 6568231919451808311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_50
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1927
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a376c9b52282c10800000000000000
+      internalID: 2028909408991787579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_51
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1939
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b8fb6872cad0870800000000000000
+      internalID: 8650759745012992772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_52
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1931
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383f1dca9781c2a10800000000000000
+      internalID: 1885909254830945155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_53
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1925
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0dc69c1879a25bd0800000000000000
+      internalID: -2642863697972245235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_54
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1928
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3765a22541e50d130800000000000000
+      internalID: 3589472344385148531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_55
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1926
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7504e273a1318cd40800000000000000
+      internalID: 5604750739578437719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_56
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 1925
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6a6e41c7a82c910800000000000000
+      internalID: 1856198261961303756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_57
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1923
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8970b359facd3dda0800000000000000
+      internalID: -5921146438381009000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_58
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1920
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a65e40d694a1fb90800000000000000
+      internalID: -7209800560796608864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_59
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1922
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403e7837426b75f30800000000000000
+      internalID: 4564317015036650244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_60
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1921
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4b1ba88564c50a0800000000000000
+      internalID: -6891555983685733129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_61
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1925
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337fbf2562a0cf800800000000000000
+      internalID: 647403606151788339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_62
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1924
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527dd390cc6552fc0800000000000000
+      internalID: -3520312099391809755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_63
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1925
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807cbc9dd61064f80800000000000000
+      internalID: -8122803306599037176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_64
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1919
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88c5ec6c08e79360800000000000000
+      internalID: 7176459671302424718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_65
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1905
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd9a1fe4a4532840800000000000000
+      internalID: 5198091462278553045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_66
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1913
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2d5b280ead6a090800000000000000
+      internalID: -8023485028313476356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_67
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1912
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1380b75934bb0520800000000000000
+      internalID: 2669425362524472092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_68
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1913
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a365c39f8673880800000000000000
+      internalID: -8631314741163836831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_69
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 1898
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d1ada5922f0c790800000000000000
+      internalID: -7511737919022162635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 437
+        height: 1365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4cf8a05690547b0800000000000000
+      internalID: -5240772261802162989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_71
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1198
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10602909091ecc300800000000000000
+      internalID: 273841688379786753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1157
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4851fc3e04ef4af0800000000000000
+      internalID: -409858291264300981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_73
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1053
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90344c6640d1c5b00800000000000000
+      internalID: 818561137015800585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_74
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1041
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3d7c1686067e2f0800000000000000
+      internalID: -943679595477478444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_75
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 777
+        width: 8
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356eb33bf83091020800000000000000
+      internalID: 2312883799353714259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_76
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd26299bbd727c90800000000000000
+      internalID: -7173533011766006309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_77
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1094
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b8fa8a003f75880800000000000000
+      internalID: -8622155777421898898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_78
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 866
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240ab7320bf55a8c0800000000000000
+      internalID: -3988676684852518846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_79
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1252
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167192ce73cd81940800000000000000
+      internalID: 5267201896953223009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_80
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1056
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4eaf55443029f60800000000000000
+      internalID: 8039491876844922036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_81
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1079
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ee0ba309c78d100800000000000000
+      internalID: 132993147909238393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_82
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1105
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9169e5360556b40800000000000000
+      internalID: 5432836913211251191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_83
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1045
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43172e41f147a4600800000000000000
+      internalID: 453302389347348788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_84
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 957
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a19ba51d895cce0800000000000000
+      internalID: -1385533285408892277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_85
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1122
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389c022f29067aa10800000000000000
+      internalID: 1920609950340532611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_86
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1157
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f2cb84567ad4db0800000000000000
+      internalID: -4806001173880623216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_87
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 949
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b48ff39dc2d5270800000000000000
+      internalID: 8240792204750637871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_88
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1259
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d794e6c790c339a80800000000000000
+      internalID: -8461353263459055235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_89
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1087
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b3cbdb6dd9be900800000000000000
+      internalID: 714838511500147546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_90
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1137
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec940464679df8b0800000000000000
+      internalID: -5116767144192467742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_91
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1076
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549bddf20502e5bd0800000000000000
+      internalID: -2639636802819999419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_92
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 943
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51a1dd77fa8d8630800000000000000
+      internalID: 3930950845336756573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_93
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1188
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c3d186f689f4930800000000000000
+      internalID: 4129686987577572482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_94
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 879
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b10fcd9a9885b3f0800000000000000
+      internalID: -885651554054504010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_95
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 963
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3a0fa0648bdc9e0800000000000000
+      internalID: -1599419681675893830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_96
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 865
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f44d0aa60538c280800000000000000
+      internalID: -9022903550697716492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_97
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1105
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2621e9296edeb4a0800000000000000
+      internalID: -6575573862658791891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_98
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1203
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbeca82fa1989f210800000000000000
+      internalID: 1367274710714994367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_99
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1029
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91181cc19ac03f980800000000000000
+      internalID: -8506441350701285095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_100
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1201
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0453dbd28b7135420800000000000000
+      internalID: 2617461888241186112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_101
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1100
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a9f54d9c9ee1f90800000000000000
+      internalID: -6980885319316956644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_102
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 970
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3870850007b6e0c90800000000000000
+      internalID: -7201700625332566141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_103
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 953
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edeec3c21ae70b230800000000000000
+      internalID: 3652558528494497502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_104
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1087
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18fbca77f1e9e31c0800000000000000
+      internalID: -4522003117844414591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_105
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1162
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db878b9ae0a6a8320800000000000000
+      internalID: 2560975949323073725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_106
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1142
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fedfd8a17221ecd10800000000000000
+      internalID: 2147674031460842991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_107
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1025
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db072fde455c4900800000000000000
+      internalID: 670004241811049425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_108
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 834
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e252354c479ea0990800000000000000
+      internalID: -7418860748420209362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_109
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1105
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c0e1d511874d660800000000000000
+      internalID: 7409679302903336048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_110
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 962
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43da872df89c6460800000000000000
+      internalID: 7236326914335101773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_111
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1095
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce33622b910a4420800000000000000
+      internalID: 2614904299450482368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_112
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1189
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb2773c6702b4f80800000000000000
+      internalID: -8121361808574960702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_113
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1163
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb22a9d06a446e30800000000000000
+      internalID: 4495800107851197381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_114
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1118
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc6332c6d109c2d0800000000000000
+      internalID: -3258070833533063975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_115
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 939
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de386ebbfa10dbd80800000000000000
+      internalID: -8233422689480047635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_116
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 390
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120ceba082d6dcdc0800000000000000
+      internalID: -3617114906962247647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_117
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1033
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af4d9a23cef60430800000000000000
+      internalID: 3748963854019547042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_118
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1026
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553ee9b94cd1fb020800000000000000
+      internalID: 2359637460027106133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_119
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1159
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24ab069f702c1750800000000000000
+      internalID: 6276927712997909550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_120
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 930
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46f58548918497f0800000000000000
+      internalID: -606717558786754996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_121
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 263
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b951f55d1c22800800000000000000
+      internalID: 586244023679032185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_122
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1155
+        width: 43
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858800bf927154270800000000000000
+      internalID: 8234012962789034072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_123
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1137
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de429c788ffdab320800000000000000
+      internalID: 2574616395518649581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_124
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 258
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c25a2cff0b2afe20800000000000000
+      internalID: 3385065417577484992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_125
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 250
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d658a7ce6e1a25e30800000000000000
+      internalID: 4490829791623808365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_126
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1167
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2e46ff9f6454690800000000000000
+      internalID: -7618605155081723163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_127
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 269
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96773471c71bc2ed0800000000000000
+      internalID: -2437378151789922455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_128
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 0
+        width: 1523
+        height: 1672
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a418497b70c67ba0800000000000000
+      internalID: -6091469809423739738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_129
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 198
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5fa01b1ba6cf75a0800000000000000
+      internalID: -6521275297213403297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_130
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 353
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1a66d2e60db9ba0800000000000000
+      internalID: -6081037700207042130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_131
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 354
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874ab58799a379870800000000000000
+      internalID: 8689478436858340472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_132
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 220
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8738862dafbd730800000000000000
+      internalID: 4025086473589192877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_133
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 353
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9404c38f76d73b5b0800000000000000
+      internalID: -5353797646513586103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_134
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 350
+        width: 46
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebff8d3046c142c0800000000000000
+      internalID: -4449056977652286484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_135
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 357
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59b941f96f26f4c0800000000000000
+      internalID: -4254160665938642597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_136
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 360
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4960cd481309af0800000000000000
+      internalID: -391758720884370243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_137
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 353
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44e2c3a972bbe790800000000000000
+      internalID: -7499704518947183539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_138
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 356
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed151ec7cc0cfcaa0800000000000000
+      internalID: -6138475782581693986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_139
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 354
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ba4d546a1a628b0800000000000000
+      internalID: -5177272986107598049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Oranye_140
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 658
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21f2cf212c29ccd0800000000000000
+      internalID: -2537448393999716054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cat_Oranye_0: -6670444539759521819
+      Cat_Oranye_1: 6088472439945018925
+      Cat_Oranye_10: -7010867199537968930
+      Cat_Oranye_100: 2617461888241186112
+      Cat_Oranye_101: -6980885319316956644
+      Cat_Oranye_102: -7201700625332566141
+      Cat_Oranye_103: 3652558528494497502
+      Cat_Oranye_104: -4522003117844414591
+      Cat_Oranye_105: 2560975949323073725
+      Cat_Oranye_106: 2147674031460842991
+      Cat_Oranye_107: 670004241811049425
+      Cat_Oranye_108: -7418860748420209362
+      Cat_Oranye_109: 7409679302903336048
+      Cat_Oranye_11: 6375516518488445873
+      Cat_Oranye_110: 7236326914335101773
+      Cat_Oranye_111: 2614904299450482368
+      Cat_Oranye_112: -8121361808574960702
+      Cat_Oranye_113: 4495800107851197381
+      Cat_Oranye_114: -3258070833533063975
+      Cat_Oranye_115: -8233422689480047635
+      Cat_Oranye_116: -3617114906962247647
+      Cat_Oranye_117: 3748963854019547042
+      Cat_Oranye_118: 2359637460027106133
+      Cat_Oranye_119: 6276927712997909550
+      Cat_Oranye_12: 8491491073200026840
+      Cat_Oranye_120: -606717558786754996
+      Cat_Oranye_121: 586244023679032185
+      Cat_Oranye_122: 8234012962789034072
+      Cat_Oranye_123: 2574616395518649581
+      Cat_Oranye_124: 3385065417577484992
+      Cat_Oranye_125: 4490829791623808365
+      Cat_Oranye_126: -7618605155081723163
+      Cat_Oranye_127: -2437378151789922455
+      Cat_Oranye_128: -6091469809423739738
+      Cat_Oranye_129: -6521275297213403297
+      Cat_Oranye_13: 8884306758149711379
+      Cat_Oranye_130: -6081037700207042130
+      Cat_Oranye_131: 8689478436858340472
+      Cat_Oranye_132: 4025086473589192877
+      Cat_Oranye_133: -5353797646513586103
+      Cat_Oranye_134: -4449056977652286484
+      Cat_Oranye_135: -4254160665938642597
+      Cat_Oranye_136: -391758720884370243
+      Cat_Oranye_137: -7499704518947183539
+      Cat_Oranye_138: -6138475782581693986
+      Cat_Oranye_139: -5177272986107598049
+      Cat_Oranye_14: 580732166870168459
+      Cat_Oranye_140: -2537448393999716054
+      Cat_Oranye_15: 5767889343213419694
+      Cat_Oranye_16: 2987404586028048246
+      Cat_Oranye_17: -2837816170913057315
+      Cat_Oranye_18: -2309695158455797454
+      Cat_Oranye_19: -8143945760219006440
+      Cat_Oranye_2: 8965979461777071174
+      Cat_Oranye_20: 5502861297535443263
+      Cat_Oranye_21: 2420735122199560158
+      Cat_Oranye_22: -5768117423676942746
+      Cat_Oranye_23: -2276852551587843487
+      Cat_Oranye_24: 4332962994970511593
+      Cat_Oranye_25: 7599887604655542629
+      Cat_Oranye_26: -7411594919431906522
+      Cat_Oranye_27: -1065156003855130876
+      Cat_Oranye_28: 475390240307074405
+      Cat_Oranye_29: -6521800261133446771
+      Cat_Oranye_3: -8024427207105631294
+      Cat_Oranye_30: 5036342035353564097
+      Cat_Oranye_31: -2094079369656698120
+      Cat_Oranye_32: -5685351917768528037
+      Cat_Oranye_33: -5644807948478221246
+      Cat_Oranye_34: 666042978738191756
+      Cat_Oranye_35: -7877119920469731366
+      Cat_Oranye_36: 171745474600620018
+      Cat_Oranye_37: 149647382209069670
+      Cat_Oranye_38: 4073096967996501036
+      Cat_Oranye_39: 6070031826570558540
+      Cat_Oranye_4: -4373108367984578416
+      Cat_Oranye_40: 2623831415568791086
+      Cat_Oranye_41: 422787558618715420
+      Cat_Oranye_42: -2048560321698183853
+      Cat_Oranye_43: -6042163324169726023
+      Cat_Oranye_44: -5179462783925371080
+      Cat_Oranye_45: 9172998960515215136
+      Cat_Oranye_46: 5868583378669798836
+      Cat_Oranye_47: -8289716395497609554
+      Cat_Oranye_48: -7556841313738164338
+      Cat_Oranye_49: 6568231919451808311
+      Cat_Oranye_5: 1325468891816633819
+      Cat_Oranye_50: 2028909408991787579
+      Cat_Oranye_51: 8650759745012992772
+      Cat_Oranye_52: 1885909254830945155
+      Cat_Oranye_53: -2642863697972245235
+      Cat_Oranye_54: 3589472344385148531
+      Cat_Oranye_55: 5604750739578437719
+      Cat_Oranye_56: 1856198261961303756
+      Cat_Oranye_57: -5921146438381009000
+      Cat_Oranye_58: -7209800560796608864
+      Cat_Oranye_59: 4564317015036650244
+      Cat_Oranye_6: -824686632965167593
+      Cat_Oranye_60: -6891555983685733129
+      Cat_Oranye_61: 647403606151788339
+      Cat_Oranye_62: -3520312099391809755
+      Cat_Oranye_63: -8122803306599037176
+      Cat_Oranye_64: 7176459671302424718
+      Cat_Oranye_65: 5198091462278553045
+      Cat_Oranye_66: -8023485028313476356
+      Cat_Oranye_67: 2669425362524472092
+      Cat_Oranye_68: -8631314741163836831
+      Cat_Oranye_69: -7511737919022162635
+      Cat_Oranye_7: -1112386680973862107
+      Cat_Oranye_70: -5240772261802162989
+      Cat_Oranye_71: 273841688379786753
+      Cat_Oranye_72: -409858291264300981
+      Cat_Oranye_73: 818561137015800585
+      Cat_Oranye_74: -943679595477478444
+      Cat_Oranye_75: 2312883799353714259
+      Cat_Oranye_76: -7173533011766006309
+      Cat_Oranye_77: -8622155777421898898
+      Cat_Oranye_78: -3988676684852518846
+      Cat_Oranye_79: 5267201896953223009
+      Cat_Oranye_8: 1106729370415016666
+      Cat_Oranye_80: 8039491876844922036
+      Cat_Oranye_81: 132993147909238393
+      Cat_Oranye_82: 5432836913211251191
+      Cat_Oranye_83: 453302389347348788
+      Cat_Oranye_84: -1385533285408892277
+      Cat_Oranye_85: 1920609950340532611
+      Cat_Oranye_86: -4806001173880623216
+      Cat_Oranye_87: 8240792204750637871
+      Cat_Oranye_88: -8461353263459055235
+      Cat_Oranye_89: 714838511500147546
+      Cat_Oranye_9: 8477302969209168626
+      Cat_Oranye_90: -5116767144192467742
+      Cat_Oranye_91: -2639636802819999419
+      Cat_Oranye_92: 3930950845336756573
+      Cat_Oranye_93: 4129686987577572482
+      Cat_Oranye_94: -885651554054504010
+      Cat_Oranye_95: -1599419681675893830
+      Cat_Oranye_96: -9022903550697716492
+      Cat_Oranye_97: -6575573862658791891
+      Cat_Oranye_98: 1367274710714994367
+      Cat_Oranye_99: -8506441350701285095
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

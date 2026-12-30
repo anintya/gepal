@@ -1,0 +1,1586 @@
+fileFormatVersion: 2
+guid: 25a6576788693f346ba3c0537ece115d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3434101583770898597
+    second: Hiasan_Monster_0
+  - first:
+      213: 6616001525489354943
+    second: Hiasan_Monster_1
+  - first:
+      213: 2169952684656849829
+    second: Hiasan_Monster_2
+  - first:
+      213: -4540895662295199585
+    second: Hiasan_Monster_3
+  - first:
+      213: -7564606945372320825
+    second: Hiasan_Monster_4
+  - first:
+      213: -899198012886298778
+    second: Hiasan_Monster_5
+  - first:
+      213: -8342826009468219618
+    second: Hiasan_Monster_6
+  - first:
+      213: -2165080113446192420
+    second: Hiasan_Monster_7
+  - first:
+      213: -5149187995207477915
+    second: Hiasan_Monster_8
+  - first:
+      213: -4374639924251212001
+    second: Hiasan_Monster_9
+  - first:
+      213: -6646646726467248640
+    second: Hiasan_Monster_10
+  - first:
+      213: 5627842315561619991
+    second: Hiasan_Monster_11
+  - first:
+      213: -7256093415084841629
+    second: Hiasan_Monster_12
+  - first:
+      213: -7473592321061973350
+    second: Hiasan_Monster_13
+  - first:
+      213: 4040109898534941810
+    second: Hiasan_Monster_14
+  - first:
+      213: 4464130717739223305
+    second: Hiasan_Monster_15
+  - first:
+      213: 121354698427530164
+    second: Hiasan_Monster_16
+  - first:
+      213: -1608301716264895195
+    second: Hiasan_Monster_17
+  - first:
+      213: 6045876460661544162
+    second: Hiasan_Monster_18
+  - first:
+      213: 6566437854168709829
+    second: Hiasan_Monster_19
+  - first:
+      213: 1257880147678934959
+    second: Hiasan_Monster_20
+  - first:
+      213: -6496395088109748937
+    second: Hiasan_Monster_21
+  - first:
+      213: -9047133739914238244
+    second: Hiasan_Monster_22
+  - first:
+      213: -6113446427231006726
+    second: Hiasan_Monster_23
+  - first:
+      213: 6308916793675790744
+    second: Hiasan_Monster_24
+  - first:
+      213: 2232779601502724210
+    second: Hiasan_Monster_25
+  - first:
+      213: -5139720964991235716
+    second: Hiasan_Monster_26
+  - first:
+      213: -6046738710483325826
+    second: Hiasan_Monster_27
+  - first:
+      213: 8465199506675721149
+    second: Hiasan_Monster_28
+  - first:
+      213: 4488006394853893160
+    second: Hiasan_Monster_29
+  - first:
+      213: -9110641332995850244
+    second: Hiasan_Monster_30
+  - first:
+      213: -6647872057154831245
+    second: Hiasan_Monster_31
+  - first:
+      213: 9204329181100001172
+    second: Hiasan_Monster_32
+  - first:
+      213: -5535109069677904009
+    second: Hiasan_Monster_33
+  - first:
+      213: 2598703143744292415
+    second: Hiasan_Monster_34
+  - first:
+      213: 2387472937226982343
+    second: Hiasan_Monster_35
+  - first:
+      213: 5293925704831607428
+    second: Hiasan_Monster_36
+  - first:
+      213: -8272687587956631799
+    second: Hiasan_Monster_37
+  - first:
+      213: -1579647442607341424
+    second: Hiasan_Monster_38
+  - first:
+      213: -898108280445873788
+    second: Hiasan_Monster_39
+  - first:
+      213: 1917289216836305744
+    second: Hiasan_Monster_40
+  - first:
+      213: -2148587277626770827
+    second: Hiasan_Monster_41
+  - first:
+      213: -6921966589029756274
+    second: Hiasan_Monster_42
+  - first:
+      213: 5921032909010075651
+    second: Hiasan_Monster_43
+  - first:
+      213: 2316573553517588483
+    second: Hiasan_Monster_44
+  - first:
+      213: 2521624157241344912
+    second: Hiasan_Monster_45
+  - first:
+      213: 7111157231419791973
+    second: Hiasan_Monster_46
+  - first:
+      213: 9063182211123816668
+    second: Hiasan_Monster_47
+  - first:
+      213: -6907891380624763693
+    second: Hiasan_Monster_48
+  - first:
+      213: -5441994095865397256
+    second: Hiasan_Monster_49
+  - first:
+      213: -8185670951417630628
+    second: Hiasan_Monster_50
+  - first:
+      213: 248597383518276787
+    second: Hiasan_Monster_51
+  - first:
+      213: 1370808409633872447
+    second: Hiasan_Monster_52
+  - first:
+      213: -7534271183478006973
+    second: Hiasan_Monster_53
+  - first:
+      213: 6931207797326812202
+    second: Hiasan_Monster_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hiasan_Monster_0
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 2006
+        width: 71
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5faab0edce9750d0800000000000000
+      internalID: -3434101583770898597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_1
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 1992
+        width: 33
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb84c389552c0db50800000000000000
+      internalID: 6616001525489354943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_2
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 2043
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3706448783d1e10800000000000000
+      internalID: 2169952684656849829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_3
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 1313
+        width: 530
+        height: 735
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9058ce247f7bf0c0800000000000000
+      internalID: -4540895662295199585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_4
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 2028
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb41abef0e150790800000000000000
+      internalID: -7564606945372320825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_5
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 2025
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fcc23eb286583f0800000000000000
+      internalID: -899198012886298778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_6
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 2018
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fc1c252f3583c80800000000000000
+      internalID: -8342826009468219618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_7
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 2016
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdaf6cf9b1714f1e0800000000000000
+      internalID: -2165080113446192420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_8
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 1462
+        width: 175
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565d3f7ccc86a88b0800000000000000
+      internalID: -5149187995207477915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_9
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1523
+        width: 159
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17c3ceaa282a43c0800000000000000
+      internalID: -4374639924251212001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_10
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 1524
+        width: 156
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e1869840e52c3a0800000000000000
+      internalID: -6646646726467248640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_11
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 1462
+        width: 175
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71256f6b4cc1a1e40800000000000000
+      internalID: 5627842315561619991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_12
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 1121
+        width: 224
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36521d0cb7d2d4b90800000000000000
+      internalID: -7256093415084841629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_13
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 1126
+        width: 210
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92930b7167784890800000000000000
+      internalID: -7473592321061973350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_14
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 611
+        width: 817
+        height: 493
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274f6bb1c8a511830800000000000000
+      internalID: 4040109898534941810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_15
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 941
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90981cd5c37c3fd30800000000000000
+      internalID: 4464130717739223305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_16
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 926
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbf89b84732fa100800000000000000
+      internalID: 121354698427530164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_17
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 700
+        width: 261
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d31663c1a2ea9e0800000000000000
+      internalID: -1608301716264895195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_18
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 923
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e490a9cb9447e350800000000000000
+      internalID: 6045876460661544162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_19
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 929
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca7769107ca02b50800000000000000
+      internalID: 6566437854168709829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_20
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 912
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa73b6c6453e47110800000000000000
+      internalID: 1257880147678934959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_21
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 878
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d30a4361b28d5a0800000000000000
+      internalID: -6496395088109748937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_22
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 907
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6e5fc1ccf127280800000000000000
+      internalID: -9047133739914238244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_23
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 903
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affc3876ddca82ba0800000000000000
+      internalID: -6113446427231006726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_24
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 883
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899ba84d566cd8750800000000000000
+      internalID: 6308916793675790744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_25
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 900
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270ee41c73d6cfe10800000000000000
+      internalID: 2232779601502724210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_26
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 902
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79c115830b0ca8b0800000000000000
+      internalID: -5139720964991235716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_27
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 772
+        width: 204
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ca9080e2ba51ca0800000000000000
+      internalID: -6046738710483325826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_28
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 876
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3e73cc91e6a7570800000000000000
+      internalID: 8465199506675721149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_29
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 885
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 824a2f2a90a984e30800000000000000
+      internalID: 4488006394853893160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_30
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 867
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff7ac65aff709180800000000000000
+      internalID: -9110641332995850244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_31
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 869
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c7a0106930eb3a0800000000000000
+      internalID: -6647872057154831245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_32
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 853
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4974a33af985cbf70800000000000000
+      internalID: 9204329181100001172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_33
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 859
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f3ecc90a75f23b0800000000000000
+      internalID: -5535109069677904009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_34
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 835
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36c19f9db2701420800000000000000
+      internalID: 2598703143744292415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_35
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 838
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3d54eacf1022120800000000000000
+      internalID: 2387472937226982343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_36
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 815
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4822ccf416dc77940800000000000000
+      internalID: 5293925704831607428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_37
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 841
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907df062872813d80800000000000000
+      internalID: -8272687587956631799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_38
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 831
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09009013507f31ae0800000000000000
+      internalID: -1579647442607341424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_39
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 840
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481df2ef6474983f0800000000000000
+      internalID: -898108280445873788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_40
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 830
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053073d62649b9a10800000000000000
+      internalID: 1917289216836305744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_41
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 831
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57af124314fae22e0800000000000000
+      internalID: -2148587277626770827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_42
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 794
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8252c9bf0c30ff90800000000000000
+      internalID: -6921966589029756274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_43
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 806
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30081fc4f0cbb2250800000000000000
+      internalID: 5921032909010075651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_44
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 799
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300fa798f5f162020800000000000000
+      internalID: 2316573553517588483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_45
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 814
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0930a659fcb9ef220800000000000000
+      internalID: 2521624157241344912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_46
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 805
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a1ab053d7efa260800000000000000
+      internalID: 7111157231419791973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_47
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 548
+        height: 784
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8aca4c334e6cd70800000000000000
+      internalID: 9063182211123816668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_48
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 782
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4d0ee836d3220a0800000000000000
+      internalID: -6907891380624763693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_49
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 741
+        width: 68
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff7b26e3372a74b0800000000000000
+      internalID: -5441994095865397256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_50
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 686
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50b484a3a7a66e80800000000000000
+      internalID: -8185670951417630628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_51
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 692
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcc2b0d002337300800000000000000
+      internalID: 248597383518276787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_52
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 497
+        width: 345
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a58575cf6160310800000000000000
+      internalID: 1370808409633872447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_53
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 642
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34bd453e644e07790800000000000000
+      internalID: -7534271183478006973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Monster_54
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 271
+        width: 303
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a241510c4c8903060800000000000000
+      internalID: 6931207797326812202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hiasan_Monster_0: -3434101583770898597
+      Hiasan_Monster_1: 6616001525489354943
+      Hiasan_Monster_10: -6646646726467248640
+      Hiasan_Monster_11: 5627842315561619991
+      Hiasan_Monster_12: -7256093415084841629
+      Hiasan_Monster_13: -7473592321061973350
+      Hiasan_Monster_14: 4040109898534941810
+      Hiasan_Monster_15: 4464130717739223305
+      Hiasan_Monster_16: 121354698427530164
+      Hiasan_Monster_17: -1608301716264895195
+      Hiasan_Monster_18: 6045876460661544162
+      Hiasan_Monster_19: 6566437854168709829
+      Hiasan_Monster_2: 2169952684656849829
+      Hiasan_Monster_20: 1257880147678934959
+      Hiasan_Monster_21: -6496395088109748937
+      Hiasan_Monster_22: -9047133739914238244
+      Hiasan_Monster_23: -6113446427231006726
+      Hiasan_Monster_24: 6308916793675790744
+      Hiasan_Monster_25: 2232779601502724210
+      Hiasan_Monster_26: -5139720964991235716
+      Hiasan_Monster_27: -6046738710483325826
+      Hiasan_Monster_28: 8465199506675721149
+      Hiasan_Monster_29: 4488006394853893160
+      Hiasan_Monster_3: -4540895662295199585
+      Hiasan_Monster_30: -9110641332995850244
+      Hiasan_Monster_31: -6647872057154831245
+      Hiasan_Monster_32: 9204329181100001172
+      Hiasan_Monster_33: -5535109069677904009
+      Hiasan_Monster_34: 2598703143744292415
+      Hiasan_Monster_35: 2387472937226982343
+      Hiasan_Monster_36: 5293925704831607428
+      Hiasan_Monster_37: -8272687587956631799
+      Hiasan_Monster_38: -1579647442607341424
+      Hiasan_Monster_39: -898108280445873788
+      Hiasan_Monster_4: -7564606945372320825
+      Hiasan_Monster_40: 1917289216836305744
+      Hiasan_Monster_41: -2148587277626770827
+      Hiasan_Monster_42: -6921966589029756274
+      Hiasan_Monster_43: 5921032909010075651
+      Hiasan_Monster_44: 2316573553517588483
+      Hiasan_Monster_45: 2521624157241344912
+      Hiasan_Monster_46: 7111157231419791973
+      Hiasan_Monster_47: 9063182211123816668
+      Hiasan_Monster_48: -6907891380624763693
+      Hiasan_Monster_49: -5441994095865397256
+      Hiasan_Monster_5: -899198012886298778
+      Hiasan_Monster_50: -8185670951417630628
+      Hiasan_Monster_51: 248597383518276787
+      Hiasan_Monster_52: 1370808409633872447
+      Hiasan_Monster_53: -7534271183478006973
+      Hiasan_Monster_54: 6931207797326812202
+      Hiasan_Monster_6: -8342826009468219618
+      Hiasan_Monster_7: -2165080113446192420
+      Hiasan_Monster_8: -5149187995207477915
+      Hiasan_Monster_9: -4374639924251212001
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

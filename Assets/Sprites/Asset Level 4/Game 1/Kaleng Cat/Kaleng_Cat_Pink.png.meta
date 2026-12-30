@@ -1,0 +1,4914 @@
+fileFormatVersion: 2
+guid: 48bf6706e163d5c4ab8615dc5b647230
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1157601869650636567
+    second: Kaleng_Cat_Pink_0
+  - first:
+      213: -3166840319547622373
+    second: Kaleng_Cat_Pink_1
+  - first:
+      213: -5031276860289166785
+    second: Kaleng_Cat_Pink_2
+  - first:
+      213: -837403335244876929
+    second: Kaleng_Cat_Pink_3
+  - first:
+      213: 8852346357420423756
+    second: Kaleng_Cat_Pink_4
+  - first:
+      213: 7587214995967803237
+    second: Kaleng_Cat_Pink_5
+  - first:
+      213: 3378593436036334849
+    second: Kaleng_Cat_Pink_6
+  - first:
+      213: -4162483324273235570
+    second: Kaleng_Cat_Pink_7
+  - first:
+      213: -1075399945783676230
+    second: Kaleng_Cat_Pink_8
+  - first:
+      213: 4407229199485277770
+    second: Kaleng_Cat_Pink_9
+  - first:
+      213: -4382556702565896990
+    second: Kaleng_Cat_Pink_10
+  - first:
+      213: -7782905056217344423
+    second: Kaleng_Cat_Pink_11
+  - first:
+      213: -5481564912388691660
+    second: Kaleng_Cat_Pink_12
+  - first:
+      213: 2727290230485082019
+    second: Kaleng_Cat_Pink_13
+  - first:
+      213: 4024635769849058487
+    second: Kaleng_Cat_Pink_14
+  - first:
+      213: -390756837890192801
+    second: Kaleng_Cat_Pink_15
+  - first:
+      213: -8321196008525246481
+    second: Kaleng_Cat_Pink_16
+  - first:
+      213: -5163471624670315744
+    second: Kaleng_Cat_Pink_17
+  - first:
+      213: 745471425956460636
+    second: Kaleng_Cat_Pink_18
+  - first:
+      213: 4873325443993462780
+    second: Kaleng_Cat_Pink_19
+  - first:
+      213: -3516538890514862551
+    second: Kaleng_Cat_Pink_20
+  - first:
+      213: 3274804209951961090
+    second: Kaleng_Cat_Pink_21
+  - first:
+      213: 3223966934759333558
+    second: Kaleng_Cat_Pink_22
+  - first:
+      213: 1123799500624681897
+    second: Kaleng_Cat_Pink_23
+  - first:
+      213: -4686382018241411493
+    second: Kaleng_Cat_Pink_24
+  - first:
+      213: 3156989550729657177
+    second: Kaleng_Cat_Pink_25
+  - first:
+      213: -4283956351023547580
+    second: Kaleng_Cat_Pink_26
+  - first:
+      213: 3672801426017509979
+    second: Kaleng_Cat_Pink_27
+  - first:
+      213: -6998691469217706969
+    second: Kaleng_Cat_Pink_28
+  - first:
+      213: -1458772493599236501
+    second: Kaleng_Cat_Pink_29
+  - first:
+      213: 1634335890021596264
+    second: Kaleng_Cat_Pink_30
+  - first:
+      213: -5050314674431187181
+    second: Kaleng_Cat_Pink_31
+  - first:
+      213: 5713870144495615042
+    second: Kaleng_Cat_Pink_32
+  - first:
+      213: -367933200833456581
+    second: Kaleng_Cat_Pink_33
+  - first:
+      213: 7772724020489847645
+    second: Kaleng_Cat_Pink_34
+  - first:
+      213: -1099048897472815930
+    second: Kaleng_Cat_Pink_35
+  - first:
+      213: 871152773618477404
+    second: Kaleng_Cat_Pink_36
+  - first:
+      213: -2318620797272478986
+    second: Kaleng_Cat_Pink_37
+  - first:
+      213: 5795571602608155133
+    second: Kaleng_Cat_Pink_38
+  - first:
+      213: -6994172313303978988
+    second: Kaleng_Cat_Pink_39
+  - first:
+      213: 1685221969552644822
+    second: Kaleng_Cat_Pink_40
+  - first:
+      213: 4051466781334726998
+    second: Kaleng_Cat_Pink_41
+  - first:
+      213: 7481862568855226242
+    second: Kaleng_Cat_Pink_42
+  - first:
+      213: 5432249649961286573
+    second: Kaleng_Cat_Pink_43
+  - first:
+      213: 4754206102896326251
+    second: Kaleng_Cat_Pink_44
+  - first:
+      213: 2819364804876677901
+    second: Kaleng_Cat_Pink_45
+  - first:
+      213: 4768976956479196629
+    second: Kaleng_Cat_Pink_46
+  - first:
+      213: 9140524201953126978
+    second: Kaleng_Cat_Pink_47
+  - first:
+      213: -6008812651160193347
+    second: Kaleng_Cat_Pink_48
+  - first:
+      213: -3552771936687644096
+    second: Kaleng_Cat_Pink_49
+  - first:
+      213: -7064832395923568005
+    second: Kaleng_Cat_Pink_50
+  - first:
+      213: 8882628767417562310
+    second: Kaleng_Cat_Pink_51
+  - first:
+      213: -3518246917900626608
+    second: Kaleng_Cat_Pink_52
+  - first:
+      213: 5664391179675600363
+    second: Kaleng_Cat_Pink_53
+  - first:
+      213: 4105316637677613569
+    second: Kaleng_Cat_Pink_54
+  - first:
+      213: 6135697221806606745
+    second: Kaleng_Cat_Pink_55
+  - first:
+      213: 4084606844684548623
+    second: Kaleng_Cat_Pink_56
+  - first:
+      213: 1231340811042801638
+    second: Kaleng_Cat_Pink_57
+  - first:
+      213: -1342828388256750780
+    second: Kaleng_Cat_Pink_58
+  - first:
+      213: -3335507229576918029
+    second: Kaleng_Cat_Pink_59
+  - first:
+      213: 7656608069128540054
+    second: Kaleng_Cat_Pink_60
+  - first:
+      213: 386404943619104165
+    second: Kaleng_Cat_Pink_61
+  - first:
+      213: 4468520298721948054
+    second: Kaleng_Cat_Pink_62
+  - first:
+      213: -6273391204256747443
+    second: Kaleng_Cat_Pink_63
+  - first:
+      213: -1286961018262348252
+    second: Kaleng_Cat_Pink_64
+  - first:
+      213: -2638810745643132608
+    second: Kaleng_Cat_Pink_65
+  - first:
+      213: 6281466180162194746
+    second: Kaleng_Cat_Pink_66
+  - first:
+      213: -789048006450790454
+    second: Kaleng_Cat_Pink_67
+  - first:
+      213: 4842220365974218850
+    second: Kaleng_Cat_Pink_68
+  - first:
+      213: -4828846257850027943
+    second: Kaleng_Cat_Pink_69
+  - first:
+      213: -2771245060250504155
+    second: Kaleng_Cat_Pink_70
+  - first:
+      213: 7314360272342027230
+    second: Kaleng_Cat_Pink_71
+  - first:
+      213: -4987866636151888542
+    second: Kaleng_Cat_Pink_72
+  - first:
+      213: -1060344334240098928
+    second: Kaleng_Cat_Pink_73
+  - first:
+      213: 4276248651870381871
+    second: Kaleng_Cat_Pink_74
+  - first:
+      213: -8938420140022296747
+    second: Kaleng_Cat_Pink_75
+  - first:
+      213: -694258637054145722
+    second: Kaleng_Cat_Pink_76
+  - first:
+      213: 1029858831358001958
+    second: Kaleng_Cat_Pink_77
+  - first:
+      213: 796861622128092813
+    second: Kaleng_Cat_Pink_78
+  - first:
+      213: -8161513593684642010
+    second: Kaleng_Cat_Pink_79
+  - first:
+      213: -1232009428225991396
+    second: Kaleng_Cat_Pink_80
+  - first:
+      213: -7930231254562998780
+    second: Kaleng_Cat_Pink_81
+  - first:
+      213: 5560759289327756001
+    second: Kaleng_Cat_Pink_82
+  - first:
+      213: 5647394117140232596
+    second: Kaleng_Cat_Pink_83
+  - first:
+      213: -9189066397837297490
+    second: Kaleng_Cat_Pink_84
+  - first:
+      213: -1191075975384510345
+    second: Kaleng_Cat_Pink_85
+  - first:
+      213: 4584661221010339622
+    second: Kaleng_Cat_Pink_86
+  - first:
+      213: -7126280144671721833
+    second: Kaleng_Cat_Pink_87
+  - first:
+      213: -3169200230838692542
+    second: Kaleng_Cat_Pink_88
+  - first:
+      213: 6102796324730123180
+    second: Kaleng_Cat_Pink_89
+  - first:
+      213: -3755837529585686319
+    second: Kaleng_Cat_Pink_90
+  - first:
+      213: -6042568565063930160
+    second: Kaleng_Cat_Pink_91
+  - first:
+      213: -1016520739488894049
+    second: Kaleng_Cat_Pink_92
+  - first:
+      213: 7146456371665914551
+    second: Kaleng_Cat_Pink_93
+  - first:
+      213: 2300872376277421527
+    second: Kaleng_Cat_Pink_94
+  - first:
+      213: -428030152596081795
+    second: Kaleng_Cat_Pink_95
+  - first:
+      213: 3788527127941882803
+    second: Kaleng_Cat_Pink_96
+  - first:
+      213: -3418122377835181510
+    second: Kaleng_Cat_Pink_97
+  - first:
+      213: 7411825975434267265
+    second: Kaleng_Cat_Pink_98
+  - first:
+      213: -1345118197265409912
+    second: Kaleng_Cat_Pink_99
+  - first:
+      213: -1412375828597652794
+    second: Kaleng_Cat_Pink_100
+  - first:
+      213: 6312693001533863000
+    second: Kaleng_Cat_Pink_101
+  - first:
+      213: -4249919167199946053
+    second: Kaleng_Cat_Pink_102
+  - first:
+      213: 1894077596963679214
+    second: Kaleng_Cat_Pink_103
+  - first:
+      213: 4878448469587184795
+    second: Kaleng_Cat_Pink_104
+  - first:
+      213: -4005882553857464907
+    second: Kaleng_Cat_Pink_105
+  - first:
+      213: 3089394446880914030
+    second: Kaleng_Cat_Pink_106
+  - first:
+      213: -2712521719259164660
+    second: Kaleng_Cat_Pink_107
+  - first:
+      213: 8475524069735481839
+    second: Kaleng_Cat_Pink_108
+  - first:
+      213: -2379480141102225105
+    second: Kaleng_Cat_Pink_109
+  - first:
+      213: 7111091704199669549
+    second: Kaleng_Cat_Pink_110
+  - first:
+      213: 5812332887233411204
+    second: Kaleng_Cat_Pink_111
+  - first:
+      213: -6138718382401107959
+    second: Kaleng_Cat_Pink_112
+  - first:
+      213: -2876123286266072452
+    second: Kaleng_Cat_Pink_113
+  - first:
+      213: -1391601097343279865
+    second: Kaleng_Cat_Pink_114
+  - first:
+      213: 7020465305274486121
+    second: Kaleng_Cat_Pink_115
+  - first:
+      213: -1303616711450645413
+    second: Kaleng_Cat_Pink_116
+  - first:
+      213: 7517478543273753980
+    second: Kaleng_Cat_Pink_117
+  - first:
+      213: -5480125488779999776
+    second: Kaleng_Cat_Pink_118
+  - first:
+      213: -6162837072748592942
+    second: Kaleng_Cat_Pink_119
+  - first:
+      213: -2779803733773226816
+    second: Kaleng_Cat_Pink_120
+  - first:
+      213: 8866695037986310325
+    second: Kaleng_Cat_Pink_121
+  - first:
+      213: -7716679733398018952
+    second: Kaleng_Cat_Pink_122
+  - first:
+      213: 5316421059137846992
+    second: Kaleng_Cat_Pink_123
+  - first:
+      213: -61374668397218510
+    second: Kaleng_Cat_Pink_124
+  - first:
+      213: -3073883244819102178
+    second: Kaleng_Cat_Pink_125
+  - first:
+      213: 6598688555955065712
+    second: Kaleng_Cat_Pink_126
+  - first:
+      213: 3925281108030255053
+    second: Kaleng_Cat_Pink_127
+  - first:
+      213: 8634523234451777536
+    second: Kaleng_Cat_Pink_128
+  - first:
+      213: 770407262375109154
+    second: Kaleng_Cat_Pink_129
+  - first:
+      213: 933329698582055047
+    second: Kaleng_Cat_Pink_130
+  - first:
+      213: -542789108510123141
+    second: Kaleng_Cat_Pink_131
+  - first:
+      213: 4710310243333452832
+    second: Kaleng_Cat_Pink_132
+  - first:
+      213: -4246068100092876756
+    second: Kaleng_Cat_Pink_133
+  - first:
+      213: 2731665749999441940
+    second: Kaleng_Cat_Pink_134
+  - first:
+      213: 1226953114049504033
+    second: Kaleng_Cat_Pink_135
+  - first:
+      213: 3511020370147768984
+    second: Kaleng_Cat_Pink_136
+  - first:
+      213: 9178436616398043970
+    second: Kaleng_Cat_Pink_137
+  - first:
+      213: 1091419805587524507
+    second: Kaleng_Cat_Pink_138
+  - first:
+      213: -8496674922920354675
+    second: Kaleng_Cat_Pink_139
+  - first:
+      213: 7439892285685163208
+    second: Kaleng_Cat_Pink_140
+  - first:
+      213: -2629184262696000893
+    second: Kaleng_Cat_Pink_141
+  - first:
+      213: -299788521958512540
+    second: Kaleng_Cat_Pink_142
+  - first:
+      213: -3449065152955070117
+    second: Kaleng_Cat_Pink_143
+  - first:
+      213: -1277254405299531888
+    second: Kaleng_Cat_Pink_144
+  - first:
+      213: -2321360875253979673
+    second: Kaleng_Cat_Pink_145
+  - first:
+      213: -1542011637195231282
+    second: Kaleng_Cat_Pink_146
+  - first:
+      213: -976012639370984704
+    second: Kaleng_Cat_Pink_147
+  - first:
+      213: 3045524288167520770
+    second: Kaleng_Cat_Pink_148
+  - first:
+      213: 5591602303529025913
+    second: Kaleng_Cat_Pink_149
+  - first:
+      213: 3136904831732711405
+    second: Kaleng_Cat_Pink_150
+  - first:
+      213: -5961283448416737439
+    second: Kaleng_Cat_Pink_151
+  - first:
+      213: 5700037615713833569
+    second: Kaleng_Cat_Pink_152
+  - first:
+      213: -4505531760057514956
+    second: Kaleng_Cat_Pink_153
+  - first:
+      213: 4677631101904092814
+    second: Kaleng_Cat_Pink_154
+  - first:
+      213: -7642129446630512476
+    second: Kaleng_Cat_Pink_155
+  - first:
+      213: -288326887153344569
+    second: Kaleng_Cat_Pink_156
+  - first:
+      213: -7057307663638590390
+    second: Kaleng_Cat_Pink_157
+  - first:
+      213: 8768357028264139775
+    second: Kaleng_Cat_Pink_158
+  - first:
+      213: -4449531312976352636
+    second: Kaleng_Cat_Pink_159
+  - first:
+      213: 4753240147430445550
+    second: Kaleng_Cat_Pink_160
+  - first:
+      213: 1722726520184286807
+    second: Kaleng_Cat_Pink_161
+  - first:
+      213: -4260545186447639583
+    second: Kaleng_Cat_Pink_162
+  - first:
+      213: -3404003701096779740
+    second: Kaleng_Cat_Pink_163
+  - first:
+      213: 2403066024594725891
+    second: Kaleng_Cat_Pink_164
+  - first:
+      213: 7884165417554224133
+    second: Kaleng_Cat_Pink_165
+  - first:
+      213: 1611148591516506628
+    second: Kaleng_Cat_Pink_166
+  - first:
+      213: 3838975090995873222
+    second: Kaleng_Cat_Pink_167
+  - first:
+      213: 6517564527382567383
+    second: Kaleng_Cat_Pink_168
+  - first:
+      213: -5568251755159074506
+    second: Kaleng_Cat_Pink_169
+  - first:
+      213: 7438595541334643308
+    second: Kaleng_Cat_Pink_170
+  - first:
+      213: 520926824266830852
+    second: Kaleng_Cat_Pink_171
+  - first:
+      213: 4099277822226276940
+    second: Kaleng_Cat_Pink_172
+  - first:
+      213: -7137958399925641320
+    second: Kaleng_Cat_Pink_173
+  - first:
+      213: -6342446570814711483
+    second: Kaleng_Cat_Pink_174
+  - first:
+      213: -8500027796806984020
+    second: Kaleng_Cat_Pink_175
+  - first:
+      213: -5261005535970355573
+    second: Kaleng_Cat_Pink_176
+  - first:
+      213: 1061130023613298332
+    second: Kaleng_Cat_Pink_177
+  - first:
+      213: 7352507136208720774
+    second: Kaleng_Cat_Pink_178
+  - first:
+      213: -1764732014488560394
+    second: Kaleng_Cat_Pink_179
+  - first:
+      213: 8118905553197346489
+    second: Kaleng_Cat_Pink_180
+  - first:
+      213: 2687120618425598142
+    second: Kaleng_Cat_Pink_181
+  - first:
+      213: 5429970182239074644
+    second: Kaleng_Cat_Pink_182
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2022
+        width: 45
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e055289b3f5fefe0800000000000000
+      internalID: -1157601869650636567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2021
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cbafc028f1d04d0800000000000000
+      internalID: -3166840319547622373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2013
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3252d73a505d2ab0800000000000000
+      internalID: -5031276860289166785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_3
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 2013
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7370057a12f064f0800000000000000
+      internalID: -837403335244876929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 2015
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a74ce3c1ad9da70800000000000000
+      internalID: 8852346357420423756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_5
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1958
+        width: 42
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f7d2d07d33b4960800000000000000
+      internalID: 7587214995967803237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_6
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 2039
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105896b54dc23ee20800000000000000
+      internalID: 3378593436036334849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_7
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 2026
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89e4396873eb36c0800000000000000
+      internalID: -4162483324273235570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_8
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 2026
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2f61072796311f0800000000000000
+      internalID: -1075399945783676230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_9
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 2005
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a469c0f3b9f992d30800000000000000
+      internalID: 4407229199485277770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_10
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 2021
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec6d8716e70e23c0800000000000000
+      internalID: -4382556702565896990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_11
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1703
+        width: 536
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956d29346119df390800000000000000
+      internalID: -7782905056217344423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_12
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 2038
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439a3d731c19de3b0800000000000000
+      internalID: -5481564912388691660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_13
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 2018
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afd47bc30849d520800000000000000
+      internalID: 2727290230485082019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_14
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 1936
+        width: 136
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b41f24c8e06ad730800000000000000
+      internalID: 4024635769849058487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_15
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 2031
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a000ce9b0c39af0800000000000000
+      internalID: -390756837890192801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_16
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 1684
+        width: 578
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef447d515c258c80800000000000000
+      internalID: -8321196008525246481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_17
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 1507
+        width: 528
+        height: 541
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b77b32ae9a758b0800000000000000
+      internalID: -5163471624670315744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_18
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 2020
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58b65eef42785a00800000000000000
+      internalID: 745471425956460636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_19
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 2021
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf76a1cdba781a340800000000000000
+      internalID: 4873325443993462780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_20
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 2022
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ee300b28eb23fc0800000000000000
+      internalID: -3516538890514862551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_21
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 2020
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200f32b0411727d20800000000000000
+      internalID: 3274804209951961090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_22
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 1982
+        width: 14
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be5fe988d4ddbc20800000000000000
+      internalID: 3223966934759333558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_23
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 1900
+        width: 53
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abde7111b9889f00800000000000000
+      internalID: 1123799500624681897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_24
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 2014
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5641f84260a6feb0800000000000000
+      internalID: -4686382018241411493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_25
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 1856
+        width: 116
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b7cda1541efcb20800000000000000
+      internalID: 3156989550729657177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2005
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b76f765645c84c0800000000000000
+      internalID: -4283956351023547580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_27
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 2010
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b526258007968f230800000000000000
+      internalID: 3672801426017509979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_28
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1998
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72cc8bc7037afde90800000000000000
+      internalID: -6998691469217706969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_29
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1998
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e18ee552661cbe0800000000000000
+      internalID: -1458772493599236501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_30
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 2003
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cb86835d35ea610800000000000000
+      internalID: 1634335890021596264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_31
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 2008
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3172692bf8da9e9b0800000000000000
+      internalID: -5050314674431187181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1997
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24cfe5f7f9ebb4f40800000000000000
+      internalID: 5713870144495615042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_33
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2002
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36df3704b6d4eaf0800000000000000
+      internalID: -367933200833456581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_34
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1994
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d538172a0534edb60800000000000000
+      internalID: 7772724020489847645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_35
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1998
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc195bc9d46fb0f0800000000000000
+      internalID: -1099048897472815930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_36
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1993
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5920a005d4f61c00800000000000000
+      internalID: 871152773618477404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_37
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 1995
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6faadb16baa92dfd0800000000000000
+      internalID: -2318620797272478986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1984
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9ecc39aa10e6050800000000000000
+      internalID: 5795571602608155133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1044
+        width: 224
+        height: 948
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ce4a77655bfee90800000000000000
+      internalID: -6994172313303978988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_40
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1988
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da9eded37c136710800000000000000
+      internalID: 1685221969552644822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_41
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1983
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65960c07293b93830800000000000000
+      internalID: 4051466781334726998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_42
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1973
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28748e2ad5ae4d760800000000000000
+      internalID: 7481862568855226242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_43
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1982
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabbe2d764a336b40800000000000000
+      internalID: 5432249649961286573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_44
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 1985
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66312003455af140800000000000000
+      internalID: 4754206102896326251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_45
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 1989
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03b9e63a55602720800000000000000
+      internalID: 2819364804876677901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_46
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 1988
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd47f8564fce2240800000000000000
+      internalID: 4768976956479196629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_47
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1971
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ae646455aa9de70800000000000000
+      internalID: 9140524201953126978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_48
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1972
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db639b5dab86c9ca0800000000000000
+      internalID: -6008812651160193347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_49
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1742
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042a1c93fb402bec0800000000000000
+      internalID: -3552771936687644096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1705
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7acd43fd5ca4fd90800000000000000
+      internalID: -7064832395923568005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1690
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4f6914dcf654b70800000000000000
+      internalID: 8882628767417562310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_52
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1700
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0559b62911dac2fc0800000000000000
+      internalID: -3518246917900626608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_53
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1701
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be58b6544c5fb9e40800000000000000
+      internalID: 5664391179675600363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_54
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1706
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10276472bb309f830800000000000000
+      internalID: 4105316637677613569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_55
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1692
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999422b6d10662550800000000000000
+      internalID: 6135697221806606745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_56
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1694
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a3d88b8407fa830800000000000000
+      internalID: 4084606844684548623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_57
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 1685
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7c5a791f9961110800000000000000
+      internalID: 1231340811042801638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_58
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1488
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44365ab02b05d5de0800000000000000
+      internalID: -1342828388256750780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 684
+        width: 144
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb0253d8d5e5b1d0800000000000000
+      internalID: -3335507229576918029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 888
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69fcbc0f87cb14a60800000000000000
+      internalID: 7656608069128540054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_61
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 860
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad1fdbbf39cc5500800000000000000
+      internalID: 386404943619104165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_62
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 358
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691b1f4598f530e30800000000000000
+      internalID: 4468520298721948054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_63
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 364
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40773500ff60f8a0800000000000000
+      internalID: -6273391204256747443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_64
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 344
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e92b2c5cbc32ee0800000000000000
+      internalID: -1286961018262348252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_65
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 330
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049157c9b9f016bd0800000000000000
+      internalID: -2638810745643132608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_66
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 344
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d8231d5304c2750800000000000000
+      internalID: 6281466180162194746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_67
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 336
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf35c8c40dbc05f0800000000000000
+      internalID: -789048006450790454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_68
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 329
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2682e0684c5033340800000000000000
+      internalID: 4842220365974218850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_69
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 326
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950ffdda9ed7cfcb0800000000000000
+      internalID: -4828846257850027943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_70
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 331
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5247636ec4f8a89d0800000000000000
+      internalID: -2771245060250504155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_71
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 329
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb0d202ae3d18560800000000000000
+      internalID: 7314360272342027230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_72
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 323
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265e425a8b987cab0800000000000000
+      internalID: -4987866636151888542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_73
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 312
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095550a2276e841f0800000000000000
+      internalID: -1060344334240098928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_74
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 318
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f272af90e79485b30800000000000000
+      internalID: 4276248651870381871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_75
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 319
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f06cc8d3a54f380800000000000000
+      internalID: -8938420140022296747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_76
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 320
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b042ca27f7d56f0800000000000000
+      internalID: -694258637054145722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_77
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 327
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62384e3962bca4e00800000000000000
+      internalID: 1029858831358001958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_78
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 316
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8626126c650f0b00800000000000000
+      internalID: 796861622128092813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_79
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 296
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627b7eac0aa7cbe80800000000000000
+      internalID: -8161513593684642010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_80
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 264
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d58a6d3f507eee0800000000000000
+      internalID: -1232009428225991396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_81
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 254
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406721da0b822f190800000000000000
+      internalID: -7930231254562998780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_82
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 263
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2a5d98c19cb2d40800000000000000
+      internalID: 5560759289327756001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_83
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 239
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49936c247039f5e40800000000000000
+      internalID: 5647394117140232596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_84
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 225
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8fd630cc0e97080800000000000000
+      internalID: -9189066397837297490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_85
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 235
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77054b206b2787fe0800000000000000
+      internalID: -1191075975384510345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_86
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 234
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62774d5071dff9f30800000000000000
+      internalID: 4584661221010339622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_87
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 240
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7963cee07fd5a1d90800000000000000
+      internalID: -7126280144671721833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_88
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 224
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24516c26e2db404d0800000000000000
+      internalID: -3169200230838692542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_89
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 232
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca339106cec71b450800000000000000
+      internalID: 6102796324730123180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_90
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 222
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d8e6f68aa590ebc0800000000000000
+      internalID: -3755837529585686319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_91
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 232
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de2c6ca7eb742ca0800000000000000
+      internalID: -6042568565063930160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_92
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 226
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9372ffe5c794e1f0800000000000000
+      internalID: -1016520739488894049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_93
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 181
+        width: 28
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba49fbd4305d2360800000000000000
+      internalID: 7146456371665914551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_94
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 217
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd46855c375eef10800000000000000
+      internalID: 2300872376277421527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_95
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 219
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73ba5118d45f0af0800000000000000
+      internalID: -428030152596081795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_96
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 218
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b328e2b95d839430800000000000000
+      internalID: 3788527127941882803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_97
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 224
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a025eaec36090d0800000000000000
+      internalID: -3418122377835181510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_98
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 212
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ac5c284781cd660800000000000000
+      internalID: 7411825975434267265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_99
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 214
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888d417502e255de0800000000000000
+      internalID: -1345118197265409912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_100
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 208
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2c61fbaab366ce0800000000000000
+      internalID: -1412375828597652794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_101
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 210
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854358cb6d03b9750800000000000000
+      internalID: 6312693001533863000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_102
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 207
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba5ce2d8014505c0800000000000000
+      internalID: -4249919167199946053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_103
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 206
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebab080a8d194a10800000000000000
+      internalID: 1894077596963679214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_104
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 195
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ccac4390bb3b340800000000000000
+      internalID: 4878448469587184795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_105
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 182
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b524659a0f3868c0800000000000000
+      internalID: -4005882553857464907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_106
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 201
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ab66191ebbfda20800000000000000
+      internalID: 3089394446880914030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_107
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 191
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00960e2edf2b5ad0800000000000000
+      internalID: -2712521719259164660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_108
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe14bd57c3c1f9570800000000000000
+      internalID: 8475524069735481839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_109
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 182
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29618f2b636afed0800000000000000
+      internalID: -2379480141102225105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_110
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 191
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d276c029a3cafa260800000000000000
+      internalID: 7111091704199669549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_111
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 185
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4883ed347fd89a050800000000000000
+      internalID: 5812332887233411204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_112
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 163
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90842d0d724eecaa0800000000000000
+      internalID: -6138718382401107959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_113
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 179
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72b1e70c15f518d0800000000000000
+      internalID: -2876123286266072452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_114
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 174
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d5fcbcc2a00bce0800000000000000
+      internalID: -1391601097343279865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_115
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 166
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d07d6cff3bd6160800000000000000
+      internalID: 7020465305274486121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_116
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 166
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ca8bef18f98ede0800000000000000
+      internalID: -1303616711450645413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_117
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 169
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7df372e7e2735860800000000000000
+      internalID: 7517478543273753980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_118
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 159
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e544b427eea2f3b0800000000000000
+      internalID: -5480125488779999776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_119
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 162
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0463e9554397aa0800000000000000
+      internalID: -6162837072748592942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 84
+        width: 73
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc642f6b372c69d0800000000000000
+      internalID: -2779803733773226816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_121
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b884e6c824dc0b70800000000000000
+      internalID: 8866695037986310325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_122
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 157
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874ea5dcaa8d8e490800000000000000
+      internalID: -7716679733398018952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_123
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 156
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de315229c8b7c940800000000000000
+      internalID: 5316421059137846992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_124
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 159
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235f9f37014f52ff0800000000000000
+      internalID: -61374668397218510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_125
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 160
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e164887997f5755d0800000000000000
+      internalID: -3073883244819102178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_126
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 150
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0731321c740439b50800000000000000
+      internalID: 6598688555955065712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_127
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 146
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfe1b7ee56697630800000000000000
+      internalID: 3925281108030255053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_128
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008ea52522df3d770800000000000000
+      internalID: 8634523234451777536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_129
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 133
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222ef36c25901ba00800000000000000
+      internalID: 770407262375109154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_130
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 130
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7884e467a6ad3fc00800000000000000
+      internalID: 933329698582055047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_131
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b9d4f7e20a778f0800000000000000
+      internalID: -542789108510123141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_132
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 111
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02436c3c5326e5140800000000000000
+      internalID: 4710310243333452832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_133
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 113
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28a8d14f8fe215c0800000000000000
+      internalID: -4246068100092876756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_134
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 100
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41851d1d683d8e520800000000000000
+      internalID: 2731665749999441940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_135
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 95
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123eaf64b53070110800000000000000
+      internalID: 1226953114049504033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_136
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 95
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a71d9ac66a9b030800000000000000
+      internalID: 3511020370147768984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_137
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 98
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24bf7d1297b506f70800000000000000
+      internalID: 9178436616398043970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_138
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 90
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bced4d780852f00800000000000000
+      internalID: 1091419805587524507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_139
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 93
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cdc57cc2fb51a80800000000000000
+      internalID: -8496674922920354675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_140
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 89
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4ee679d9ecf3760800000000000000
+      internalID: 7439892285685163208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_141
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 80
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38225f4d7d2438bd0800000000000000
+      internalID: -2629184262696000893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_142
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 72
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4686ce87defe6dbf0800000000000000
+      internalID: -299788521958512540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_143
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b594fee64857220d0800000000000000
+      internalID: -3449065152955070117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_144
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 67
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f8154b2e7464ee0800000000000000
+      internalID: -1277254405299531888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_145
+      rect:
+        serializedVersion: 2
+        x: 1948
+        y: 66
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e52ff2459ed8cfd0800000000000000
+      internalID: -2321360875253979673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_146
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 0
+        width: 99
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfa57df59ca99ae0800000000000000
+      internalID: -1542011637195231282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_147
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 62
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0034006fca18472f0800000000000000
+      internalID: -976012639370984704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_148
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 63
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20aac074430e34a20800000000000000
+      internalID: 3045524288167520770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_149
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 66
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9718a136bac599d40800000000000000
+      internalID: 5591602303529025913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_150
+      rect:
+        serializedVersion: 2
+        x: 1990
+        y: 66
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def72ad0356888b20800000000000000
+      internalID: 3136904831732711405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_151
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 61
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16764b3b944454da0800000000000000
+      internalID: -5961283448416737439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_152
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 62
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162dcfae20a9a1f40800000000000000
+      internalID: 5700037615713833569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_153
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434088d4cb22971c0800000000000000
+      internalID: -4505531760057514956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_154
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 57
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8eff4b34b84ae040800000000000000
+      internalID: 4677631101904092814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_155
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 45
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8290e02c3b1f590800000000000000
+      internalID: -7642129446630512476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_156
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 42
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfd7084938affbf0800000000000000
+      internalID: -288326887153344569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_157
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c0e2632186f0e90800000000000000
+      internalID: -7057307663638590390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_158
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 35
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbdb7da2467fa970800000000000000
+      internalID: 8768357028264139775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_159
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a211178d61042c0800000000000000
+      internalID: -4449531312976352636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_160
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 34
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee197b7fab6e6f140800000000000000
+      internalID: 4753240147430445550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_161
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 29
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75eaab884aa58e710800000000000000
+      internalID: 1722726520184286807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_162
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebb94ce9b08fd4c0800000000000000
+      internalID: -4260545186447639583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_163
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 20
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420f2064bac82c0d0800000000000000
+      internalID: -3404003701096779740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_164
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 17
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c57cf31d7695120800000000000000
+      internalID: 2403066024594725891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_165
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 19
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5042db7dcae2a6d60800000000000000
+      internalID: 7884165417554224133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_166
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 23
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a56b59b13fb5610800000000000000
+      internalID: 1611148591516506628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_167
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 22
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5c1686187c64530800000000000000
+      internalID: 3838975090995873222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_168
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 6
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d91357f76a037a50800000000000000
+      internalID: 6517564527382567383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_169
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 4
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6394cc1d78899b2b0800000000000000
+      internalID: -5568251755159074506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_170
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 2
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c625e05cb333b3760800000000000000
+      internalID: 7438595541334643308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_171
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 3
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404956acf24ba3700800000000000000
+      internalID: 520926824266830852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_172
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c422f6dd57f83e830800000000000000
+      internalID: 4099277822226276940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_173
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 2
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f9aee57a0e0fc90800000000000000
+      internalID: -7137958399925641320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_174
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 11
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549d1b3927a1bf7a0800000000000000
+      internalID: -6342446570814711483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_175
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 7
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae9f5ef0c5d90a80800000000000000
+      internalID: -8500027796806984020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_176
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b869f1bc6572df6b0800000000000000
+      internalID: -5261005535970355573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_177
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96f8f56224e9be00800000000000000
+      internalID: 1061130023613298332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_178
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 0
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683de3ef84a590660800000000000000
+      internalID: 7352507136208720774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_179
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 2
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc56a035996287e0800000000000000
+      internalID: -1764732014488560394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_180
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be2647b5952ca070800000000000000
+      internalID: 8118905553197346489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_181
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 2
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0c2e927f19a4520800000000000000
+      internalID: 2687120618425598142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Pink_182
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 0
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459b25d8c112b5b40800000000000000
+      internalID: 5429970182239074644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Kaleng_Cat_Pink_0: -1157601869650636567
+      Kaleng_Cat_Pink_1: -3166840319547622373
+      Kaleng_Cat_Pink_10: -4382556702565896990
+      Kaleng_Cat_Pink_100: -1412375828597652794
+      Kaleng_Cat_Pink_101: 6312693001533863000
+      Kaleng_Cat_Pink_102: -4249919167199946053
+      Kaleng_Cat_Pink_103: 1894077596963679214
+      Kaleng_Cat_Pink_104: 4878448469587184795
+      Kaleng_Cat_Pink_105: -4005882553857464907
+      Kaleng_Cat_Pink_106: 3089394446880914030
+      Kaleng_Cat_Pink_107: -2712521719259164660
+      Kaleng_Cat_Pink_108: 8475524069735481839
+      Kaleng_Cat_Pink_109: -2379480141102225105
+      Kaleng_Cat_Pink_11: -7782905056217344423
+      Kaleng_Cat_Pink_110: 7111091704199669549
+      Kaleng_Cat_Pink_111: 5812332887233411204
+      Kaleng_Cat_Pink_112: -6138718382401107959
+      Kaleng_Cat_Pink_113: -2876123286266072452
+      Kaleng_Cat_Pink_114: -1391601097343279865
+      Kaleng_Cat_Pink_115: 7020465305274486121
+      Kaleng_Cat_Pink_116: -1303616711450645413
+      Kaleng_Cat_Pink_117: 7517478543273753980
+      Kaleng_Cat_Pink_118: -5480125488779999776
+      Kaleng_Cat_Pink_119: -6162837072748592942
+      Kaleng_Cat_Pink_12: -5481564912388691660
+      Kaleng_Cat_Pink_120: -2779803733773226816
+      Kaleng_Cat_Pink_121: 8866695037986310325
+      Kaleng_Cat_Pink_122: -7716679733398018952
+      Kaleng_Cat_Pink_123: 5316421059137846992
+      Kaleng_Cat_Pink_124: -61374668397218510
+      Kaleng_Cat_Pink_125: -3073883244819102178
+      Kaleng_Cat_Pink_126: 6598688555955065712
+      Kaleng_Cat_Pink_127: 3925281108030255053
+      Kaleng_Cat_Pink_128: 8634523234451777536
+      Kaleng_Cat_Pink_129: 770407262375109154
+      Kaleng_Cat_Pink_13: 2727290230485082019
+      Kaleng_Cat_Pink_130: 933329698582055047
+      Kaleng_Cat_Pink_131: -542789108510123141
+      Kaleng_Cat_Pink_132: 4710310243333452832
+      Kaleng_Cat_Pink_133: -4246068100092876756
+      Kaleng_Cat_Pink_134: 2731665749999441940
+      Kaleng_Cat_Pink_135: 1226953114049504033
+      Kaleng_Cat_Pink_136: 3511020370147768984
+      Kaleng_Cat_Pink_137: 9178436616398043970
+      Kaleng_Cat_Pink_138: 1091419805587524507
+      Kaleng_Cat_Pink_139: -8496674922920354675
+      Kaleng_Cat_Pink_14: 4024635769849058487
+      Kaleng_Cat_Pink_140: 7439892285685163208
+      Kaleng_Cat_Pink_141: -2629184262696000893
+      Kaleng_Cat_Pink_142: -299788521958512540
+      Kaleng_Cat_Pink_143: -3449065152955070117
+      Kaleng_Cat_Pink_144: -1277254405299531888
+      Kaleng_Cat_Pink_145: -2321360875253979673
+      Kaleng_Cat_Pink_146: -1542011637195231282
+      Kaleng_Cat_Pink_147: -976012639370984704
+      Kaleng_Cat_Pink_148: 3045524288167520770
+      Kaleng_Cat_Pink_149: 5591602303529025913
+      Kaleng_Cat_Pink_15: -390756837890192801
+      Kaleng_Cat_Pink_150: 3136904831732711405
+      Kaleng_Cat_Pink_151: -5961283448416737439
+      Kaleng_Cat_Pink_152: 5700037615713833569
+      Kaleng_Cat_Pink_153: -4505531760057514956
+      Kaleng_Cat_Pink_154: 4677631101904092814
+      Kaleng_Cat_Pink_155: -7642129446630512476
+      Kaleng_Cat_Pink_156: -288326887153344569
+      Kaleng_Cat_Pink_157: -7057307663638590390
+      Kaleng_Cat_Pink_158: 8768357028264139775
+      Kaleng_Cat_Pink_159: -4449531312976352636
+      Kaleng_Cat_Pink_16: -8321196008525246481
+      Kaleng_Cat_Pink_160: 4753240147430445550
+      Kaleng_Cat_Pink_161: 1722726520184286807
+      Kaleng_Cat_Pink_162: -4260545186447639583
+      Kaleng_Cat_Pink_163: -3404003701096779740
+      Kaleng_Cat_Pink_164: 2403066024594725891
+      Kaleng_Cat_Pink_165: 7884165417554224133
+      Kaleng_Cat_Pink_166: 1611148591516506628
+      Kaleng_Cat_Pink_167: 3838975090995873222
+      Kaleng_Cat_Pink_168: 6517564527382567383
+      Kaleng_Cat_Pink_169: -5568251755159074506
+      Kaleng_Cat_Pink_17: -5163471624670315744
+      Kaleng_Cat_Pink_170: 7438595541334643308
+      Kaleng_Cat_Pink_171: 520926824266830852
+      Kaleng_Cat_Pink_172: 4099277822226276940
+      Kaleng_Cat_Pink_173: -7137958399925641320
+      Kaleng_Cat_Pink_174: -6342446570814711483
+      Kaleng_Cat_Pink_175: -8500027796806984020
+      Kaleng_Cat_Pink_176: -5261005535970355573
+      Kaleng_Cat_Pink_177: 1061130023613298332
+      Kaleng_Cat_Pink_178: 7352507136208720774
+      Kaleng_Cat_Pink_179: -1764732014488560394
+      Kaleng_Cat_Pink_18: 745471425956460636
+      Kaleng_Cat_Pink_180: 8118905553197346489
+      Kaleng_Cat_Pink_181: 2687120618425598142
+      Kaleng_Cat_Pink_182: 5429970182239074644
+      Kaleng_Cat_Pink_19: 4873325443993462780
+      Kaleng_Cat_Pink_2: -5031276860289166785
+      Kaleng_Cat_Pink_20: -3516538890514862551
+      Kaleng_Cat_Pink_21: 3274804209951961090
+      Kaleng_Cat_Pink_22: 3223966934759333558
+      Kaleng_Cat_Pink_23: 1123799500624681897
+      Kaleng_Cat_Pink_24: -4686382018241411493
+      Kaleng_Cat_Pink_25: 3156989550729657177
+      Kaleng_Cat_Pink_26: -4283956351023547580
+      Kaleng_Cat_Pink_27: 3672801426017509979
+      Kaleng_Cat_Pink_28: -6998691469217706969
+      Kaleng_Cat_Pink_29: -1458772493599236501
+      Kaleng_Cat_Pink_3: -837403335244876929
+      Kaleng_Cat_Pink_30: 1634335890021596264
+      Kaleng_Cat_Pink_31: -5050314674431187181
+      Kaleng_Cat_Pink_32: 5713870144495615042
+      Kaleng_Cat_Pink_33: -367933200833456581
+      Kaleng_Cat_Pink_34: 7772724020489847645
+      Kaleng_Cat_Pink_35: -1099048897472815930
+      Kaleng_Cat_Pink_36: 871152773618477404
+      Kaleng_Cat_Pink_37: -2318620797272478986
+      Kaleng_Cat_Pink_38: 5795571602608155133
+      Kaleng_Cat_Pink_39: -6994172313303978988
+      Kaleng_Cat_Pink_4: 8852346357420423756
+      Kaleng_Cat_Pink_40: 1685221969552644822
+      Kaleng_Cat_Pink_41: 4051466781334726998
+      Kaleng_Cat_Pink_42: 7481862568855226242
+      Kaleng_Cat_Pink_43: 5432249649961286573
+      Kaleng_Cat_Pink_44: 4754206102896326251
+      Kaleng_Cat_Pink_45: 2819364804876677901
+      Kaleng_Cat_Pink_46: 4768976956479196629
+      Kaleng_Cat_Pink_47: 9140524201953126978
+      Kaleng_Cat_Pink_48: -6008812651160193347
+      Kaleng_Cat_Pink_49: -3552771936687644096
+      Kaleng_Cat_Pink_5: 7587214995967803237
+      Kaleng_Cat_Pink_50: -7064832395923568005
+      Kaleng_Cat_Pink_51: 8882628767417562310
+      Kaleng_Cat_Pink_52: -3518246917900626608
+      Kaleng_Cat_Pink_53: 5664391179675600363
+      Kaleng_Cat_Pink_54: 4105316637677613569
+      Kaleng_Cat_Pink_55: 6135697221806606745
+      Kaleng_Cat_Pink_56: 4084606844684548623
+      Kaleng_Cat_Pink_57: 1231340811042801638
+      Kaleng_Cat_Pink_58: -1342828388256750780
+      Kaleng_Cat_Pink_59: -3335507229576918029
+      Kaleng_Cat_Pink_6: 3378593436036334849
+      Kaleng_Cat_Pink_60: 7656608069128540054
+      Kaleng_Cat_Pink_61: 386404943619104165
+      Kaleng_Cat_Pink_62: 4468520298721948054
+      Kaleng_Cat_Pink_63: -6273391204256747443
+      Kaleng_Cat_Pink_64: -1286961018262348252
+      Kaleng_Cat_Pink_65: -2638810745643132608
+      Kaleng_Cat_Pink_66: 6281466180162194746
+      Kaleng_Cat_Pink_67: -789048006450790454
+      Kaleng_Cat_Pink_68: 4842220365974218850
+      Kaleng_Cat_Pink_69: -4828846257850027943
+      Kaleng_Cat_Pink_7: -4162483324273235570
+      Kaleng_Cat_Pink_70: -2771245060250504155
+      Kaleng_Cat_Pink_71: 7314360272342027230
+      Kaleng_Cat_Pink_72: -4987866636151888542
+      Kaleng_Cat_Pink_73: -1060344334240098928
+      Kaleng_Cat_Pink_74: 4276248651870381871
+      Kaleng_Cat_Pink_75: -8938420140022296747
+      Kaleng_Cat_Pink_76: -694258637054145722
+      Kaleng_Cat_Pink_77: 1029858831358001958
+      Kaleng_Cat_Pink_78: 796861622128092813
+      Kaleng_Cat_Pink_79: -8161513593684642010
+      Kaleng_Cat_Pink_8: -1075399945783676230
+      Kaleng_Cat_Pink_80: -1232009428225991396
+      Kaleng_Cat_Pink_81: -7930231254562998780
+      Kaleng_Cat_Pink_82: 5560759289327756001
+      Kaleng_Cat_Pink_83: 5647394117140232596
+      Kaleng_Cat_Pink_84: -9189066397837297490
+      Kaleng_Cat_Pink_85: -1191075975384510345
+      Kaleng_Cat_Pink_86: 4584661221010339622
+      Kaleng_Cat_Pink_87: -7126280144671721833
+      Kaleng_Cat_Pink_88: -3169200230838692542
+      Kaleng_Cat_Pink_89: 6102796324730123180
+      Kaleng_Cat_Pink_9: 4407229199485277770
+      Kaleng_Cat_Pink_90: -3755837529585686319
+      Kaleng_Cat_Pink_91: -6042568565063930160
+      Kaleng_Cat_Pink_92: -1016520739488894049
+      Kaleng_Cat_Pink_93: 7146456371665914551
+      Kaleng_Cat_Pink_94: 2300872376277421527
+      Kaleng_Cat_Pink_95: -428030152596081795
+      Kaleng_Cat_Pink_96: 3788527127941882803
+      Kaleng_Cat_Pink_97: -3418122377835181510
+      Kaleng_Cat_Pink_98: 7411825975434267265
+      Kaleng_Cat_Pink_99: -1345118197265409912
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

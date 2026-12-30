@@ -1,0 +1,5070 @@
+fileFormatVersion: 2
+guid: 7c78264fe9859a24bbf3681a86b6bf2a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5411893110744544436
+    second: Paw_0
+  - first:
+      213: -4055733351385865141
+    second: Paw_1
+  - first:
+      213: -2140841565567850268
+    second: Paw_2
+  - first:
+      213: 6373360000814479550
+    second: Paw_3
+  - first:
+      213: 1245473090075983919
+    second: Paw_4
+  - first:
+      213: -2448820469732970532
+    second: Paw_5
+  - first:
+      213: 6286881177748468239
+    second: Paw_6
+  - first:
+      213: 8768241039326857349
+    second: Paw_7
+  - first:
+      213: -3767846741642515429
+    second: Paw_8
+  - first:
+      213: 2891764849000443990
+    second: Paw_9
+  - first:
+      213: -2913169596356580019
+    second: Paw_10
+  - first:
+      213: -2340623177953000142
+    second: Paw_11
+  - first:
+      213: 5470134983072997368
+    second: Paw_12
+  - first:
+      213: 8813784604799303722
+    second: Paw_13
+  - first:
+      213: 7661059034969014492
+    second: Paw_14
+  - first:
+      213: 5202744903485283882
+    second: Paw_15
+  - first:
+      213: 8762737325945930845
+    second: Paw_16
+  - first:
+      213: 8940238977982508990
+    second: Paw_17
+  - first:
+      213: 2860958753551943413
+    second: Paw_18
+  - first:
+      213: -5470388869056502709
+    second: Paw_19
+  - first:
+      213: 5474168473742151617
+    second: Paw_20
+  - first:
+      213: -5002533929828858291
+    second: Paw_21
+  - first:
+      213: -7579443194413431493
+    second: Paw_22
+  - first:
+      213: -7747968542786752262
+    second: Paw_23
+  - first:
+      213: 6723867341800219181
+    second: Paw_24
+  - first:
+      213: -8713909496018195014
+    second: Paw_25
+  - first:
+      213: -3586557064718647784
+    second: Paw_26
+  - first:
+      213: -2707050753577622295
+    second: Paw_27
+  - first:
+      213: -8554303621061233328
+    second: Paw_28
+  - first:
+      213: 1991272651824007277
+    second: Paw_29
+  - first:
+      213: -915505847641789351
+    second: Paw_30
+  - first:
+      213: 6906142005077036077
+    second: Paw_31
+  - first:
+      213: -8765225959380759639
+    second: Paw_32
+  - first:
+      213: -2034416525485230056
+    second: Paw_33
+  - first:
+      213: 6985650596890601813
+    second: Paw_34
+  - first:
+      213: -4925289027476768176
+    second: Paw_35
+  - first:
+      213: 6401665471953698209
+    second: Paw_36
+  - first:
+      213: -4404415296850894890
+    second: Paw_37
+  - first:
+      213: 5061256931623062351
+    second: Paw_38
+  - first:
+      213: -2336448650095970520
+    second: Paw_39
+  - first:
+      213: 8922165511180379412
+    second: Paw_40
+  - first:
+      213: 6025822931564670882
+    second: Paw_41
+  - first:
+      213: -8992790033880786925
+    second: Paw_42
+  - first:
+      213: -8916543516326711765
+    second: Paw_43
+  - first:
+      213: 17873682653110604
+    second: Paw_44
+  - first:
+      213: 2181861307774649153
+    second: Paw_45
+  - first:
+      213: -2083073770846535972
+    second: Paw_46
+  - first:
+      213: -1808958035076539437
+    second: Paw_47
+  - first:
+      213: -5082045949853650057
+    second: Paw_48
+  - first:
+      213: 7539642846256697279
+    second: Paw_49
+  - first:
+      213: 9130325920218398153
+    second: Paw_50
+  - first:
+      213: 12407893392133444
+    second: Paw_51
+  - first:
+      213: 2432013581909862734
+    second: Paw_52
+  - first:
+      213: 6521847369850155371
+    second: Paw_53
+  - first:
+      213: -4906769334383368810
+    second: Paw_54
+  - first:
+      213: 7632269205283978038
+    second: Paw_55
+  - first:
+      213: -3809555690151461349
+    second: Paw_56
+  - first:
+      213: 531642976051982670
+    second: Paw_57
+  - first:
+      213: 891977298166031001
+    second: Paw_58
+  - first:
+      213: 8986385061092069666
+    second: Paw_59
+  - first:
+      213: -1535524237330754717
+    second: Paw_60
+  - first:
+      213: 2799476485318837114
+    second: Paw_61
+  - first:
+      213: -830613701402676438
+    second: Paw_62
+  - first:
+      213: 109317371599979982
+    second: Paw_63
+  - first:
+      213: 2529868201277960232
+    second: Paw_64
+  - first:
+      213: 6858104747995787533
+    second: Paw_65
+  - first:
+      213: -7002725304757572789
+    second: Paw_66
+  - first:
+      213: 1588295638159772769
+    second: Paw_67
+  - first:
+      213: 603807486914753389
+    second: Paw_68
+  - first:
+      213: -7092918790683383357
+    second: Paw_69
+  - first:
+      213: -8752333191507060246
+    second: Paw_70
+  - first:
+      213: 9211320630809606316
+    second: Paw_71
+  - first:
+      213: 6042514413435341533
+    second: Paw_72
+  - first:
+      213: -5676427814746139146
+    second: Paw_73
+  - first:
+      213: -3194533147739009484
+    second: Paw_74
+  - first:
+      213: -4554571409832642107
+    second: Paw_75
+  - first:
+      213: -2666679901754705642
+    second: Paw_76
+  - first:
+      213: -1438836176522409293
+    second: Paw_77
+  - first:
+      213: 8789464078650626342
+    second: Paw_78
+  - first:
+      213: -8049220563573030983
+    second: Paw_79
+  - first:
+      213: -7501922846013161126
+    second: Paw_80
+  - first:
+      213: -5141367873676735962
+    second: Paw_81
+  - first:
+      213: 7369046206084934160
+    second: Paw_82
+  - first:
+      213: -8660123973546370830
+    second: Paw_83
+  - first:
+      213: -7599218111626825179
+    second: Paw_84
+  - first:
+      213: 4905780896469019248
+    second: Paw_85
+  - first:
+      213: 5572039838194843500
+    second: Paw_86
+  - first:
+      213: -5377263054427248902
+    second: Paw_87
+  - first:
+      213: 3178151358227694145
+    second: Paw_88
+  - first:
+      213: -1017129404517308833
+    second: Paw_89
+  - first:
+      213: 2554327390452601784
+    second: Paw_90
+  - first:
+      213: -490601080430962023
+    second: Paw_91
+  - first:
+      213: 4739275522391969053
+    second: Paw_92
+  - first:
+      213: -5599425701240882492
+    second: Paw_93
+  - first:
+      213: -6939808965445203613
+    second: Paw_94
+  - first:
+      213: -4154799379218708415
+    second: Paw_95
+  - first:
+      213: 250328812457762891
+    second: Paw_96
+  - first:
+      213: -2535770842358465868
+    second: Paw_97
+  - first:
+      213: 1359718507925997731
+    second: Paw_98
+  - first:
+      213: -8505253859899833748
+    second: Paw_99
+  - first:
+      213: -7883263976399879193
+    second: Paw_100
+  - first:
+      213: 8084067550345534049
+    second: Paw_101
+  - first:
+      213: 8142451753926606561
+    second: Paw_102
+  - first:
+      213: 7152774617321224464
+    second: Paw_103
+  - first:
+      213: 1651845481209304732
+    second: Paw_104
+  - first:
+      213: 7709060918470745533
+    second: Paw_105
+  - first:
+      213: 5856946680755937275
+    second: Paw_106
+  - first:
+      213: 5084035151560309817
+    second: Paw_107
+  - first:
+      213: 5232392379343725967
+    second: Paw_108
+  - first:
+      213: -2337455397492354396
+    second: Paw_109
+  - first:
+      213: 6163133587397688171
+    second: Paw_110
+  - first:
+      213: 6578073792546138961
+    second: Paw_111
+  - first:
+      213: -5654968883438960132
+    second: Paw_112
+  - first:
+      213: 6076513439165073611
+    second: Paw_113
+  - first:
+      213: -5780193124962958820
+    second: Paw_114
+  - first:
+      213: 3448462963356384501
+    second: Paw_115
+  - first:
+      213: 9110950233778519381
+    second: Paw_116
+  - first:
+      213: 3594156551190685629
+    second: Paw_117
+  - first:
+      213: -2182070753111608825
+    second: Paw_118
+  - first:
+      213: 4129917661562267794
+    second: Paw_119
+  - first:
+      213: -1616054959985095434
+    second: Paw_120
+  - first:
+      213: 2508419376407764174
+    second: Paw_121
+  - first:
+      213: 5743798046713767216
+    second: Paw_122
+  - first:
+      213: -573656141096982141
+    second: Paw_123
+  - first:
+      213: -1683094875698065591
+    second: Paw_124
+  - first:
+      213: 3320967051377321720
+    second: Paw_125
+  - first:
+      213: 962149707543829607
+    second: Paw_126
+  - first:
+      213: 8498442793463897047
+    second: Paw_127
+  - first:
+      213: 5612321259128039454
+    second: Paw_128
+  - first:
+      213: 1319609919709989478
+    second: Paw_129
+  - first:
+      213: 3269485958189319848
+    second: Paw_130
+  - first:
+      213: 5955913008576459950
+    second: Paw_131
+  - first:
+      213: 2538639001645936256
+    second: Paw_132
+  - first:
+      213: -5145109736784544804
+    second: Paw_133
+  - first:
+      213: -8369520481860006821
+    second: Paw_134
+  - first:
+      213: 8774841866452625478
+    second: Paw_135
+  - first:
+      213: 8239776000733118181
+    second: Paw_136
+  - first:
+      213: 5042353881228055204
+    second: Paw_137
+  - first:
+      213: 8698343527059388365
+    second: Paw_138
+  - first:
+      213: 6092559023033533725
+    second: Paw_139
+  - first:
+      213: 8409796040914348635
+    second: Paw_140
+  - first:
+      213: 2105089576727456881
+    second: Paw_141
+  - first:
+      213: 7854472837279907433
+    second: Paw_142
+  - first:
+      213: -2275343322919377932
+    second: Paw_143
+  - first:
+      213: 7461440960342661190
+    second: Paw_144
+  - first:
+      213: 4864327665446225998
+    second: Paw_145
+  - first:
+      213: 6376565995954921162
+    second: Paw_146
+  - first:
+      213: 647012282113287237
+    second: Paw_147
+  - first:
+      213: 7227031928395389685
+    second: Paw_148
+  - first:
+      213: 7401557522864112175
+    second: Paw_149
+  - first:
+      213: 4332589407703473727
+    second: Paw_150
+  - first:
+      213: 8113876089590356186
+    second: Paw_151
+  - first:
+      213: 7528222303786681849
+    second: Paw_152
+  - first:
+      213: -3221923295856741359
+    second: Paw_153
+  - first:
+      213: -268024551471650121
+    second: Paw_154
+  - first:
+      213: 5533576493191853325
+    second: Paw_155
+  - first:
+      213: -6007222447902938158
+    second: Paw_156
+  - first:
+      213: -808825105518925675
+    second: Paw_157
+  - first:
+      213: -3793681684579824824
+    second: Paw_158
+  - first:
+      213: -7387126368612347264
+    second: Paw_159
+  - first:
+      213: 6514124753262649038
+    second: Paw_160
+  - first:
+      213: -8276390670200454373
+    second: Paw_161
+  - first:
+      213: 46324728340400529
+    second: Paw_162
+  - first:
+      213: -833261268402709530
+    second: Paw_163
+  - first:
+      213: -7899489061132707313
+    second: Paw_164
+  - first:
+      213: 7798705319054309048
+    second: Paw_165
+  - first:
+      213: -6990304359829694617
+    second: Paw_166
+  - first:
+      213: -3712069465438002482
+    second: Paw_167
+  - first:
+      213: 6013168847892497997
+    second: Paw_168
+  - first:
+      213: 4075986525198408491
+    second: Paw_169
+  - first:
+      213: -6834725245358673027
+    second: Paw_170
+  - first:
+      213: -6315362054401178874
+    second: Paw_171
+  - first:
+      213: 4052385932064089343
+    second: Paw_172
+  - first:
+      213: 1097480717416316820
+    second: Paw_173
+  - first:
+      213: -5920754117076209469
+    second: Paw_174
+  - first:
+      213: 204867070443866497
+    second: Paw_175
+  - first:
+      213: -8435189554394543871
+    second: Paw_176
+  - first:
+      213: 2156509519966640337
+    second: Paw_177
+  - first:
+      213: 7476015343991131606
+    second: Paw_178
+  - first:
+      213: 6145766940254801176
+    second: Paw_179
+  - first:
+      213: -263319546519882953
+    second: Paw_180
+  - first:
+      213: -8770240512137224394
+    second: Paw_181
+  - first:
+      213: -3310070382440525299
+    second: Paw_182
+  - first:
+      213: 3409185087049650531
+    second: Paw_183
+  - first:
+      213: 2854492330543721533
+    second: Paw_184
+  - first:
+      213: 9035018626645123607
+    second: Paw_185
+  - first:
+      213: -7988631728090030796
+    second: Paw_186
+  - first:
+      213: 5354583074362982529
+    second: Paw_187
+  - first:
+      213: -5356997837557109438
+    second: Paw_188
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Paw_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b00b3a3e715e4b0800000000000000
+      internalID: -5411893110744544436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_1
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 932
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44e0fe410427b7c0800000000000000
+      internalID: -4055733351385865141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_2
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1016
+        width: 226
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8efe350f33a42e0800000000000000
+      internalID: -2140841565567850268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_3
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 816
+        width: 233
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8fa3a3729b27850800000000000000
+      internalID: 6373360000814479550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_4
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 559
+        width: 156
+        height: 465
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2089473d2fc84110800000000000000
+      internalID: 1245473090075983919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_5
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 957
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf6cd6d1ca040ed0800000000000000
+      internalID: -2448820469732970532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_6
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 932
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0279c03f1d7f3750800000000000000
+      internalID: 6286881177748468239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_7
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 934
+        width: 36
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5884416e4cc0fa970800000000000000
+      internalID: 8768241039326857349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_8
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 914
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ce844f95be5bbc0800000000000000
+      internalID: -3767846741642515429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_9
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 894
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650f1a61fcc912820800000000000000
+      internalID: 2891764849000443990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_10
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 906
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4da2becfa75297d0800000000000000
+      internalID: -2913169596356580019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_11
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 903
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235c01dee9f648fd0800000000000000
+      internalID: -2340623177953000142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_12
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 895
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffd08bf8c2d9eb40800000000000000
+      internalID: 5470134983072997368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_13
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 895
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a208edf866ad05a70800000000000000
+      internalID: 8813784604799303722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_14
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 888
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd000ae2a9c815a60800000000000000
+      internalID: 7661059034969014492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_15
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 896
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ed635acecd33840800000000000000
+      internalID: 5202744903485283882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_16
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 888
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d544015cb2f7b9970800000000000000
+      internalID: 8762737325945930845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_17
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 882
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebfafb9abfb121c70800000000000000
+      internalID: 8940238977982508990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_18
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 880
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6028e04da24b720800000000000000
+      internalID: 2860958753551943413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_19
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 878
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44e2a49e464514b0800000000000000
+      internalID: -5470388869056502709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_20
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 870
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf0b06393728fb40800000000000000
+      internalID: 5474168473742151617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_21
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 873
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4646b735ed639ab0800000000000000
+      internalID: -5002533929828858291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_22
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 862
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b354cb1829860d690800000000000000
+      internalID: -7579443194413431493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_23
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 862
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af07b4c29afa97490800000000000000
+      internalID: -7747968542786752262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_24
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 867
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d222ad809b9ff4d50800000000000000
+      internalID: 6723867341800219181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_25
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 868
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdaeec4b79f11780800000000000000
+      internalID: -8713909496018195014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_26
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 862
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ef6ce1a5df93ec0800000000000000
+      internalID: -3586557064718647784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_27
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 863
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e46d04aeaf9e6ad0800000000000000
+      internalID: -2707050753577622295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_28
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 865
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055bec5ed22094980800000000000000
+      internalID: -8554303621061233328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_29
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 852
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d688be63deb62ab10800000000000000
+      internalID: 1991272651824007277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_30
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 854
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ca48938487b43f0800000000000000
+      internalID: -915505847641789351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_31
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 850
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c4505309b87df50800000000000000
+      internalID: 6906142005077036077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_32
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 856
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abc31b1e69ab5680800000000000000
+      internalID: -8765225959380759639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_33
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 850
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818b449e2fc44c3e0800000000000000
+      internalID: -2034416525485230056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_34
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 854
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559e8a0d43402f060800000000000000
+      internalID: 6985650596890601813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 845
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a3e1d89bbd5abb0800000000000000
+      internalID: -4925289027476768176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_36
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 846
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1adfeaa44d847d850800000000000000
+      internalID: 6401665471953698209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_37
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 849
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfd7e38f9f50e2c0800000000000000
+      internalID: -4404415296850894890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_38
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 835
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b40661d523d3640800000000000000
+      internalID: 5061256931623062351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_39
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 838
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827b61fe454439fd0800000000000000
+      internalID: -2336448650095970520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_40
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 830
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415e521c246e1db70800000000000000
+      internalID: 8922165511180379412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_41
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 837
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2afa053b70600a350800000000000000
+      internalID: 6025822931564670882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_42
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 836
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318dcda2c11333380800000000000000
+      internalID: -8992790033880786925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_43
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 837
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ea80de9e2124480800000000000000
+      internalID: -8916543516326711765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_44
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 841
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41ed5905008f3000800000000000000
+      internalID: 17873682653110604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_45
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 831
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143c317ac47874e10800000000000000
+      internalID: 2181861307774649153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_46
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 839
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde32c7217f6713e0800000000000000
+      internalID: -2083073770846535972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_47
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 823
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db9ca9504a45e6e0800000000000000
+      internalID: -1808958035076539437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_48
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 831
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773b2ca6222f879b0800000000000000
+      internalID: -5082045949853650057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_49
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 829
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf0270d83132a860800000000000000
+      internalID: 7539642846256697279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_50
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 830
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cdb826cc0f65be70800000000000000
+      internalID: 9130325920218398153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_51
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 822
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d8c0ec9e41c2000800000000000000
+      internalID: 12407893392133444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_52
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 832
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49a9a6a77f30c120800000000000000
+      internalID: 2432013581909862734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_53
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 819
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61fb3fe0a1428a50800000000000000
+      internalID: 6521847369850155371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_54
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 820
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695ac4d9947a7ebb0800000000000000
+      internalID: -4906769334383368810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_55
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 815
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bba1b97644be960800000000000000
+      internalID: 7632269205283978038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_56
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 815
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e3470a84db12bc0800000000000000
+      internalID: -3809555690151461349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_57
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 806
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41f8ee4876c06700800000000000000
+      internalID: 531642976051982670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_58
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 801
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99226e470a0f06c00800000000000000
+      internalID: 891977298166031001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_59
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 809
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2211545e99d06bc70800000000000000
+      internalID: 8986385061092069666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_60
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 804
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363d5e977d8b0bae0800000000000000
+      internalID: -1535524237330754717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_61
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 812
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a730d78f70db9d620800000000000000
+      internalID: 2799476485318837114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_62
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 808
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2332564d311974f0800000000000000
+      internalID: -830613701402676438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_63
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 793
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec50ffdf19f548100800000000000000
+      internalID: 109317371599979982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_64
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 799
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820bab9a9b5eb1320800000000000000
+      internalID: 2529868201277960232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_65
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 799
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0175b8bee1ec2f50800000000000000
+      internalID: 6858104747995787533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_66
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 794
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b2946ff6251de90800000000000000
+      internalID: -7002725304757572789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_67
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 799
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16cc0deb772ca0610800000000000000
+      internalID: 1588295638159772769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_68
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 794
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d637642d5b7216800800000000000000
+      internalID: 603807486914753389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_69
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 789
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9af9490f3e09d90800000000000000
+      internalID: -7092918790683383357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_70
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 777
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae95c5c8557798680800000000000000
+      internalID: -8752333191507060246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_71
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 788
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca832af5f4f25df70800000000000000
+      internalID: 9211320630809606316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_72
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 792
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddacdfa28d25bd350800000000000000
+      internalID: 6042514413435341533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_73
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 792
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5d8ec3af64931b0800000000000000
+      internalID: -5676427814746139146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_74
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 790
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e4ec9070dbaa3d0800000000000000
+      internalID: -3194533147739009484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_75
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 791
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c976c41f69eac0c0800000000000000
+      internalID: -4554571409832642107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_76
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 781
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619bc3e02cc0efad0800000000000000
+      internalID: -2666679901754705642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_77
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 783
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba8668ee1a380ce0800000000000000
+      internalID: -1438836176522409293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_78
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 770
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621d60ec2037af970800000000000000
+      internalID: 8789464078650626342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_79
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 767
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bfb5754b8c6b4090800000000000000
+      internalID: -8049220563573030983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 740
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a518ffe1be0d3e790800000000000000
+      internalID: -7501922846013161126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_81
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 746
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a84e5b82136a8b0800000000000000
+      internalID: -5141367873676735962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_82
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 490
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ae1274b7c144660800000000000000
+      internalID: 7369046206084934160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_83
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 486
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f89ced112f01d780800000000000000
+      internalID: -8660123973546370830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_84
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 475
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522b4cdc3672a8690800000000000000
+      internalID: -7599218111626825179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_85
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 482
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07aeeefbbb5d41440800000000000000
+      internalID: 4905780896469019248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_86
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 480
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6fbdedf5bcd35d40800000000000000
+      internalID: 5572039838194843500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_87
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 465
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af62801fdbf1065b0800000000000000
+      internalID: -5377263054427248902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_88
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 471
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142469d52df0b1c20800000000000000
+      internalID: 3178151358227694145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_89
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 466
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f562421123e62e1f0800000000000000
+      internalID: -1017129404517308833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_90
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 459
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b35afb6a3bc27320800000000000000
+      internalID: 2554327390452601784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_91
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 449
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a5d7aaae80139f0800000000000000
+      internalID: -490601080430962023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_92
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 444
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d80e45af945c140800000000000000
+      internalID: 4739275522391969053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_93
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 431
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca3853edf7da42b0800000000000000
+      internalID: -5599425701240882492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_94
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 415
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369419db388d0bf90800000000000000
+      internalID: -6939808965445203613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_95
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 255
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148c7a84aff2756c0800000000000000
+      internalID: -4154799379218708415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_96
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 257
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4027978ab8597300800000000000000
+      internalID: 250328812457762891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_97
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 248
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba3e6d9ad12fccd0800000000000000
+      internalID: -2535770842358465868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_98
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 255
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8047367c0bed210800000000000000
+      internalID: 1359718507925997731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_99
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 242
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62862c5da447f980800000000000000
+      internalID: -8505253859899833748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_100
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 235
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e34d084e25099290800000000000000
+      internalID: -7883263976399879193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_101
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 245
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a9b961b90603070800000000000000
+      internalID: 8084067550345534049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_102
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 243
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee3d89cabccff070800000000000000
+      internalID: 8142451753926606561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_103
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 242
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019bcdf0e92c34360800000000000000
+      internalID: 7152774617321224464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_104
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 244
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96905b96b88ce610800000000000000
+      internalID: 1651845481209304732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_105
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 239
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd9b4d9f061cfa60800000000000000
+      internalID: 7709060918470745533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_106
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 245
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff5cd689fd084150800000000000000
+      internalID: 5856946680755937275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_107
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 244
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93cf952b80f1e8640800000000000000
+      internalID: 5084035151560309817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_108
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 234
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f856e3885213d9840800000000000000
+      internalID: 5232392379343725967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_109
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 222
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2162a43b0bf8fd0800000000000000
+      internalID: -2337455397492354396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_110
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 228
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b3e141859d78550800000000000000
+      internalID: 6163133587397688171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_111
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 219
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15be40f13430a4b50800000000000000
+      internalID: 6578073792546138961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_112
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 226
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1cbb603c38581b0800000000000000
+      internalID: -5654968883438960132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_113
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 226
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8425637cc145450800000000000000
+      internalID: 6076513439165073611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_114
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 233
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c128d654af0a8cfa0800000000000000
+      internalID: -5780193124962958820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_115
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 227
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fcb2ff5bc66bdf20800000000000000
+      internalID: 3448462963356384501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_116
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 217
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d71aa37f8907e70800000000000000
+      internalID: 9110950233778519381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_117
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 217
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db72dd4375201e130800000000000000
+      internalID: 3594156551190685629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_118
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 214
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702730e063ab7b1e0800000000000000
+      internalID: -2182070753111608825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_119
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 221
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298e7016b3a605930800000000000000
+      internalID: 4129917661562267794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_120
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 223
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc849c739e9299e0800000000000000
+      internalID: -1616054959985095434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_121
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 210
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eccdd76f122bfc220800000000000000
+      internalID: 2508419376407764174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_122
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 216
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035e4fb34e116bf40800000000000000
+      internalID: 5743798046713767216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_123
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 208
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38961be67c6f908f0800000000000000
+      internalID: -573656141096982141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_124
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 191
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f8cb2c02274a8e0800000000000000
+      internalID: -1683094875698065591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_125
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 205
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f62f1020f1761e20800000000000000
+      internalID: 3320967051377321720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_126
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 203
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c55e2bf0e3a5d00800000000000000
+      internalID: 962149707543829607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_127
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 203
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbd468a1b880f570800000000000000
+      internalID: 8498442793463897047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_128
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 203
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1823b72378f2ed40800000000000000
+      internalID: 5612321259128039454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_129
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 200
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a456afa32305210800000000000000
+      internalID: 1319609919709989478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_130
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 193
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a68000182c8f5d20800000000000000
+      internalID: 3269485958189319848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_131
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 200
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4f3555357a7a250800000000000000
+      internalID: 5955913008576459950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_132
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 203
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08eee02c8be0b3320800000000000000
+      internalID: 2538639001645936256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_133
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 190
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdbbd8054f5e898b0800000000000000
+      internalID: -5145109736784544804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_134
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 196
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5cc062277d79db80800000000000000
+      internalID: -8369520481860006821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_135
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 192
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648622abf2086c970800000000000000
+      internalID: 8774841866452625478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_136
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 195
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee7c70dd90995270800000000000000
+      internalID: 8239776000733118181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_137
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 194
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a21962b32a0af540800000000000000
+      internalID: 5042353881228055204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_138
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 192
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc771b02a59b6b870800000000000000
+      internalID: 8698343527059388365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_139
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 190
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15c305d62e1d8450800000000000000
+      internalID: 6092559023033533725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_140
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 194
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5aaf2431f895b470800000000000000
+      internalID: 8409796040914348635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_141
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 190
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ca73911d7c63d10800000000000000
+      internalID: 2105089576727456881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_142
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 184
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ef5044e61b00d60800000000000000
+      internalID: 7854472837279907433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_143
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 182
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f365579d4b5c60e0800000000000000
+      internalID: -2275343322919377932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_144
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 183
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64816c1650d5c8760800000000000000
+      internalID: 7461440960342661190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_145
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 184
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48070a4d30918340800000000000000
+      internalID: 4864327665446225998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_146
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 184
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace5ab32dfc1e7850800000000000000
+      internalID: 6376565995954921162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_147
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 187
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5446da81e36aaf800800000000000000
+      internalID: 647012282113287237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_148
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 184
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fad9689f339b4460800000000000000
+      internalID: 7227031928395389685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_149
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 179
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f228fe61a5d97b660800000000000000
+      internalID: 7401557522864112175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_150
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 183
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e19cb7c13702c30800000000000000
+      internalID: 4332589407703473727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_151
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 182
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8919770574a9070800000000000000
+      internalID: 8113876089590356186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_152
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 175
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5c06f8c4e997860800000000000000
+      internalID: 7528222303786681849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_153
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 179
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11437e835dd6943d0800000000000000
+      internalID: -3221923295856741359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_154
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 172
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bae27a2719c74cf0800000000000000
+      internalID: -268024551471650121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_155
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 161
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05f62e90863bcc40800000000000000
+      internalID: 5533576493191853325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_156
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 166
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db2ef1e20f02aca0800000000000000
+      internalID: -6007222447902938158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_157
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 158
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59860241ad976c4f0800000000000000
+      internalID: -808825105518925675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_158
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 166
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84bc6bf8b922a5bc0800000000000000
+      internalID: -3793681684579824824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_159
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 170
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08290f7d4b7ab7990800000000000000
+      internalID: -7387126368612347264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_160
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 161
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece9cc423f1d66a50800000000000000
+      internalID: 6514124753262649038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_161
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 162
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b134850298a542d80800000000000000
+      internalID: -8276390670200454373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_162
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 156
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199cb01581494a000800000000000000
+      internalID: 46324728340400529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_163
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 155
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebd3cb8a49af64f0800000000000000
+      internalID: -833261268402709530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_164
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 158
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ad91c5d806f5290800000000000000
+      internalID: -7899489061132707313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_165
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 160
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b67e2a1b219a3c60800000000000000
+      internalID: 7798705319054309048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_166
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 152
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7679c7098337dfe90800000000000000
+      internalID: -6990304359829694617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_167
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 152
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec26ef21d741c7cc0800000000000000
+      internalID: -3712069465438002482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_168
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 144
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46c3114531137350800000000000000
+      internalID: 6013168847892497997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_169
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 149
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bdabf2620d09830800000000000000
+      internalID: 4075986525198408491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_170
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 150
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73700de99d2621a0800000000000000
+      internalID: -6834725245358673027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_171
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 142
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603cf67fba35b58a0800000000000000
+      internalID: -6315362054401178874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_172
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 143
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff46875e887fc3830800000000000000
+      internalID: 4052385932064089343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_173
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 128
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fb075d5e80b3f00800000000000000
+      internalID: 1097480717416316820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_174
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 122
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0bd31008145dda0800000000000000
+      internalID: -5920754117076209469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_175
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 129
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1894bffd385d7d200800000000000000
+      internalID: 204867070443866497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_176
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 131
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1094a35bacf20fa80800000000000000
+      internalID: -8435189554394543871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_177
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 100
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d81c549bf57ded10800000000000000
+      internalID: 2156509519966640337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_178
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 99
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd06f1885420c760800000000000000
+      internalID: 7476015343991131606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_179
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 78
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d0a3278762a4550800000000000000
+      internalID: 6145766940254801176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_180
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 58
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733f34f7440885cf0800000000000000
+      internalID: -263319546519882953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_181
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 63
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f125f88b8d94680800000000000000
+      internalID: -8770240512137224394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_182
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 58
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02571156844012d0800000000000000
+      internalID: -3310070382440525299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_183
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361572726cbdf4f20800000000000000
+      internalID: 3409185087049650531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_184
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 26
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ca220a6a13d9720800000000000000
+      internalID: 2854492330543721533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_185
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 36
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71268344295d26d70800000000000000
+      internalID: 9035018626645123607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_186
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 33
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d57c5d4cda22190800000000000000
+      internalID: -7988631728090030796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_187
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18089b3bfec4f4a40800000000000000
+      internalID: 5354583074362982529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paw_188
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 10
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d6fdd69de18a5b0800000000000000
+      internalID: -5356997837557109438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Paw_0: -5411893110744544436
+      Paw_1: -4055733351385865141
+      Paw_10: -2913169596356580019
+      Paw_100: -7883263976399879193
+      Paw_101: 8084067550345534049
+      Paw_102: 8142451753926606561
+      Paw_103: 7152774617321224464
+      Paw_104: 1651845481209304732
+      Paw_105: 7709060918470745533
+      Paw_106: 5856946680755937275
+      Paw_107: 5084035151560309817
+      Paw_108: 5232392379343725967
+      Paw_109: -2337455397492354396
+      Paw_11: -2340623177953000142
+      Paw_110: 6163133587397688171
+      Paw_111: 6578073792546138961
+      Paw_112: -5654968883438960132
+      Paw_113: 6076513439165073611
+      Paw_114: -5780193124962958820
+      Paw_115: 3448462963356384501
+      Paw_116: 9110950233778519381
+      Paw_117: 3594156551190685629
+      Paw_118: -2182070753111608825
+      Paw_119: 4129917661562267794
+      Paw_12: 5470134983072997368
+      Paw_120: -1616054959985095434
+      Paw_121: 2508419376407764174
+      Paw_122: 5743798046713767216
+      Paw_123: -573656141096982141
+      Paw_124: -1683094875698065591
+      Paw_125: 3320967051377321720
+      Paw_126: 962149707543829607
+      Paw_127: 8498442793463897047
+      Paw_128: 5612321259128039454
+      Paw_129: 1319609919709989478
+      Paw_13: 8813784604799303722
+      Paw_130: 3269485958189319848
+      Paw_131: 5955913008576459950
+      Paw_132: 2538639001645936256
+      Paw_133: -5145109736784544804
+      Paw_134: -8369520481860006821
+      Paw_135: 8774841866452625478
+      Paw_136: 8239776000733118181
+      Paw_137: 5042353881228055204
+      Paw_138: 8698343527059388365
+      Paw_139: 6092559023033533725
+      Paw_14: 7661059034969014492
+      Paw_140: 8409796040914348635
+      Paw_141: 2105089576727456881
+      Paw_142: 7854472837279907433
+      Paw_143: -2275343322919377932
+      Paw_144: 7461440960342661190
+      Paw_145: 4864327665446225998
+      Paw_146: 6376565995954921162
+      Paw_147: 647012282113287237
+      Paw_148: 7227031928395389685
+      Paw_149: 7401557522864112175
+      Paw_15: 5202744903485283882
+      Paw_150: 4332589407703473727
+      Paw_151: 8113876089590356186
+      Paw_152: 7528222303786681849
+      Paw_153: -3221923295856741359
+      Paw_154: -268024551471650121
+      Paw_155: 5533576493191853325
+      Paw_156: -6007222447902938158
+      Paw_157: -808825105518925675
+      Paw_158: -3793681684579824824
+      Paw_159: -7387126368612347264
+      Paw_16: 8762737325945930845
+      Paw_160: 6514124753262649038
+      Paw_161: -8276390670200454373
+      Paw_162: 46324728340400529
+      Paw_163: -833261268402709530
+      Paw_164: -7899489061132707313
+      Paw_165: 7798705319054309048
+      Paw_166: -6990304359829694617
+      Paw_167: -3712069465438002482
+      Paw_168: 6013168847892497997
+      Paw_169: 4075986525198408491
+      Paw_17: 8940238977982508990
+      Paw_170: -6834725245358673027
+      Paw_171: -6315362054401178874
+      Paw_172: 4052385932064089343
+      Paw_173: 1097480717416316820
+      Paw_174: -5920754117076209469
+      Paw_175: 204867070443866497
+      Paw_176: -8435189554394543871
+      Paw_177: 2156509519966640337
+      Paw_178: 7476015343991131606
+      Paw_179: 6145766940254801176
+      Paw_18: 2860958753551943413
+      Paw_180: -263319546519882953
+      Paw_181: -8770240512137224394
+      Paw_182: -3310070382440525299
+      Paw_183: 3409185087049650531
+      Paw_184: 2854492330543721533
+      Paw_185: 9035018626645123607
+      Paw_186: -7988631728090030796
+      Paw_187: 5354583074362982529
+      Paw_188: -5356997837557109438
+      Paw_19: -5470388869056502709
+      Paw_2: -2140841565567850268
+      Paw_20: 5474168473742151617
+      Paw_21: -5002533929828858291
+      Paw_22: -7579443194413431493
+      Paw_23: -7747968542786752262
+      Paw_24: 6723867341800219181
+      Paw_25: -8713909496018195014
+      Paw_26: -3586557064718647784
+      Paw_27: -2707050753577622295
+      Paw_28: -8554303621061233328
+      Paw_29: 1991272651824007277
+      Paw_3: 6373360000814479550
+      Paw_30: -915505847641789351
+      Paw_31: 6906142005077036077
+      Paw_32: -8765225959380759639
+      Paw_33: -2034416525485230056
+      Paw_34: 6985650596890601813
+      Paw_35: -4925289027476768176
+      Paw_36: 6401665471953698209
+      Paw_37: -4404415296850894890
+      Paw_38: 5061256931623062351
+      Paw_39: -2336448650095970520
+      Paw_4: 1245473090075983919
+      Paw_40: 8922165511180379412
+      Paw_41: 6025822931564670882
+      Paw_42: -8992790033880786925
+      Paw_43: -8916543516326711765
+      Paw_44: 17873682653110604
+      Paw_45: 2181861307774649153
+      Paw_46: -2083073770846535972
+      Paw_47: -1808958035076539437
+      Paw_48: -5082045949853650057
+      Paw_49: 7539642846256697279
+      Paw_5: -2448820469732970532
+      Paw_50: 9130325920218398153
+      Paw_51: 12407893392133444
+      Paw_52: 2432013581909862734
+      Paw_53: 6521847369850155371
+      Paw_54: -4906769334383368810
+      Paw_55: 7632269205283978038
+      Paw_56: -3809555690151461349
+      Paw_57: 531642976051982670
+      Paw_58: 891977298166031001
+      Paw_59: 8986385061092069666
+      Paw_6: 6286881177748468239
+      Paw_60: -1535524237330754717
+      Paw_61: 2799476485318837114
+      Paw_62: -830613701402676438
+      Paw_63: 109317371599979982
+      Paw_64: 2529868201277960232
+      Paw_65: 6858104747995787533
+      Paw_66: -7002725304757572789
+      Paw_67: 1588295638159772769
+      Paw_68: 603807486914753389
+      Paw_69: -7092918790683383357
+      Paw_7: 8768241039326857349
+      Paw_70: -8752333191507060246
+      Paw_71: 9211320630809606316
+      Paw_72: 6042514413435341533
+      Paw_73: -5676427814746139146
+      Paw_74: -3194533147739009484
+      Paw_75: -4554571409832642107
+      Paw_76: -2666679901754705642
+      Paw_77: -1438836176522409293
+      Paw_78: 8789464078650626342
+      Paw_79: -8049220563573030983
+      Paw_8: -3767846741642515429
+      Paw_80: -7501922846013161126
+      Paw_81: -5141367873676735962
+      Paw_82: 7369046206084934160
+      Paw_83: -8660123973546370830
+      Paw_84: -7599218111626825179
+      Paw_85: 4905780896469019248
+      Paw_86: 5572039838194843500
+      Paw_87: -5377263054427248902
+      Paw_88: 3178151358227694145
+      Paw_89: -1017129404517308833
+      Paw_9: 2891764849000443990
+      Paw_90: 2554327390452601784
+      Paw_91: -490601080430962023
+      Paw_92: 4739275522391969053
+      Paw_93: -5599425701240882492
+      Paw_94: -6939808965445203613
+      Paw_95: -4154799379218708415
+      Paw_96: 250328812457762891
+      Paw_97: -2535770842358465868
+      Paw_98: 1359718507925997731
+      Paw_99: -8505253859899833748
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

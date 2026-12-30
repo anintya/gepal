@@ -1,0 +1,3796 @@
+fileFormatVersion: 2
+guid: fc1f6b814c21cbf4bb901d774ab5d527
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 666855092564498837
+    second: koin_0
+  - first:
+      213: -2132198093886081799
+    second: koin_1
+  - first:
+      213: -3374121662624129754
+    second: koin_2
+  - first:
+      213: 5882314505653893780
+    second: koin_3
+  - first:
+      213: 8277033134599223548
+    second: koin_4
+  - first:
+      213: -9076967744579684143
+    second: koin_5
+  - first:
+      213: -6516713805364818196
+    second: koin_6
+  - first:
+      213: -6679624390749211746
+    second: koin_7
+  - first:
+      213: -5736976746154907965
+    second: koin_8
+  - first:
+      213: -5909210539194802450
+    second: koin_9
+  - first:
+      213: -130916912588072258
+    second: koin_10
+  - first:
+      213: 5541179101772703731
+    second: koin_11
+  - first:
+      213: 217893895580532957
+    second: koin_12
+  - first:
+      213: 7607643824803081528
+    second: koin_13
+  - first:
+      213: -5179922998303537401
+    second: koin_14
+  - first:
+      213: 6706494547879441239
+    second: koin_15
+  - first:
+      213: 3395006090949131785
+    second: koin_16
+  - first:
+      213: 2780174177280734988
+    second: koin_17
+  - first:
+      213: -4310602327544595544
+    second: koin_18
+  - first:
+      213: -5172228254667704836
+    second: koin_19
+  - first:
+      213: -3159182540607662882
+    second: koin_20
+  - first:
+      213: -79788887059573014
+    second: koin_21
+  - first:
+      213: 4020540022037502983
+    second: koin_22
+  - first:
+      213: -1506412603634203205
+    second: koin_23
+  - first:
+      213: 224751626113975492
+    second: koin_24
+  - first:
+      213: 385032188587072795
+    second: koin_25
+  - first:
+      213: 7387652760995284009
+    second: koin_26
+  - first:
+      213: -2987058637476718524
+    second: koin_27
+  - first:
+      213: -5218839937223614766
+    second: koin_28
+  - first:
+      213: -5026859816689340195
+    second: koin_29
+  - first:
+      213: 641591336792125259
+    second: koin_30
+  - first:
+      213: -5631900221792276023
+    second: koin_31
+  - first:
+      213: 4004677224897486145
+    second: koin_32
+  - first:
+      213: 4602799355339128291
+    second: koin_33
+  - first:
+      213: 9018702894431099407
+    second: koin_34
+  - first:
+      213: -3496944265967532622
+    second: koin_35
+  - first:
+      213: -2701628157539467188
+    second: koin_36
+  - first:
+      213: -750276416037139180
+    second: koin_37
+  - first:
+      213: 28394264239322564
+    second: koin_38
+  - first:
+      213: -1335172251476930734
+    second: koin_39
+  - first:
+      213: 3637783818820864681
+    second: koin_40
+  - first:
+      213: 5522138976967917627
+    second: koin_41
+  - first:
+      213: 5464586157857217719
+    second: koin_42
+  - first:
+      213: 4567726909847399468
+    second: koin_43
+  - first:
+      213: 2582589170298048288
+    second: koin_44
+  - first:
+      213: -9185377585950812083
+    second: koin_45
+  - first:
+      213: 404343806076383004
+    second: koin_46
+  - first:
+      213: -8284282218582326869
+    second: koin_47
+  - first:
+      213: -585216029536460416
+    second: koin_48
+  - first:
+      213: 4735140538742547785
+    second: koin_49
+  - first:
+      213: -6652085858152410256
+    second: koin_50
+  - first:
+      213: -1080436212176967716
+    second: koin_51
+  - first:
+      213: 7449451901738472902
+    second: koin_52
+  - first:
+      213: 5485231607534422264
+    second: koin_53
+  - first:
+      213: -9098204083176422926
+    second: koin_54
+  - first:
+      213: -8804612096120828029
+    second: koin_55
+  - first:
+      213: -8357197906819517290
+    second: koin_56
+  - first:
+      213: 8800314796371932421
+    second: koin_57
+  - first:
+      213: -5736335775523501452
+    second: koin_58
+  - first:
+      213: -2010700792710924958
+    second: koin_59
+  - first:
+      213: 2279043845863176502
+    second: koin_60
+  - first:
+      213: -2959899342297285593
+    second: koin_61
+  - first:
+      213: -7202522115373804335
+    second: koin_62
+  - first:
+      213: -259646002157887093
+    second: koin_63
+  - first:
+      213: -2241869701580749147
+    second: koin_64
+  - first:
+      213: 5235116333008176292
+    second: koin_65
+  - first:
+      213: -6772653005207075114
+    second: koin_66
+  - first:
+      213: -1987067097412677637
+    second: koin_67
+  - first:
+      213: 3950876322640299214
+    second: koin_68
+  - first:
+      213: 7770827440713104101
+    second: koin_69
+  - first:
+      213: 7612261388168656467
+    second: koin_70
+  - first:
+      213: -588330346890707055
+    second: koin_71
+  - first:
+      213: 42336459855514406
+    second: koin_72
+  - first:
+      213: 535571238626344280
+    second: koin_73
+  - first:
+      213: 2084210774538124559
+    second: koin_74
+  - first:
+      213: -8707979543166671946
+    second: koin_75
+  - first:
+      213: 4626379157570159382
+    second: koin_76
+  - first:
+      213: -9087103941259923130
+    second: koin_77
+  - first:
+      213: -3088746038728058953
+    second: koin_78
+  - first:
+      213: -6213996553259938686
+    second: koin_79
+  - first:
+      213: -2399169610144207065
+    second: koin_80
+  - first:
+      213: 2704507686567343432
+    second: koin_81
+  - first:
+      213: 3853862845665422102
+    second: koin_82
+  - first:
+      213: -3883740081472746916
+    second: koin_83
+  - first:
+      213: 4446160247461786704
+    second: koin_84
+  - first:
+      213: -1632990116994606064
+    second: koin_85
+  - first:
+      213: 7033728365514817856
+    second: koin_86
+  - first:
+      213: -6850567019061580382
+    second: koin_87
+  - first:
+      213: -2107866271119683374
+    second: koin_88
+  - first:
+      213: 1152325544051702872
+    second: koin_89
+  - first:
+      213: 5597583075042353879
+    second: koin_90
+  - first:
+      213: -4562930821893012143
+    second: koin_91
+  - first:
+      213: 7725589868306993495
+    second: koin_92
+  - first:
+      213: -617428701467806304
+    second: koin_93
+  - first:
+      213: 2049381518714254014
+    second: koin_94
+  - first:
+      213: 8946160600707906317
+    second: koin_95
+  - first:
+      213: 3017684598699912965
+    second: koin_96
+  - first:
+      213: -7137648013094220113
+    second: koin_97
+  - first:
+      213: -5093505015456496951
+    second: koin_98
+  - first:
+      213: 8129091487104383291
+    second: koin_99
+  - first:
+      213: 7802091141344460496
+    second: koin_100
+  - first:
+      213: 3076298463169468806
+    second: koin_101
+  - first:
+      213: -1062258804605533207
+    second: koin_102
+  - first:
+      213: -8263931291079626306
+    second: koin_103
+  - first:
+      213: -1639084878772709809
+    second: koin_104
+  - first:
+      213: 420022189509768291
+    second: koin_105
+  - first:
+      213: -1269272458646328746
+    second: koin_106
+  - first:
+      213: 4854505533633411343
+    second: koin_107
+  - first:
+      213: 6000734151066214234
+    second: koin_108
+  - first:
+      213: -6751263571769616913
+    second: koin_109
+  - first:
+      213: 1321685335568887236
+    second: koin_110
+  - first:
+      213: 6851327787142898048
+    second: koin_111
+  - first:
+      213: 7376203054353883468
+    second: koin_112
+  - first:
+      213: -6860548737323108920
+    second: koin_113
+  - first:
+      213: -2946116105234398144
+    second: koin_114
+  - first:
+      213: -6916418385568513629
+    second: koin_115
+  - first:
+      213: -3385254873775300053
+    second: koin_116
+  - first:
+      213: 7018060195754667879
+    second: koin_117
+  - first:
+      213: -995282373093301238
+    second: koin_118
+  - first:
+      213: -8541587497098802745
+    second: koin_119
+  - first:
+      213: -1336911512793311393
+    second: koin_120
+  - first:
+      213: -4273144101081032312
+    second: koin_121
+  - first:
+      213: 250273289981338286
+    second: koin_122
+  - first:
+      213: 6488130341008052305
+    second: koin_123
+  - first:
+      213: -807305784582953595
+    second: koin_124
+  - first:
+      213: 5718176379704515448
+    second: koin_125
+  - first:
+      213: -970687256775557183
+    second: koin_126
+  - first:
+      213: -856955852623163855
+    second: koin_127
+  - first:
+      213: 8210583929152132524
+    second: koin_128
+  - first:
+      213: -2877301573250080638
+    second: koin_129
+  - first:
+      213: -8153012237388559150
+    second: koin_130
+  - first:
+      213: 5713590612554855462
+    second: koin_131
+  - first:
+      213: 1921718255570226338
+    second: koin_132
+  - first:
+      213: -6731853835414442232
+    second: koin_133
+  - first:
+      213: -3912497766640595419
+    second: koin_134
+  - first:
+      213: 2428373405482240042
+    second: koin_135
+  - first:
+      213: 195987377351561198
+    second: koin_136
+  - first:
+      213: 515825041476576853
+    second: koin_137
+  - first:
+      213: -6611302473659597150
+    second: koin_138
+  - first:
+      213: 3894683826032045589
+    second: koin_139
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: koin_0
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 0
+        width: 1726
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59997fc6c25214900800000000000000
+      internalID: 666855092564498837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_1
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 2028
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4b7276129e862e0800000000000000
+      internalID: -2132198093886081799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_2
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 2037
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d96568936bc21d0800000000000000
+      internalID: -3374121662624129754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_3
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 2032
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ab0a680ed22a150800000000000000
+      internalID: 5882314505653893780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_4
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 2037
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8bce548cdedd270800000000000000
+      internalID: 8277033134599223548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_5
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 2033
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d836aa9de1280280800000000000000
+      internalID: -9076967744579684143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_6
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 2037
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee8850325bff85a0800000000000000
+      internalID: -6516713805364818196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_7
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 2026
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93bb5cb1053d43a0800000000000000
+      internalID: -6679624390749211746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_8
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 2037
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6a2c09b0a2260b0800000000000000
+      internalID: -5736976746154907965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_9
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 2030
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee9c4ca2544efda0800000000000000
+      internalID: -5909210539194802450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_10
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 2033
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebad81af2c3ee2ef0800000000000000
+      internalID: -130916912588072258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_11
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 2008
+        width: 64
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7eafdd80936ec40800000000000000
+      internalID: 5541179101772703731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_12
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 2031
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0cdc4f75d160300800000000000000
+      internalID: 217893895580532957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_13
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 1805
+        width: 260
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83de41b60c7c39960800000000000000
+      internalID: 7607643824803081528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_14
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 2023
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707cd3a3a773d18b0800000000000000
+      internalID: -5179922998303537401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_15
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 2017
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753b27e3241421d50800000000000000
+      internalID: 6706494547879441239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_16
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 2027
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e7f4d5d0c7d1f20800000000000000
+      internalID: 3395006090949131785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_17
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 2014
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07388a2fa9259620800000000000000
+      internalID: 2780174177280734988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_18
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 2028
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab7bba850aad24c0800000000000000
+      internalID: -4310602327544595544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_19
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 2005
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5fa475ecd8838b0800000000000000
+      internalID: -5172228254667704836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_20
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2028
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4d676a7345824d0800000000000000
+      internalID: -3159182540607662882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_21
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 2013
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae65ac11e6884eef0800000000000000
+      internalID: -79788887059573014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_22
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 2005
+        width: 50
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c59ca29d3dbc730800000000000000
+      internalID: 4020540022037502983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_23
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 2019
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb54633e7b5281be0800000000000000
+      internalID: -1506412603634203205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_24
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 2026
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c40735c96a7e1300800000000000000
+      internalID: 224751626113975492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_25
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 1994
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1dd2db4cb8e75500800000000000000
+      internalID: 385032188587072795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_26
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 2008
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924ce0f6b07368660800000000000000
+      internalID: 7387652760995284009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_27
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 2006
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44810fdcef5db86d0800000000000000
+      internalID: -2987058637476718524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_28
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1992
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de1a2a4ab4f297b0800000000000000
+      internalID: -5218839937223614766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_29
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 1989
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0fb8251a10d3ab0800000000000000
+      internalID: -5026859816689340195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_30
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 1998
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f6678ebe367e800800000000000000
+      internalID: 641591336792125259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_31
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 1995
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1b0ad569877d1b0800000000000000
+      internalID: -5631900221792276023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_32
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 2000
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d9c16e7b8739730800000000000000
+      internalID: 4004677224897486145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_33
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 1996
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3edb26380ad60ef30800000000000000
+      internalID: 4602799355339128291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_34
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 1935
+        width: 77
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a5a55df7ed82d70800000000000000
+      internalID: 9018702894431099407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_35
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1989
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b58aabb7bb587fc0800000000000000
+      internalID: -3496944265967532622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_36
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 1959
+        width: 18
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40caaa2183e18ad0800000000000000
+      internalID: -2701628157539467188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_37
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 1981
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41dc0c2239b7695f0800000000000000
+      internalID: -750276416037139180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_38
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 1993
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5b4a1de60e46000800000000000000
+      internalID: 28394264239322564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_39
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1983
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f42cc49e3887de0800000000000000
+      internalID: -1335172251476930734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_40
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 1981
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa4b720c110c7230800000000000000
+      internalID: 3637783818820864681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_41
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 1936
+        width: 10
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30038a542492ac40800000000000000
+      internalID: 5522138976967917627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 332
+        height: 1705
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc989f682c16db40800000000000000
+      internalID: 5464586157857217719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_43
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 1655
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c62747c63d36f30800000000000000
+      internalID: 4567726909847399468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_44
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 1655
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02fc260da2337d320800000000000000
+      internalID: 2582589170298048288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_45
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 1655
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48119570cbf68080800000000000000
+      internalID: -9185377585950812083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_46
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 1655
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1fef40ac848c9500800000000000000
+      internalID: 404343806076383004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_47
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 1655
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1c056d631580d80800000000000000
+      internalID: -8284282218582326869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_48
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 1661
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0816d9a2f15e0e7f0800000000000000
+      internalID: -585216029536460416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_49
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 1653
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9452d4d6b3996b140800000000000000
+      internalID: 4735140538742547785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_50
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1649
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0731d61082b0fa3a0800000000000000
+      internalID: -6652085858152410256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_51
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1346
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd729ba4df48101f0800000000000000
+      internalID: -1080436212176967716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_52
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1345
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5da762905c16760800000000000000
+      internalID: 7449451901738472902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_53
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 952
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f885d5c5157f1c40800000000000000
+      internalID: 5485231607534422264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_54
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 924
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1c248379facb180800000000000000
+      internalID: -9098204083176422926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_55
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 912
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f4c9982fbbfc580800000000000000
+      internalID: -8804612096120828029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_56
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 915
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694726638c4450c80800000000000000
+      internalID: -8357197906819517290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_57
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 895
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505fc556eaff02a70800000000000000
+      internalID: 8800314796371932421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_58
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 906
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a8e8b21017460b0800000000000000
+      internalID: -5736335775523501452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_59
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 907
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2657edc384e8814e0800000000000000
+      internalID: -2010700792710924958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_60
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 883
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639f63c8d4ac0af10800000000000000
+      internalID: 2279043845863176502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_61
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 877
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c357bfa335ce6d0800000000000000
+      internalID: -2959899342297285593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_62
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 877
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4df32fb408b0c90800000000000000
+      internalID: -7202522115373804335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_63
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 867
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b816702365d856cf0800000000000000
+      internalID: -259646002157887093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_64
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 858
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a68194626743e0e0800000000000000
+      internalID: -2241869701580749147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_65
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 859
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a44cca619ed6a840800000000000000
+      internalID: 5235116333008176292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 837
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d686ad89f3b202a0800000000000000
+      internalID: -6772653005207075114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_67
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 843
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffc9d9b0058c64e0800000000000000
+      internalID: -1987067097412677637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_68
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 837
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec40a72351554d630800000000000000
+      internalID: 3950876322640299214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_69
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 833
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eaff8eb26687db60800000000000000
+      internalID: 7770827440713104101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_70
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 834
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356f63ba66f24a960800000000000000
+      internalID: 7612261388168656467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_71
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 836
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f3ff6aaa4d5d7f0800000000000000
+      internalID: -588330346890707055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_72
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 788
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b4cb239c8669000800000000000000
+      internalID: 42336459855514406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_73
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 769
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d3d36343bbe6700800000000000000
+      internalID: 535571238626344280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_74
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 708
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0df26528aa9cec10800000000000000
+      internalID: 2084210774538124559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_75
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 713
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3ae2a0eba072780800000000000000
+      internalID: -8707979543166671946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_76
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 391
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6138d3b0553343040800000000000000
+      internalID: 4626379157570159382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_77
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 354
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64176286c1f14e180800000000000000
+      internalID: -9087103941259923130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_78
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 355
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b71838b7d19225d0800000000000000
+      internalID: -3088746038728058953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_79
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 360
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c8077de0373c9a0800000000000000
+      internalID: -6213996553259938686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_80
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 356
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f217f63ff64bed0800000000000000
+      internalID: -2399169610144207065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_81
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 321
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845f82e6967588520800000000000000
+      internalID: 2704507686567343432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_82
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 330
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ba6f8e6dbab7530800000000000000
+      internalID: 3853862845665422102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_83
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 293
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5acedb09fe2a1ac0800000000000000
+      internalID: -3883740081472746916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_84
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 317
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0543c64303fe3bd30800000000000000
+      internalID: 4446160247461786704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_85
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 321
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c10daf3247659e0800000000000000
+      internalID: -1632990116994606064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_86
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 313
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0418911aea2dc9160800000000000000
+      internalID: 7033728365514817856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_87
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 312
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ade3de8795ede0a0800000000000000
+      internalID: -6850567019061580382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_88
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 301
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d052eb5bca5fb2e0800000000000000
+      internalID: -2107866271119683374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_89
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 300
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c7fce1af1edff00800000000000000
+      internalID: 1152325544051702872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_90
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 296
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d263a4462c9ead40800000000000000
+      internalID: 5597583075042353879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_91
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 289
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155c26ac7963da0c0800000000000000
+      internalID: -4562930821893012143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_92
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 287
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7519bc4ad0fc63b60800000000000000
+      internalID: 7725589868306993495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_93
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 290
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a571e60ed37e67f0800000000000000
+      internalID: -617428701467806304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_94
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 268
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2b63812add07c10800000000000000
+      internalID: 2049381518714254014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_95
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 266
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b3ac4eaa5272c70800000000000000
+      internalID: 8946160600707906317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_96
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 272
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50feca57728f0e920800000000000000
+      internalID: 3017684598699912965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_97
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 263
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae0fbfe2faf1fc90800000000000000
+      internalID: -7137648013094220113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_98
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 263
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c28b0ccc2c3059b0800000000000000
+      internalID: -5093505015456496951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_99
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 253
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39328343a550d070800000000000000
+      internalID: 8129091487104383291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_100
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 246
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0defe094e88964c60800000000000000
+      internalID: 7802091141344460496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_101
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 244
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689db40472531ba20800000000000000
+      internalID: 3076298463169468806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_102
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 245
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3c4fbce391241f0800000000000000
+      internalID: -1062258804605533207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_103
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 232
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1b6f2664e905d80800000000000000
+      internalID: -8263931291079626306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_104
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 238
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46d90cacfcc049e0800000000000000
+      internalID: -1639084878772709809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_105
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 235
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364f28bb4f734d500800000000000000
+      internalID: 420022189509768291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_106
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 205
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ae23b7c63a26ee0800000000000000
+      internalID: -1269272458646328746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_107
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 206
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f093364001bae5340800000000000000
+      internalID: 4854505533633411343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_108
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 204
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f5bd9cae3e64350800000000000000
+      internalID: 6000734151066214234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_109
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 195
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe513ab1d81be42a0800000000000000
+      internalID: -6751263571769616913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_110
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 195
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd2d636fc1975210800000000000000
+      internalID: 1321685335568887236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_111
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 181
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0816a60925ec41f50800000000000000
+      internalID: 6851327787142898048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_112
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 182
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c412aedd8998d5660800000000000000
+      internalID: 7376203054353883468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_113
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 169
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5f99ba54f6ac0a0800000000000000
+      internalID: -6860548737323108920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_114
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 163
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0444270f20b4d17d0800000000000000
+      internalID: -2946116105234398144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_115
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 147
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a145328f12f300a0800000000000000
+      internalID: -6916418385568513629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_116
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 144
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22a67ec0a82501d0800000000000000
+      internalID: -3385254873775300053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_117
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 141
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76fe3449098256160800000000000000
+      internalID: 7018060195754667879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_118
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 133
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04e09474fb0032f0800000000000000
+      internalID: -995282373093301238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_119
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 145
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c902893d6f267980800000000000000
+      internalID: -8541587497098802745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_120
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 133
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5713d7ff06527de0800000000000000
+      internalID: -1336911512793311393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_121
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 130
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8895205841eb2b4c0800000000000000
+      internalID: -4273144101081032312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_122
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 122
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea22b123b36297300800000000000000
+      internalID: 250273289981338286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_123
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15018386b287a0a50800000000000000
+      internalID: 6488130341008052305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_124
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 113
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585a0dc8aafdbc4f0800000000000000
+      internalID: -807305784582953595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_125
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 105
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b11530f1b0b5f40800000000000000
+      internalID: 5718176379704515448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_126
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 88
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cff4e7351d6782f0800000000000000
+      internalID: -970687256775557183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_127
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 66
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e4430413b7b14f0800000000000000
+      internalID: -856955852623163855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_128
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 65
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5d4aff49ad1f170800000000000000
+      internalID: 8210583929152132524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_129
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 69
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280a1c6b675c118d0800000000000000
+      internalID: -2877301573250080638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_130
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 55
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dcca0d019eaade80800000000000000
+      internalID: -8153012237388559150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_131
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 54
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624b655e360ca4f40800000000000000
+      internalID: 5713590612554855462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_132
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 41
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac85ad52905baa10800000000000000
+      internalID: 1921718255570226338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_133
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 18
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f65448a96a392a0800000000000000
+      internalID: -6731853835414442232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_134
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 14
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ec0e2b20404b9c0800000000000000
+      internalID: -3912497766640595419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_135
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 10
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2846c70fb053b120800000000000000
+      internalID: 2428373405482240042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_136
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef00873b7948b200800000000000000
+      internalID: 195987377351561198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_137
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 0
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556667b6424982700800000000000000
+      internalID: 515825041476576853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_138
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aebbdaad6fef34a0800000000000000
+      internalID: -6611302473659597150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koin_139
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e691b0e42bc0630800000000000000
+      internalID: 3894683826032045589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      koin_0: 666855092564498837
+      koin_1: -2132198093886081799
+      koin_10: -130916912588072258
+      koin_100: 7802091141344460496
+      koin_101: 3076298463169468806
+      koin_102: -1062258804605533207
+      koin_103: -8263931291079626306
+      koin_104: -1639084878772709809
+      koin_105: 420022189509768291
+      koin_106: -1269272458646328746
+      koin_107: 4854505533633411343
+      koin_108: 6000734151066214234
+      koin_109: -6751263571769616913
+      koin_11: 5541179101772703731
+      koin_110: 1321685335568887236
+      koin_111: 6851327787142898048
+      koin_112: 7376203054353883468
+      koin_113: -6860548737323108920
+      koin_114: -2946116105234398144
+      koin_115: -6916418385568513629
+      koin_116: -3385254873775300053
+      koin_117: 7018060195754667879
+      koin_118: -995282373093301238
+      koin_119: -8541587497098802745
+      koin_12: 217893895580532957
+      koin_120: -1336911512793311393
+      koin_121: -4273144101081032312
+      koin_122: 250273289981338286
+      koin_123: 6488130341008052305
+      koin_124: -807305784582953595
+      koin_125: 5718176379704515448
+      koin_126: -970687256775557183
+      koin_127: -856955852623163855
+      koin_128: 8210583929152132524
+      koin_129: -2877301573250080638
+      koin_13: 7607643824803081528
+      koin_130: -8153012237388559150
+      koin_131: 5713590612554855462
+      koin_132: 1921718255570226338
+      koin_133: -6731853835414442232
+      koin_134: -3912497766640595419
+      koin_135: 2428373405482240042
+      koin_136: 195987377351561198
+      koin_137: 515825041476576853
+      koin_138: -6611302473659597150
+      koin_139: 3894683826032045589
+      koin_14: -5179922998303537401
+      koin_15: 6706494547879441239
+      koin_16: 3395006090949131785
+      koin_17: 2780174177280734988
+      koin_18: -4310602327544595544
+      koin_19: -5172228254667704836
+      koin_2: -3374121662624129754
+      koin_20: -3159182540607662882
+      koin_21: -79788887059573014
+      koin_22: 4020540022037502983
+      koin_23: -1506412603634203205
+      koin_24: 224751626113975492
+      koin_25: 385032188587072795
+      koin_26: 7387652760995284009
+      koin_27: -2987058637476718524
+      koin_28: -5218839937223614766
+      koin_29: -5026859816689340195
+      koin_3: 5882314505653893780
+      koin_30: 641591336792125259
+      koin_31: -5631900221792276023
+      koin_32: 4004677224897486145
+      koin_33: 4602799355339128291
+      koin_34: 9018702894431099407
+      koin_35: -3496944265967532622
+      koin_36: -2701628157539467188
+      koin_37: -750276416037139180
+      koin_38: 28394264239322564
+      koin_39: -1335172251476930734
+      koin_4: 8277033134599223548
+      koin_40: 3637783818820864681
+      koin_41: 5522138976967917627
+      koin_42: 5464586157857217719
+      koin_43: 4567726909847399468
+      koin_44: 2582589170298048288
+      koin_45: -9185377585950812083
+      koin_46: 404343806076383004
+      koin_47: -8284282218582326869
+      koin_48: -585216029536460416
+      koin_49: 4735140538742547785
+      koin_5: -9076967744579684143
+      koin_50: -6652085858152410256
+      koin_51: -1080436212176967716
+      koin_52: 7449451901738472902
+      koin_53: 5485231607534422264
+      koin_54: -9098204083176422926
+      koin_55: -8804612096120828029
+      koin_56: -8357197906819517290
+      koin_57: 8800314796371932421
+      koin_58: -5736335775523501452
+      koin_59: -2010700792710924958
+      koin_6: -6516713805364818196
+      koin_60: 2279043845863176502
+      koin_61: -2959899342297285593
+      koin_62: -7202522115373804335
+      koin_63: -259646002157887093
+      koin_64: -2241869701580749147
+      koin_65: 5235116333008176292
+      koin_66: -6772653005207075114
+      koin_67: -1987067097412677637
+      koin_68: 3950876322640299214
+      koin_69: 7770827440713104101
+      koin_7: -6679624390749211746
+      koin_70: 7612261388168656467
+      koin_71: -588330346890707055
+      koin_72: 42336459855514406
+      koin_73: 535571238626344280
+      koin_74: 2084210774538124559
+      koin_75: -8707979543166671946
+      koin_76: 4626379157570159382
+      koin_77: -9087103941259923130
+      koin_78: -3088746038728058953
+      koin_79: -6213996553259938686
+      koin_8: -5736976746154907965
+      koin_80: -2399169610144207065
+      koin_81: 2704507686567343432
+      koin_82: 3853862845665422102
+      koin_83: -3883740081472746916
+      koin_84: 4446160247461786704
+      koin_85: -1632990116994606064
+      koin_86: 7033728365514817856
+      koin_87: -6850567019061580382
+      koin_88: -2107866271119683374
+      koin_89: 1152325544051702872
+      koin_9: -5909210539194802450
+      koin_90: 5597583075042353879
+      koin_91: -4562930821893012143
+      koin_92: 7725589868306993495
+      koin_93: -617428701467806304
+      koin_94: 2049381518714254014
+      koin_95: 8946160600707906317
+      koin_96: 3017684598699912965
+      koin_97: -7137648013094220113
+      koin_98: -5093505015456496951
+      koin_99: 8129091487104383291
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

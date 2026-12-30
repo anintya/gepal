@@ -1,0 +1,4394 @@
+fileFormatVersion: 2
+guid: 656743bab32e21145b5ac0bf5f9f4c12
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2650673943798415400
+    second: Serpihan_Plastik_0
+  - first:
+      213: -4585308208699468363
+    second: Serpihan_Plastik_1
+  - first:
+      213: 7573609117065214016
+    second: Serpihan_Plastik_2
+  - first:
+      213: 8096735831480317627
+    second: Serpihan_Plastik_3
+  - first:
+      213: 171999918535231305
+    second: Serpihan_Plastik_4
+  - first:
+      213: 6959240803317327419
+    second: Serpihan_Plastik_5
+  - first:
+      213: -7792643349098044586
+    second: Serpihan_Plastik_6
+  - first:
+      213: -7820687919638385697
+    second: Serpihan_Plastik_7
+  - first:
+      213: 8815967190029068973
+    second: Serpihan_Plastik_8
+  - first:
+      213: 2622306110550761083
+    second: Serpihan_Plastik_9
+  - first:
+      213: 3996923884429188799
+    second: Serpihan_Plastik_10
+  - first:
+      213: 1114724610869435073
+    second: Serpihan_Plastik_11
+  - first:
+      213: 6543739681221222262
+    second: Serpihan_Plastik_12
+  - first:
+      213: 5334418865447263328
+    second: Serpihan_Plastik_13
+  - first:
+      213: -8817789951946404939
+    second: Serpihan_Plastik_14
+  - first:
+      213: -4886381819970849451
+    second: Serpihan_Plastik_15
+  - first:
+      213: 5577390717457128691
+    second: Serpihan_Plastik_16
+  - first:
+      213: 4763681785042855989
+    second: Serpihan_Plastik_17
+  - first:
+      213: 5417243599692637389
+    second: Serpihan_Plastik_18
+  - first:
+      213: -4838149329997121906
+    second: Serpihan_Plastik_19
+  - first:
+      213: -5163102824552013771
+    second: Serpihan_Plastik_20
+  - first:
+      213: -2510372404616422330
+    second: Serpihan_Plastik_21
+  - first:
+      213: -1422710369233211735
+    second: Serpihan_Plastik_22
+  - first:
+      213: -8425557936820775488
+    second: Serpihan_Plastik_23
+  - first:
+      213: 5048125054445810104
+    second: Serpihan_Plastik_24
+  - first:
+      213: -4466429063480170277
+    second: Serpihan_Plastik_25
+  - first:
+      213: 8109672356605139645
+    second: Serpihan_Plastik_26
+  - first:
+      213: 3383699697262045157
+    second: Serpihan_Plastik_27
+  - first:
+      213: -5791996260807276381
+    second: Serpihan_Plastik_28
+  - first:
+      213: 1254454654525980816
+    second: Serpihan_Plastik_29
+  - first:
+      213: -3711784143851378179
+    second: Serpihan_Plastik_30
+  - first:
+      213: -336196485482023776
+    second: Serpihan_Plastik_31
+  - first:
+      213: 7161286562931257706
+    second: Serpihan_Plastik_32
+  - first:
+      213: 4201273324894077509
+    second: Serpihan_Plastik_33
+  - first:
+      213: 6083437576101782940
+    second: Serpihan_Plastik_34
+  - first:
+      213: 7941844579303251723
+    second: Serpihan_Plastik_35
+  - first:
+      213: -7238662466165293902
+    second: Serpihan_Plastik_36
+  - first:
+      213: -8310881972847652908
+    second: Serpihan_Plastik_37
+  - first:
+      213: 5197586014942414869
+    second: Serpihan_Plastik_38
+  - first:
+      213: -6972085048132839802
+    second: Serpihan_Plastik_39
+  - first:
+      213: -8225900408011996958
+    second: Serpihan_Plastik_40
+  - first:
+      213: 7658231101369954458
+    second: Serpihan_Plastik_41
+  - first:
+      213: -2291910666105789007
+    second: Serpihan_Plastik_42
+  - first:
+      213: 3052873531399191858
+    second: Serpihan_Plastik_43
+  - first:
+      213: -1275681862616391632
+    second: Serpihan_Plastik_44
+  - first:
+      213: 1118534601246106160
+    second: Serpihan_Plastik_45
+  - first:
+      213: -735994905796238347
+    second: Serpihan_Plastik_46
+  - first:
+      213: 8789606838922739365
+    second: Serpihan_Plastik_47
+  - first:
+      213: 7793172379146697466
+    second: Serpihan_Plastik_48
+  - first:
+      213: -7713512085094112327
+    second: Serpihan_Plastik_49
+  - first:
+      213: 1695312549435668376
+    second: Serpihan_Plastik_50
+  - first:
+      213: 1577879599311853598
+    second: Serpihan_Plastik_51
+  - first:
+      213: 5237745320172815399
+    second: Serpihan_Plastik_52
+  - first:
+      213: -614185285510016164
+    second: Serpihan_Plastik_53
+  - first:
+      213: 4904169397476502084
+    second: Serpihan_Plastik_54
+  - first:
+      213: 4722350266043269852
+    second: Serpihan_Plastik_55
+  - first:
+      213: -3239930631821392744
+    second: Serpihan_Plastik_56
+  - first:
+      213: 2041877152121588440
+    second: Serpihan_Plastik_57
+  - first:
+      213: 7987061274077427531
+    second: Serpihan_Plastik_58
+  - first:
+      213: 1797940448669357610
+    second: Serpihan_Plastik_59
+  - first:
+      213: -1836304198582718874
+    second: Serpihan_Plastik_60
+  - first:
+      213: -6389683664878273849
+    second: Serpihan_Plastik_61
+  - first:
+      213: -7692962338866005018
+    second: Serpihan_Plastik_62
+  - first:
+      213: 7397156420810584371
+    second: Serpihan_Plastik_63
+  - first:
+      213: 1041660021710788688
+    second: Serpihan_Plastik_64
+  - first:
+      213: -9147572549619465270
+    second: Serpihan_Plastik_65
+  - first:
+      213: -3035972506039477605
+    second: Serpihan_Plastik_66
+  - first:
+      213: -6927925742318263016
+    second: Serpihan_Plastik_67
+  - first:
+      213: 6950977020431089145
+    second: Serpihan_Plastik_68
+  - first:
+      213: 4934856972148522914
+    second: Serpihan_Plastik_69
+  - first:
+      213: -3675415269407832275
+    second: Serpihan_Plastik_70
+  - first:
+      213: 5763462465162739143
+    second: Serpihan_Plastik_71
+  - first:
+      213: -2982078526049656596
+    second: Serpihan_Plastik_72
+  - first:
+      213: 2178364183750146884
+    second: Serpihan_Plastik_73
+  - first:
+      213: 2749369912761412104
+    second: Serpihan_Plastik_74
+  - first:
+      213: -6998206335815366414
+    second: Serpihan_Plastik_75
+  - first:
+      213: -6466415876576830492
+    second: Serpihan_Plastik_76
+  - first:
+      213: -177391867348652801
+    second: Serpihan_Plastik_77
+  - first:
+      213: -2544163920349787281
+    second: Serpihan_Plastik_78
+  - first:
+      213: 5548263684829626726
+    second: Serpihan_Plastik_79
+  - first:
+      213: 6759421368716282668
+    second: Serpihan_Plastik_80
+  - first:
+      213: -3887142544828933398
+    second: Serpihan_Plastik_81
+  - first:
+      213: 1484117628417555277
+    second: Serpihan_Plastik_82
+  - first:
+      213: -9013462900156303044
+    second: Serpihan_Plastik_83
+  - first:
+      213: 8564637963250647180
+    second: Serpihan_Plastik_84
+  - first:
+      213: -6125452942855686482
+    second: Serpihan_Plastik_85
+  - first:
+      213: -3184965403607704883
+    second: Serpihan_Plastik_86
+  - first:
+      213: -7220488931713426073
+    second: Serpihan_Plastik_87
+  - first:
+      213: 377127021816868456
+    second: Serpihan_Plastik_88
+  - first:
+      213: 6551252208865742983
+    second: Serpihan_Plastik_89
+  - first:
+      213: 2452331307629464283
+    second: Serpihan_Plastik_90
+  - first:
+      213: 2417441229847688704
+    second: Serpihan_Plastik_91
+  - first:
+      213: 9080737088210675801
+    second: Serpihan_Plastik_92
+  - first:
+      213: -134726433110804568
+    second: Serpihan_Plastik_93
+  - first:
+      213: -1206336529292125606
+    second: Serpihan_Plastik_94
+  - first:
+      213: -6312292258934185231
+    second: Serpihan_Plastik_95
+  - first:
+      213: 277880489616218900
+    second: Serpihan_Plastik_96
+  - first:
+      213: 3388599778723126702
+    second: Serpihan_Plastik_97
+  - first:
+      213: 2388456765671820871
+    second: Serpihan_Plastik_98
+  - first:
+      213: -5103659682200181308
+    second: Serpihan_Plastik_99
+  - first:
+      213: -6900204591707624637
+    second: Serpihan_Plastik_100
+  - first:
+      213: 996918635967685343
+    second: Serpihan_Plastik_101
+  - first:
+      213: -1813575328939155692
+    second: Serpihan_Plastik_102
+  - first:
+      213: -4883020717638931899
+    second: Serpihan_Plastik_103
+  - first:
+      213: -8240581498040137073
+    second: Serpihan_Plastik_104
+  - first:
+      213: 916034034551097984
+    second: Serpihan_Plastik_105
+  - first:
+      213: 8973361780564462583
+    second: Serpihan_Plastik_106
+  - first:
+      213: -1118510593838249043
+    second: Serpihan_Plastik_107
+  - first:
+      213: -545045112627743571
+    second: Serpihan_Plastik_108
+  - first:
+      213: 4369404362275124127
+    second: Serpihan_Plastik_109
+  - first:
+      213: -247816539418268585
+    second: Serpihan_Plastik_110
+  - first:
+      213: -8092886397556842122
+    second: Serpihan_Plastik_111
+  - first:
+      213: 5690833316554854720
+    second: Serpihan_Plastik_112
+  - first:
+      213: -6247547745047750276
+    second: Serpihan_Plastik_113
+  - first:
+      213: 4890028866120145439
+    second: Serpihan_Plastik_114
+  - first:
+      213: 5362240921786306381
+    second: Serpihan_Plastik_115
+  - first:
+      213: 7521593217667611429
+    second: Serpihan_Plastik_116
+  - first:
+      213: -2343547495798837290
+    second: Serpihan_Plastik_117
+  - first:
+      213: -4420264344651371823
+    second: Serpihan_Plastik_118
+  - first:
+      213: -3609420981152785103
+    second: Serpihan_Plastik_119
+  - first:
+      213: -154924311698410646
+    second: Serpihan_Plastik_120
+  - first:
+      213: 4152177178329422796
+    second: Serpihan_Plastik_121
+  - first:
+      213: 4367849617019292559
+    second: Serpihan_Plastik_122
+  - first:
+      213: -1028891935407648014
+    second: Serpihan_Plastik_123
+  - first:
+      213: -5202032080465788107
+    second: Serpihan_Plastik_124
+  - first:
+      213: -6023638612048701438
+    second: Serpihan_Plastik_125
+  - first:
+      213: -1292112035190286122
+    second: Serpihan_Plastik_126
+  - first:
+      213: -5699566207446535886
+    second: Serpihan_Plastik_127
+  - first:
+      213: -6168490024095602684
+    second: Serpihan_Plastik_128
+  - first:
+      213: -1660580950906678123
+    second: Serpihan_Plastik_129
+  - first:
+      213: -8412400451884833695
+    second: Serpihan_Plastik_130
+  - first:
+      213: 7273341924518572136
+    second: Serpihan_Plastik_131
+  - first:
+      213: -3702536803218333617
+    second: Serpihan_Plastik_132
+  - first:
+      213: 8748267369147021083
+    second: Serpihan_Plastik_133
+  - first:
+      213: 2144194258676298832
+    second: Serpihan_Plastik_134
+  - first:
+      213: 2206099228451334165
+    second: Serpihan_Plastik_135
+  - first:
+      213: 6540260969273583866
+    second: Serpihan_Plastik_136
+  - first:
+      213: 5487115951811911655
+    second: Serpihan_Plastik_137
+  - first:
+      213: 737713894234788129
+    second: Serpihan_Plastik_138
+  - first:
+      213: -7167195365685702931
+    second: Serpihan_Plastik_139
+  - first:
+      213: 1356009729810133350
+    second: Serpihan_Plastik_140
+  - first:
+      213: 731919154146048001
+    second: Serpihan_Plastik_141
+  - first:
+      213: 5544244265229066224
+    second: Serpihan_Plastik_142
+  - first:
+      213: 5749289035680725383
+    second: Serpihan_Plastik_143
+  - first:
+      213: -154494760119651220
+    second: Serpihan_Plastik_144
+  - first:
+      213: 9201183841194807788
+    second: Serpihan_Plastik_145
+  - first:
+      213: -4559523060973141490
+    second: Serpihan_Plastik_146
+  - first:
+      213: -5198373351874689821
+    second: Serpihan_Plastik_147
+  - first:
+      213: -2131438898528244976
+    second: Serpihan_Plastik_148
+  - first:
+      213: -3084495463543474530
+    second: Serpihan_Plastik_149
+  - first:
+      213: 6460944826451794425
+    second: Serpihan_Plastik_150
+  - first:
+      213: 1572212229900597702
+    second: Serpihan_Plastik_151
+  - first:
+      213: 4485360157868764723
+    second: Serpihan_Plastik_152
+  - first:
+      213: -2757459411563153016
+    second: Serpihan_Plastik_153
+  - first:
+      213: -1750282197161848149
+    second: Serpihan_Plastik_154
+  - first:
+      213: 3743685227481535109
+    second: Serpihan_Plastik_155
+  - first:
+      213: -1570880468653858395
+    second: Serpihan_Plastik_156
+  - first:
+      213: -3813971694276735346
+    second: Serpihan_Plastik_157
+  - first:
+      213: -6420332630249094018
+    second: Serpihan_Plastik_158
+  - first:
+      213: -5512370249481341109
+    second: Serpihan_Plastik_159
+  - first:
+      213: 1109501800901982069
+    second: Serpihan_Plastik_160
+  - first:
+      213: -7957886750440327673
+    second: Serpihan_Plastik_161
+  - first:
+      213: 240762340513394253
+    second: Serpihan_Plastik_162
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Serpihan_Plastik_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1984
+        width: 304
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8200d7378e519c420800000000000000
+      internalID: 2650673943798415400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_1
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 2001
+        width: 378
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b519ca6a76bd50c0800000000000000
+      internalID: -4585308208699468363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_2
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 0
+        width: 505
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048f4528d5dda1960800000000000000
+      internalID: 7573609117065214016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_3
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 2024
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6bf8327526d5070800000000000000
+      internalID: 8096735831480317627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1129
+        height: 1604
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94740bdb301136200800000000000000
+      internalID: 171999918535231305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 657
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36222493a0349060800000000000000
+      internalID: 6959240803317327419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 651
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65363b34928fad390800000000000000
+      internalID: -7792643349098044586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 34
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbe3cad5c5577390800000000000000
+      internalID: -7820687919638385697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 48
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa6e29437b985a70800000000000000
+      internalID: 8815967190029068973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_9
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 144
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ed6b3938d446420800000000000000
+      internalID: 2622306110550761083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_10
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 106
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe1da5a81de77730800000000000000
+      internalID: 3996923884429188799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_11
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 32
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca1245a02c487f00800000000000000
+      internalID: 1114724610869435073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_12
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 690
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f91d1e19800da50800000000000000
+      internalID: 6543739681221222262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_13
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 337
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c5026f1b9a70a40800000000000000
+      internalID: 5334418865447263328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_14
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 674
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbc932e1cae0a580800000000000000
+      internalID: -8817789951946404939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_15
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 660
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555f5b7bf95103cb0800000000000000
+      internalID: -4886381819970849451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_16
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 670
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fcd797ae4fd66d40800000000000000
+      internalID: 5577390717457128691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_17
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 36
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5386a7c285ffb1240800000000000000
+      internalID: 4763681785042855989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_18
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 23
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc420752a5aed2b40800000000000000
+      internalID: 5417243599692637389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_19
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 690
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e863a3761d07bdcb0800000000000000
+      internalID: -4838149329997121906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_20
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 30
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530e2cb1659f858b0800000000000000
+      internalID: -5163102824552013771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_21
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 96
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c15e8399d592dd0800000000000000
+      internalID: -2510372404616422330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_22
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 16
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aee69ff474814ce0800000000000000
+      internalID: -1422710369233211735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_23
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 674
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5135d62b7621b80800000000000000
+      internalID: -8425557936820775488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_24
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 663
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1fdfbadfa8e0640800000000000000
+      internalID: 5048125054445810104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_25
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 27
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8a8c05e6e0402c0800000000000000
+      internalID: -4466429063480170277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_26
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 657
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba114c9a085b8070800000000000000
+      internalID: 8109672356605139645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_27
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7a6e172f055fe20800000000000000
+      internalID: 3383699697262045157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_28
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 26
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8013e8612be9fa0800000000000000
+      internalID: -5791996260807276381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_29
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 683
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0904bd5acd7b86110800000000000000
+      internalID: 1254454654525980816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_30
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 4
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9afceacf71d7cc0800000000000000
+      internalID: -3711784143851378179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_31
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 309
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4fb14e317955bf0800000000000000
+      internalID: -336196485482023776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_32
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 3
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61bb46df20026360800000000000000
+      internalID: 7161286562931257706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_33
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 30
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542c2a664dbed4a30800000000000000
+      internalID: 4201273324894077509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_34
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c956fc87e36bc6450800000000000000
+      internalID: 6083437576101782940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_35
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 308
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f5bb23199173e60800000000000000
+      internalID: 7941844579303251723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_36
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 28
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bcb34fc6da1b8b90800000000000000
+      internalID: -7238662466165293902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_37
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 40
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfc73ee0e0d9ac80800000000000000
+      internalID: -8310881972847652908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_38
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 78
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5184e2e41f8812840800000000000000
+      internalID: 5197586014942414869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_39
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 10
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686da32a69d2e3f90800000000000000
+      internalID: -6972085048132839802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_40
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 50
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e044be592bb7dd80800000000000000
+      internalID: -8225900408011996958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_41
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 44
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9031059c90874a60800000000000000
+      internalID: 7658231101369954458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_42
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 15
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5e5d9646f7130e0800000000000000
+      internalID: -2291910666105789007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_43
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 64
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23dbd3f4d4cfd5a20800000000000000
+      internalID: 3052873531399191858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_44
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 34
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0306754da1edb4ee0800000000000000
+      internalID: -1275681862616391632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_45
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 51
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032e1482b45d58f00800000000000000
+      internalID: 1118534601246106160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_46
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 6
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3a48b588839c5f0800000000000000
+      internalID: -735994905796238347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_47
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 31
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae7555c9d4faf970800000000000000
+      internalID: 8789606838922739365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_48
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 24
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afabc642df8e62c60800000000000000
+      internalID: 7793172379146697466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_49
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3684560a914f490800000000000000
+      internalID: -7713512085094112327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_50
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 47
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897ff5418c5f68710800000000000000
+      internalID: 1695312549435668376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_51
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 132
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e189157b221c5e510800000000000000
+      internalID: 1577879599311853598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_52
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 2
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7248dd03e9530b840800000000000000
+      internalID: 5237745320172815399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_53
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 158
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5357e6acb9f977f0800000000000000
+      internalID: -614185285510016164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_54
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 34
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44aade6651c1f0440800000000000000
+      internalID: 4904169397476502084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_55
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 67
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd20b700c88298140800000000000000
+      internalID: 4722350266043269852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_56
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 0
+        width: 669
+        height: 1667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894016991447903d0800000000000000
+      internalID: -3239930631821392744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_57
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 129
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da81379374365c10800000000000000
+      internalID: 2041877152121588440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_58
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 88
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47f9a859edb7de60800000000000000
+      internalID: 7987061274077427531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_59
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 94
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a265e3aef4193f810800000000000000
+      internalID: 1797940448669357610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_60
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 111
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e2bef7f032486e0800000000000000
+      internalID: -1836304198582718874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_61
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 115
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca70df8f884357a0800000000000000
+      internalID: -6389683664878273849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_62
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 157
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebfe69038b1d3590800000000000000
+      internalID: -7692962338866005018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_63
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 99
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3313a6aa29af7a660800000000000000
+      internalID: 7397156420810584371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_64
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 131
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0581cc25548b47e00800000000000000
+      internalID: 1041660021710788688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_65
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 106
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac341d66b3b4d0180800000000000000
+      internalID: -9147572549619465270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_66
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 68
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a1aad471f0ed5d0800000000000000
+      internalID: -3035972506039477605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_67
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 79
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815e5da3e301bdf90800000000000000
+      internalID: -6927925742318263016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_68
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 6
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdb2b0b5c4d67060800000000000000
+      internalID: 6950977020431089145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_69
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 64
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2afb54a25422c7440800000000000000
+      internalID: 4934856972148522914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_70
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 31
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2746e0294d4efcc0800000000000000
+      internalID: -3675415269407832275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_71
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 57
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd7250739eebff40800000000000000
+      internalID: 5763462465162739143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_72
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 197
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce06d7a51678d96d0800000000000000
+      internalID: -2982078526049656596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_73
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 202
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b7cd30faa1b3e10800000000000000
+      internalID: 2178364183750146884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_74
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 228
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a6a4e6e59b72620800000000000000
+      internalID: 2749369912761412104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_75
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 224
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f846d86a6061ee90800000000000000
+      internalID: -6998206335815366414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_76
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 240
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb11b2550da246a0800000000000000
+      internalID: -6466415876576830492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_77
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 256
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffce3a85907c98df0800000000000000
+      internalID: -177391867348652801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_78
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 50
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b8f2dd46051bcd0800000000000000
+      internalID: -2544163920349787281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_79
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 91
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6614876ec646ffc40800000000000000
+      internalID: 5548263684829626726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_80
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 86
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bc4810ce94ecd50800000000000000
+      internalID: 6759421368716282668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_81
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 86
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aead92053781e0ac0800000000000000
+      internalID: -3887142544828933398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_82
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 100
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b39beae15a89410800000000000000
+      internalID: 1484117628417555277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_83
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 97
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3975086f3fb9e280800000000000000
+      internalID: -9013462900156303044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_84
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 35
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c804165a9d4bbd670800000000000000
+      internalID: 8564637963250647180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_85
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 82
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea637b4a0050efaa0800000000000000
+      internalID: -6125452942855686482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_86
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcadd0017dabcc3d0800000000000000
+      internalID: -3184965403607704883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_87
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 215
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76dd498829babcb90800000000000000
+      internalID: -7220488931713426073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_88
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e689a3703db3500800000000000000
+      internalID: 377127021816868456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_89
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7809f678c29baea50800000000000000
+      internalID: 6551252208865742983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_90
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 160
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdac2dec45e680220800000000000000
+      internalID: 2452331307629464283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_91
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 98
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006747a8df97c8120800000000000000
+      internalID: 2417441229847688704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_92
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 63
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95823891542450e70800000000000000
+      internalID: 9080737088210675801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_93
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7339cd50b512ef0800000000000000
+      internalID: -134726433110804568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_94
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 81
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a17fb615b324fe0800000000000000
+      internalID: -1206336529292125606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_95
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 90
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2a7cb62ab3668a0800000000000000
+      internalID: -6312292258934185231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_96
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 96
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b169145da3bd300800000000000000
+      internalID: 277880489616218900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_97
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 81
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead52c09b89b60f20800000000000000
+      internalID: 3388599778723126702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_98
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 0
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e4f3716c0852120800000000000000
+      internalID: 2388456765671820871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_99
+      rect:
+        serializedVersion: 2
+        x: 1899
+        y: 32
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5a9f33f882c29b0800000000000000
+      internalID: -5103659682200181308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_100
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 40
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b6fb19b7c8d30a0800000000000000
+      internalID: -6900204591707624637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_101
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 64
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd222dea734c5dd00800000000000000
+      internalID: 996918635967685343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_102
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 97
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f5b29d8d2e4d6e0800000000000000
+      internalID: -1813575328939155692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_103
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 35
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a224657860c3cb0800000000000000
+      internalID: -4883020717638931899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_104
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 44
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a49aab9c293ad80800000000000000
+      internalID: -8240581498040137073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_105
+      rect:
+        serializedVersion: 2
+        x: 1917
+        y: 2
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a069fd91866bc00800000000000000
+      internalID: 916034034551097984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_106
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 81
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb8c9b1ff8c78c70800000000000000
+      internalID: 8973361780564462583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_107
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 62
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab82c08a804a70f0800000000000000
+      internalID: -1118510593838249043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_108
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 30
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4b24b9b5c9f68f0800000000000000
+      internalID: -545045112627743571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_109
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 61
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f93737d0e1e33ac30800000000000000
+      internalID: 4369404362275124127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_110
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 18
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ce18e9b249f8cf0800000000000000
+      internalID: -247816539418268585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_111
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 2
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671a80a03ba40bf80800000000000000
+      internalID: -8092886397556842122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_112
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 56
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041d53500c6e9fe40800000000000000
+      internalID: 5690833316554854720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_113
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 25
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79d2234d604c49a0800000000000000
+      internalID: -6247547745047750276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_114
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 12
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a5f72685fdcd340800000000000000
+      internalID: 4890028866120145439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_115
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 15
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4fc22f35b18a6a40800000000000000
+      internalID: 5362240921786306381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_116
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 57
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bb01c2e21126860800000000000000
+      internalID: 7521593217667611429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_117
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 7
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df67ae18fb0a7fd0800000000000000
+      internalID: -2343547495798837290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_118
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 22
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1daeab38ff018a2c0800000000000000
+      internalID: -4420264344651371823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_119
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 32
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ddb8dbdb2c8edc0800000000000000
+      internalID: -3609420981152785103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_120
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 21
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63f42ac82999ddf0800000000000000
+      internalID: -154924311698410646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_121
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 9
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb1fcef42f7f9930800000000000000
+      internalID: 4152177178329422796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_122
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 85
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bc2c6b518bd9c30800000000000000
+      internalID: 4367849617019292559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_123
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 84
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f253cd6c34a8b1f0800000000000000
+      internalID: -1028891935407648014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_124
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 0
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53386a5626baec7b0800000000000000
+      internalID: -5202032080465788107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_125
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 18
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2089281d89cb76ca0800000000000000
+      internalID: -6023638612048701438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_126
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 8
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8d97c23fe711ee0800000000000000
+      internalID: -1292112035190286122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_127
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 14
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231345f5bb217e0b0800000000000000
+      internalID: -5699566207446535886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_128
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 69
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408ad31510f156aa0800000000000000
+      internalID: -6168490024095602684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_129
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 31
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5945d6c5c6e64f8e0800000000000000
+      internalID: -1660580950906678123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_130
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 76
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164a11d1c56214b80800000000000000
+      internalID: -8412400451884833695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_131
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 56
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860b2ecc1f910f460800000000000000
+      internalID: 7273341924518572136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_132
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 46
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f406c54f462fd9cc0800000000000000
+      internalID: -3702536803218333617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_133
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 159
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17362a62d6186970800000000000000
+      internalID: 8748267369147021083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_134
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 97
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05435dd5155b1cd10800000000000000
+      internalID: 2144194258676298832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_135
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 69
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518ea135f83ad9e10800000000000000
+      internalID: 2206099228451334165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_136
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 0
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af867e323bca3ca50800000000000000
+      internalID: 6540260969273583866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_137
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 113
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efd02dd2e6262c40800000000000000
+      internalID: 5487115951811911655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_138
+      rect:
+        serializedVersion: 2
+        x: 1990
+        y: 60
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1211cb3d0e2ec3a00800000000000000
+      internalID: 737713894234788129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_139
+      rect:
+        serializedVersion: 2
+        x: 1990
+        y: 37
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee4a70d9c1098c90800000000000000
+      internalID: -7167195365685702931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_140
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 85
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6617e413aa381d210800000000000000
+      internalID: 1356009729810133350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_141
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 46
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108fd23c79c482a00800000000000000
+      internalID: 731919154146048001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_142
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 42
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff99f8d8cc11fc40800000000000000
+      internalID: 5544244265229066224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_143
+      rect:
+        serializedVersion: 2
+        x: 1998
+        y: 94
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7893ccabae399cf40800000000000000
+      internalID: 5749289035680725383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_144
+      rect:
+        serializedVersion: 2
+        x: 1998
+        y: 0
+        width: 50
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64b86f85df1bddf0800000000000000
+      internalID: -154494760119651220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_145
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 25
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce11b7f14fb21bf70800000000000000
+      internalID: 9201183841194807788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_146
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 2
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e028e75fee159b0c0800000000000000
+      internalID: -4559523060973141490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_147
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 20
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e407a78afaabd7b0800000000000000
+      internalID: -5198373351874689821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_148
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 58
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b26c85d9b9b62e0800000000000000
+      internalID: -2131438898528244976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_149
+      rect:
+        serializedVersion: 2
+        x: 2008
+        y: 138
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96ff20e7bba135d0800000000000000
+      internalID: -3084495463543474530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_150
+      rect:
+        serializedVersion: 2
+        x: 2008
+        y: 37
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f99e0e8613e9a950800000000000000
+      internalID: 6460944826451794425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_151
+      rect:
+        serializedVersion: 2
+        x: 2008
+        y: 19
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9ffb271be91d510800000000000000
+      internalID: 1572212229900597702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_152
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e25739c433f3e30800000000000000
+      internalID: 4485360157868764723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_153
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 193
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889783b56498bb9d0800000000000000
+      internalID: -2757459411563153016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_154
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 185
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba25a757d9fb5b7e0800000000000000
+      internalID: -1750282197161848149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_155
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 132
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5821ae621ed34f330800000000000000
+      internalID: 3743685227481535109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_156
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 101
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1a941698c133ae0800000000000000
+      internalID: -1570880468653858395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_157
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 128
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e8d3b83fc021bc0800000000000000
+      internalID: -3813971694276735346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_158
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 75
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74472a3d7566e6a0800000000000000
+      internalID: -6420332630249094018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_159
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 0
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47bb31c6702083b0800000000000000
+      internalID: -5512370249481341109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_160
+      rect:
+        serializedVersion: 2
+        x: 2026
+        y: 133
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5773b60720eb56f00800000000000000
+      internalID: 1109501800901982069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_161
+      rect:
+        serializedVersion: 2
+        x: 2029
+        y: 0
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7067735c928ef8190800000000000000
+      internalID: -7957886750440327673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serpihan_Plastik_162
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 23
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ea795b21c575300800000000000000
+      internalID: 240762340513394253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Serpihan_Plastik_0: 2650673943798415400
+      Serpihan_Plastik_1: -4585308208699468363
+      Serpihan_Plastik_10: 3996923884429188799
+      Serpihan_Plastik_100: -6900204591707624637
+      Serpihan_Plastik_101: 996918635967685343
+      Serpihan_Plastik_102: -1813575328939155692
+      Serpihan_Plastik_103: -4883020717638931899
+      Serpihan_Plastik_104: -8240581498040137073
+      Serpihan_Plastik_105: 916034034551097984
+      Serpihan_Plastik_106: 8973361780564462583
+      Serpihan_Plastik_107: -1118510593838249043
+      Serpihan_Plastik_108: -545045112627743571
+      Serpihan_Plastik_109: 4369404362275124127
+      Serpihan_Plastik_11: 1114724610869435073
+      Serpihan_Plastik_110: -247816539418268585
+      Serpihan_Plastik_111: -8092886397556842122
+      Serpihan_Plastik_112: 5690833316554854720
+      Serpihan_Plastik_113: -6247547745047750276
+      Serpihan_Plastik_114: 4890028866120145439
+      Serpihan_Plastik_115: 5362240921786306381
+      Serpihan_Plastik_116: 7521593217667611429
+      Serpihan_Plastik_117: -2343547495798837290
+      Serpihan_Plastik_118: -4420264344651371823
+      Serpihan_Plastik_119: -3609420981152785103
+      Serpihan_Plastik_12: 6543739681221222262
+      Serpihan_Plastik_120: -154924311698410646
+      Serpihan_Plastik_121: 4152177178329422796
+      Serpihan_Plastik_122: 4367849617019292559
+      Serpihan_Plastik_123: -1028891935407648014
+      Serpihan_Plastik_124: -5202032080465788107
+      Serpihan_Plastik_125: -6023638612048701438
+      Serpihan_Plastik_126: -1292112035190286122
+      Serpihan_Plastik_127: -5699566207446535886
+      Serpihan_Plastik_128: -6168490024095602684
+      Serpihan_Plastik_129: -1660580950906678123
+      Serpihan_Plastik_13: 5334418865447263328
+      Serpihan_Plastik_130: -8412400451884833695
+      Serpihan_Plastik_131: 7273341924518572136
+      Serpihan_Plastik_132: -3702536803218333617
+      Serpihan_Plastik_133: 8748267369147021083
+      Serpihan_Plastik_134: 2144194258676298832
+      Serpihan_Plastik_135: 2206099228451334165
+      Serpihan_Plastik_136: 6540260969273583866
+      Serpihan_Plastik_137: 5487115951811911655
+      Serpihan_Plastik_138: 737713894234788129
+      Serpihan_Plastik_139: -7167195365685702931
+      Serpihan_Plastik_14: -8817789951946404939
+      Serpihan_Plastik_140: 1356009729810133350
+      Serpihan_Plastik_141: 731919154146048001
+      Serpihan_Plastik_142: 5544244265229066224
+      Serpihan_Plastik_143: 5749289035680725383
+      Serpihan_Plastik_144: -154494760119651220
+      Serpihan_Plastik_145: 9201183841194807788
+      Serpihan_Plastik_146: -4559523060973141490
+      Serpihan_Plastik_147: -5198373351874689821
+      Serpihan_Plastik_148: -2131438898528244976
+      Serpihan_Plastik_149: -3084495463543474530
+      Serpihan_Plastik_15: -4886381819970849451
+      Serpihan_Plastik_150: 6460944826451794425
+      Serpihan_Plastik_151: 1572212229900597702
+      Serpihan_Plastik_152: 4485360157868764723
+      Serpihan_Plastik_153: -2757459411563153016
+      Serpihan_Plastik_154: -1750282197161848149
+      Serpihan_Plastik_155: 3743685227481535109
+      Serpihan_Plastik_156: -1570880468653858395
+      Serpihan_Plastik_157: -3813971694276735346
+      Serpihan_Plastik_158: -6420332630249094018
+      Serpihan_Plastik_159: -5512370249481341109
+      Serpihan_Plastik_16: 5577390717457128691
+      Serpihan_Plastik_160: 1109501800901982069
+      Serpihan_Plastik_161: -7957886750440327673
+      Serpihan_Plastik_162: 240762340513394253
+      Serpihan_Plastik_17: 4763681785042855989
+      Serpihan_Plastik_18: 5417243599692637389
+      Serpihan_Plastik_19: -4838149329997121906
+      Serpihan_Plastik_2: 7573609117065214016
+      Serpihan_Plastik_20: -5163102824552013771
+      Serpihan_Plastik_21: -2510372404616422330
+      Serpihan_Plastik_22: -1422710369233211735
+      Serpihan_Plastik_23: -8425557936820775488
+      Serpihan_Plastik_24: 5048125054445810104
+      Serpihan_Plastik_25: -4466429063480170277
+      Serpihan_Plastik_26: 8109672356605139645
+      Serpihan_Plastik_27: 3383699697262045157
+      Serpihan_Plastik_28: -5791996260807276381
+      Serpihan_Plastik_29: 1254454654525980816
+      Serpihan_Plastik_3: 8096735831480317627
+      Serpihan_Plastik_30: -3711784143851378179
+      Serpihan_Plastik_31: -336196485482023776
+      Serpihan_Plastik_32: 7161286562931257706
+      Serpihan_Plastik_33: 4201273324894077509
+      Serpihan_Plastik_34: 6083437576101782940
+      Serpihan_Plastik_35: 7941844579303251723
+      Serpihan_Plastik_36: -7238662466165293902
+      Serpihan_Plastik_37: -8310881972847652908
+      Serpihan_Plastik_38: 5197586014942414869
+      Serpihan_Plastik_39: -6972085048132839802
+      Serpihan_Plastik_4: 171999918535231305
+      Serpihan_Plastik_40: -8225900408011996958
+      Serpihan_Plastik_41: 7658231101369954458
+      Serpihan_Plastik_42: -2291910666105789007
+      Serpihan_Plastik_43: 3052873531399191858
+      Serpihan_Plastik_44: -1275681862616391632
+      Serpihan_Plastik_45: 1118534601246106160
+      Serpihan_Plastik_46: -735994905796238347
+      Serpihan_Plastik_47: 8789606838922739365
+      Serpihan_Plastik_48: 7793172379146697466
+      Serpihan_Plastik_49: -7713512085094112327
+      Serpihan_Plastik_5: 6959240803317327419
+      Serpihan_Plastik_50: 1695312549435668376
+      Serpihan_Plastik_51: 1577879599311853598
+      Serpihan_Plastik_52: 5237745320172815399
+      Serpihan_Plastik_53: -614185285510016164
+      Serpihan_Plastik_54: 4904169397476502084
+      Serpihan_Plastik_55: 4722350266043269852
+      Serpihan_Plastik_56: -3239930631821392744
+      Serpihan_Plastik_57: 2041877152121588440
+      Serpihan_Plastik_58: 7987061274077427531
+      Serpihan_Plastik_59: 1797940448669357610
+      Serpihan_Plastik_6: -7792643349098044586
+      Serpihan_Plastik_60: -1836304198582718874
+      Serpihan_Plastik_61: -6389683664878273849
+      Serpihan_Plastik_62: -7692962338866005018
+      Serpihan_Plastik_63: 7397156420810584371
+      Serpihan_Plastik_64: 1041660021710788688
+      Serpihan_Plastik_65: -9147572549619465270
+      Serpihan_Plastik_66: -3035972506039477605
+      Serpihan_Plastik_67: -6927925742318263016
+      Serpihan_Plastik_68: 6950977020431089145
+      Serpihan_Plastik_69: 4934856972148522914
+      Serpihan_Plastik_7: -7820687919638385697
+      Serpihan_Plastik_70: -3675415269407832275
+      Serpihan_Plastik_71: 5763462465162739143
+      Serpihan_Plastik_72: -2982078526049656596
+      Serpihan_Plastik_73: 2178364183750146884
+      Serpihan_Plastik_74: 2749369912761412104
+      Serpihan_Plastik_75: -6998206335815366414
+      Serpihan_Plastik_76: -6466415876576830492
+      Serpihan_Plastik_77: -177391867348652801
+      Serpihan_Plastik_78: -2544163920349787281
+      Serpihan_Plastik_79: 5548263684829626726
+      Serpihan_Plastik_8: 8815967190029068973
+      Serpihan_Plastik_80: 6759421368716282668
+      Serpihan_Plastik_81: -3887142544828933398
+      Serpihan_Plastik_82: 1484117628417555277
+      Serpihan_Plastik_83: -9013462900156303044
+      Serpihan_Plastik_84: 8564637963250647180
+      Serpihan_Plastik_85: -6125452942855686482
+      Serpihan_Plastik_86: -3184965403607704883
+      Serpihan_Plastik_87: -7220488931713426073
+      Serpihan_Plastik_88: 377127021816868456
+      Serpihan_Plastik_89: 6551252208865742983
+      Serpihan_Plastik_9: 2622306110550761083
+      Serpihan_Plastik_90: 2452331307629464283
+      Serpihan_Plastik_91: 2417441229847688704
+      Serpihan_Plastik_92: 9080737088210675801
+      Serpihan_Plastik_93: -134726433110804568
+      Serpihan_Plastik_94: -1206336529292125606
+      Serpihan_Plastik_95: -6312292258934185231
+      Serpihan_Plastik_96: 277880489616218900
+      Serpihan_Plastik_97: 3388599778723126702
+      Serpihan_Plastik_98: 2388456765671820871
+      Serpihan_Plastik_99: -5103659682200181308
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

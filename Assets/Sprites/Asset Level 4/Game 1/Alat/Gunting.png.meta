@@ -1,0 +1,4212 @@
+fileFormatVersion: 2
+guid: d931c1603dc87314bb93d8bca8902987
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5208126765859091201
+    second: Gunting_0
+  - first:
+      213: -5074878058509400959
+    second: Gunting_1
+  - first:
+      213: 5923196720004958582
+    second: Gunting_2
+  - first:
+      213: 2851647488923637388
+    second: Gunting_3
+  - first:
+      213: -6623720465499451366
+    second: Gunting_4
+  - first:
+      213: -4723377981378846097
+    second: Gunting_5
+  - first:
+      213: 4632228879065028392
+    second: Gunting_6
+  - first:
+      213: -4880352654649301672
+    second: Gunting_7
+  - first:
+      213: -6042299218990255910
+    second: Gunting_8
+  - first:
+      213: 9138258396016295138
+    second: Gunting_9
+  - first:
+      213: -1363527569891550859
+    second: Gunting_10
+  - first:
+      213: 8984406624572569332
+    second: Gunting_11
+  - first:
+      213: 2034316284020063358
+    second: Gunting_12
+  - first:
+      213: 7707990485304524550
+    second: Gunting_13
+  - first:
+      213: 5389783670266811315
+    second: Gunting_14
+  - first:
+      213: -331311588983939481
+    second: Gunting_15
+  - first:
+      213: 1309525706321363507
+    second: Gunting_16
+  - first:
+      213: -3057335220561083094
+    second: Gunting_17
+  - first:
+      213: 3162629688749412103
+    second: Gunting_18
+  - first:
+      213: -8674263628354356368
+    second: Gunting_19
+  - first:
+      213: 1238075067875162335
+    second: Gunting_20
+  - first:
+      213: -7448278336764803071
+    second: Gunting_21
+  - first:
+      213: 6364916560643229107
+    second: Gunting_22
+  - first:
+      213: -8698115798388143957
+    second: Gunting_23
+  - first:
+      213: 7778203346830123450
+    second: Gunting_24
+  - first:
+      213: -8886302916398891845
+    second: Gunting_25
+  - first:
+      213: -1855288323495761956
+    second: Gunting_26
+  - first:
+      213: -7346300713738824766
+    second: Gunting_27
+  - first:
+      213: -8611496027937903393
+    second: Gunting_28
+  - first:
+      213: -1888673643211101504
+    second: Gunting_29
+  - first:
+      213: 6310180312345692826
+    second: Gunting_30
+  - first:
+      213: -4604538541941709565
+    second: Gunting_31
+  - first:
+      213: -3266798742933361013
+    second: Gunting_32
+  - first:
+      213: -7037757009559122395
+    second: Gunting_33
+  - first:
+      213: 1860748321538455743
+    second: Gunting_34
+  - first:
+      213: -2155331954361006848
+    second: Gunting_35
+  - first:
+      213: 710940870325001843
+    second: Gunting_36
+  - first:
+      213: 4819124677836502327
+    second: Gunting_37
+  - first:
+      213: 4942348337630080833
+    second: Gunting_38
+  - first:
+      213: -2168528005042153312
+    second: Gunting_39
+  - first:
+      213: 2402078856142987197
+    second: Gunting_40
+  - first:
+      213: -4284632540645432944
+    second: Gunting_41
+  - first:
+      213: -8419775668751436068
+    second: Gunting_42
+  - first:
+      213: -6455032647633507491
+    second: Gunting_43
+  - first:
+      213: 8943283947441703759
+    second: Gunting_44
+  - first:
+      213: -6872364021720823079
+    second: Gunting_45
+  - first:
+      213: 5284198345713115136
+    second: Gunting_46
+  - first:
+      213: 7814622636120621132
+    second: Gunting_47
+  - first:
+      213: -573226504190837361
+    second: Gunting_48
+  - first:
+      213: -7139060405466864468
+    second: Gunting_49
+  - first:
+      213: -1127641010111998820
+    second: Gunting_50
+  - first:
+      213: 2112650341800402847
+    second: Gunting_51
+  - first:
+      213: 673299855805925810
+    second: Gunting_52
+  - first:
+      213: -1349184422198530376
+    second: Gunting_53
+  - first:
+      213: -1263751212096909953
+    second: Gunting_54
+  - first:
+      213: -2296113236790521111
+    second: Gunting_55
+  - first:
+      213: -3888383251315494183
+    second: Gunting_56
+  - first:
+      213: 3432656336973723754
+    second: Gunting_57
+  - first:
+      213: -8649176883163852246
+    second: Gunting_58
+  - first:
+      213: -5422334936450700541
+    second: Gunting_59
+  - first:
+      213: 6257791872307625540
+    second: Gunting_60
+  - first:
+      213: -1120270614679845934
+    second: Gunting_61
+  - first:
+      213: -7039936042612941938
+    second: Gunting_62
+  - first:
+      213: 5146206016237826335
+    second: Gunting_63
+  - first:
+      213: 3649812371823256234
+    second: Gunting_64
+  - first:
+      213: 346423114224390026
+    second: Gunting_65
+  - first:
+      213: 8701929608783611539
+    second: Gunting_66
+  - first:
+      213: -5383493820574985733
+    second: Gunting_67
+  - first:
+      213: -819714817057504273
+    second: Gunting_68
+  - first:
+      213: -1832674680423839173
+    second: Gunting_69
+  - first:
+      213: -6945251643226346154
+    second: Gunting_70
+  - first:
+      213: -5823441896088115331
+    second: Gunting_71
+  - first:
+      213: -90303572108339522
+    second: Gunting_72
+  - first:
+      213: 2602511327657709387
+    second: Gunting_73
+  - first:
+      213: 6534846590248397637
+    second: Gunting_74
+  - first:
+      213: 2502520432412230899
+    second: Gunting_75
+  - first:
+      213: 3630422693511663993
+    second: Gunting_76
+  - first:
+      213: 1348094985353502745
+    second: Gunting_77
+  - first:
+      213: -246532249629760697
+    second: Gunting_78
+  - first:
+      213: 7495406540225628821
+    second: Gunting_79
+  - first:
+      213: 2680594192655975672
+    second: Gunting_80
+  - first:
+      213: 3690356418735216304
+    second: Gunting_81
+  - first:
+      213: -5253013528499287713
+    second: Gunting_82
+  - first:
+      213: -7954501431963110635
+    second: Gunting_83
+  - first:
+      213: 2493732486881055748
+    second: Gunting_84
+  - first:
+      213: 8932697757880807899
+    second: Gunting_85
+  - first:
+      213: -353986211853706293
+    second: Gunting_86
+  - first:
+      213: 418447513827654302
+    second: Gunting_87
+  - first:
+      213: 475277352212399141
+    second: Gunting_88
+  - first:
+      213: -8774364793579619962
+    second: Gunting_89
+  - first:
+      213: 1171047915964433850
+    second: Gunting_90
+  - first:
+      213: -5456706538707742314
+    second: Gunting_91
+  - first:
+      213: -1400582046135805783
+    second: Gunting_92
+  - first:
+      213: -7146508555761651660
+    second: Gunting_93
+  - first:
+      213: -4855858132043310699
+    second: Gunting_94
+  - first:
+      213: -7060005381489391356
+    second: Gunting_95
+  - first:
+      213: -2776150733007943925
+    second: Gunting_96
+  - first:
+      213: -586147770340633731
+    second: Gunting_97
+  - first:
+      213: 5358333867518771784
+    second: Gunting_98
+  - first:
+      213: -4751751043441279508
+    second: Gunting_99
+  - first:
+      213: -2080676784422198500
+    second: Gunting_100
+  - first:
+      213: 2009379141215599114
+    second: Gunting_101
+  - first:
+      213: -3209186974383457446
+    second: Gunting_102
+  - first:
+      213: -6835848443233662445
+    second: Gunting_103
+  - first:
+      213: 8257324976428698449
+    second: Gunting_104
+  - first:
+      213: 1650482795193839127
+    second: Gunting_105
+  - first:
+      213: 8462745654193821739
+    second: Gunting_106
+  - first:
+      213: 8884028365806290405
+    second: Gunting_107
+  - first:
+      213: 2383384244075976973
+    second: Gunting_108
+  - first:
+      213: -6096780430866773524
+    second: Gunting_109
+  - first:
+      213: 2886889201057298390
+    second: Gunting_110
+  - first:
+      213: -4922273951858829418
+    second: Gunting_111
+  - first:
+      213: -6307213179233668820
+    second: Gunting_112
+  - first:
+      213: -8427587559304394068
+    second: Gunting_113
+  - first:
+      213: -7203172222822945879
+    second: Gunting_114
+  - first:
+      213: -2972793354396483497
+    second: Gunting_115
+  - first:
+      213: 1443353044051171372
+    second: Gunting_116
+  - first:
+      213: -8548285267476242008
+    second: Gunting_117
+  - first:
+      213: 3251138506194947845
+    second: Gunting_118
+  - first:
+      213: -6418882707649077054
+    second: Gunting_119
+  - first:
+      213: -7328822300580613206
+    second: Gunting_120
+  - first:
+      213: 4162395729114934375
+    second: Gunting_121
+  - first:
+      213: -1530553263664660665
+    second: Gunting_122
+  - first:
+      213: -7739547520556195643
+    second: Gunting_123
+  - first:
+      213: -416933628112707978
+    second: Gunting_124
+  - first:
+      213: -5082851540994733775
+    second: Gunting_125
+  - first:
+      213: -7337715418947543062
+    second: Gunting_126
+  - first:
+      213: -3133042544841516577
+    second: Gunting_127
+  - first:
+      213: -1242325061916819742
+    second: Gunting_128
+  - first:
+      213: -8069557352703650151
+    second: Gunting_129
+  - first:
+      213: -4618212206040041736
+    second: Gunting_130
+  - first:
+      213: -4716850659505362115
+    second: Gunting_131
+  - first:
+      213: -2713127302390409138
+    second: Gunting_132
+  - first:
+      213: 5994787532755124105
+    second: Gunting_133
+  - first:
+      213: -8243079442063605790
+    second: Gunting_134
+  - first:
+      213: 5221732548398056556
+    second: Gunting_135
+  - first:
+      213: 4215508989825733023
+    second: Gunting_136
+  - first:
+      213: 3622558997726029205
+    second: Gunting_137
+  - first:
+      213: 4981760745450175454
+    second: Gunting_138
+  - first:
+      213: -7599120887354307819
+    second: Gunting_139
+  - first:
+      213: -2888019384038038652
+    second: Gunting_140
+  - first:
+      213: -6350546196046086413
+    second: Gunting_141
+  - first:
+      213: 4486999241285947641
+    second: Gunting_142
+  - first:
+      213: 302095773351772756
+    second: Gunting_143
+  - first:
+      213: -8550239042312617971
+    second: Gunting_144
+  - first:
+      213: -8328112226256360670
+    second: Gunting_145
+  - first:
+      213: 411053881375696777
+    second: Gunting_146
+  - first:
+      213: 3805123185556251603
+    second: Gunting_147
+  - first:
+      213: 8962338290812627279
+    second: Gunting_148
+  - first:
+      213: -5289912483646052094
+    second: Gunting_149
+  - first:
+      213: -2665702522879929463
+    second: Gunting_150
+  - first:
+      213: -1821664134767330971
+    second: Gunting_151
+  - first:
+      213: -2923250705105066579
+    second: Gunting_152
+  - first:
+      213: -490553349714530820
+    second: Gunting_153
+  - first:
+      213: -3739631704010550221
+    second: Gunting_154
+  - first:
+      213: -1274837696427992769
+    second: Gunting_155
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gunting_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1711
+        width: 109
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcc3cfdc4409b7b0800000000000000
+      internalID: -5208126765859091201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_1
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1976
+        width: 272
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1848f1c2b496299b0800000000000000
+      internalID: -5074878058509400959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_2
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 2042
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67987aec80c633250800000000000000
+      internalID: 5923196720004958582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_3
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 1996
+        width: 122
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c869de15846139720800000000000000
+      internalID: 2851647488923637388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_4
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 2038
+        width: 187
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a109b62a451d314a0800000000000000
+      internalID: -6623720465499451366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_5
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 1953
+        width: 73
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62230060c0337eb0800000000000000
+      internalID: -4723377981378846097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_6
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1999
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8271af67f9bf84040800000000000000
+      internalID: 4632228879065028392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 1969
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8556ef82e11854cb0800000000000000
+      internalID: -4880352654649301672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_8
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1898
+        width: 84
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad03771bfd0752ca0800000000000000
+      internalID: -6042299218990255910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_9
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1868
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec3848389d91de70800000000000000
+      internalID: 9138258396016295138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1225
+        width: 94
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579992346e6c31de0800000000000000
+      internalID: -1363527569891550859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1045
+        width: 61
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6705f39360fac70800000000000000
+      internalID: 8984406624572569332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 221
+        width: 154
+        height: 629
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7cfecdc1e75b3c10800000000000000
+      internalID: 2034316284020063358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_13
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 704
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fbaa8f18848fa60800000000000000
+      internalID: 7707990485304524550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_14
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 708
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3547a11bb5cca40800000000000000
+      internalID: 5389783670266811315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 678
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e54ac7dd1f66bf0800000000000000
+      internalID: -331311588983939481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_16
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 684
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332078511be5c2210800000000000000
+      internalID: 1309525706321363507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_17
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 353
+        width: 44
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a258a2bb0d92295d0800000000000000
+      internalID: -3057335220561083094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_18
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 264
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f430212fae3eb20800000000000000
+      internalID: 3162629688749412103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_19
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 268
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bf8df2033de9780800000000000000
+      internalID: -8674263628354356368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_20
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 259
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd877f1f6b68e2110800000000000000
+      internalID: 1238075067875162335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_21
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 233
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10885ecb05662a890800000000000000
+      internalID: -7448278336764803071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_22
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 134
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5042e93e9b45850800000000000000
+      internalID: 6364916560643229107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_23
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 112
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba88cd514c51a4780800000000000000
+      internalID: -8698115798388143957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_24
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 105
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab16096bbbab1fb60800000000000000
+      internalID: 7778203346830123450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_25
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 104
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbcb68544928da480800000000000000
+      internalID: -8886302916398891845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_26
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 109
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7ea1a7911b046e0800000000000000
+      internalID: -1855288323495761956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_27
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 105
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c316685c62bc0a90800000000000000
+      internalID: -7346300713738824766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_28
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdce21efcf1dd7880800000000000000
+      internalID: -8611496027937903393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_29
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 107
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca62cff3551ac5e0800000000000000
+      internalID: -1888673643211101504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_30
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 111
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a4702bf83429750800000000000000
+      internalID: 6310180312345692826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_31
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 109
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30528fc87946910c0800000000000000
+      internalID: -4604538541941709565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_32
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 110
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ea3cef9dff9a2d0800000000000000
+      internalID: -3266798742933361013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_33
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 112
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e86b5994dd45e90800000000000000
+      internalID: -7037757009559122395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_34
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 107
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb834b16db4b2d910800000000000000
+      internalID: 1860748321538455743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_35
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 101
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0058347c109b612e0800000000000000
+      internalID: -2155331954361006848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_36
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 103
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e570074f4cdd900800000000000000
+      internalID: 710940870325001843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_37
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 100
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73573c69c58f0e240800000000000000
+      internalID: 4819124677836502327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_38
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 93
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14feeac90afb69440800000000000000
+      internalID: 4942348337630080833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_39
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 100
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8d9fdc447d7e1e0800000000000000
+      internalID: -2168528005042153312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_40
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 103
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf11ee2ef5e55120800000000000000
+      internalID: 2402078856142987197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_41
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 100
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091efbdb76de984c0800000000000000
+      internalID: -4284632540645432944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_42
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 95
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6f79f93a2f62b80800000000000000
+      internalID: -8419775668751436068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_43
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 92
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b6148d10e1b66a0800000000000000
+      internalID: -6455032647633507491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_44
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 76
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b47bcdd5dec1c70800000000000000
+      internalID: 8943283947441703759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_45
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 85
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dac726655570a0a0800000000000000
+      internalID: -6872364021720823079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_46
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 90
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000efe6066e355940800000000000000
+      internalID: 5284198345713115136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_47
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 87
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4042b742ed137c60800000000000000
+      internalID: 7814622636120621132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_48
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 69
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8dbdd1188d7b08f0800000000000000
+      internalID: -573226504190837361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_49
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 90
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca46716b266fcec90800000000000000
+      internalID: -7139060405466864468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_50
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 90
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c949c1ec970d950f0800000000000000
+      internalID: -1127641010111998820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_51
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 94
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9fde95ea44a15d10800000000000000
+      internalID: 2112650341800402847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_52
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 78
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b942acc6aa085900800000000000000
+      internalID: 673299855805925810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_53
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 82
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bead529aebb64de0800000000000000
+      internalID: -1349184422198530376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_54
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 83
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d8e7ed7f0467ee0800000000000000
+      internalID: -1263751212096909953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_55
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 79
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2570d2d219220e0800000000000000
+      internalID: -2296113236790521111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_56
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 80
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2f2c2d800b90ac0800000000000000
+      internalID: -3888383251315494183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_57
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 82
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68ff4160ce33af20800000000000000
+      internalID: 3432656336973723754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_58
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a229f773373f7f780800000000000000
+      internalID: -8649176883163852246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_59
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 72
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b6aa3aa1fffb4b0800000000000000
+      internalID: -5422334936450700541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_60
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 73
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ef83b7d8428d650800000000000000
+      internalID: 6257791872307625540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_61
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 84
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d303b7bfcff370f0800000000000000
+      internalID: -1120270614679845934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_62
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 78
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b169ae77f1d4e90800000000000000
+      internalID: -7039936042612941938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_63
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 76
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1175d22b1ffa6740800000000000000
+      internalID: 5146206016237826335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_64
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 67
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2e95fb30db6a230800000000000000
+      internalID: 3649812371823256234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_65
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 76
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f4459acfdbec400800000000000000
+      internalID: 346423114224390026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_66
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 67
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3964008dfd673c870800000000000000
+      internalID: 8701929608783611539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_67
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 69
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf11e16a4ecf945b0800000000000000
+      internalID: -5383493820574985733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_68
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 74
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3c92887b9cf94f0800000000000000
+      internalID: -819714817057504273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_69
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 67
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a0c7c86180196e0800000000000000
+      internalID: -1832674680423839173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_70
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 69
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65dabc19d628d9f90800000000000000
+      internalID: -6945251643226346154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_71
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 74
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d776a8d037afe2fa0800000000000000
+      internalID: -5823441896088115331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_72
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 71
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6988e216d2fbef0800000000000000
+      internalID: -90303572108339522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_73
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 64
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fc7f8834afd1420800000000000000
+      internalID: 2602511327657709387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_74
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 73
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bad69c95070ba50800000000000000
+      internalID: 6534846590248397637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_75
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 70
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f48619031dbab220800000000000000
+      internalID: 2502520432412230899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_76
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 62
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9719747743ad16230800000000000000
+      internalID: 3630422693511663993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_77
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 66
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9102b752f3565b210800000000000000
+      internalID: 1348094985353502745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_78
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 70
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743e323a934249cf0800000000000000
+      internalID: -246532249629760697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_79
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 66
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ac9453988050860800000000000000
+      internalID: 7495406540225628821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_80
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 62
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f40c304732633520800000000000000
+      internalID: 2680594192655975672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_81
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 53
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b69b494c97c63330800000000000000
+      internalID: 3690356418735216304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_82
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 58
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f598a79070c8917b0800000000000000
+      internalID: -5253013528499287713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_83
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 51
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513b086a71feb9190800000000000000
+      internalID: -7954501431963110635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_84
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 57
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40495650c748b9220800000000000000
+      internalID: 2493732486881055748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_85
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 55
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1f968884157fb70800000000000000
+      internalID: 8932697757880807899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_86
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 63
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcbd2137a63661bf0800000000000000
+      internalID: -353986211853706293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_87
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 57
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ab7dafbcf9ec500800000000000000
+      internalID: 418447513827654302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_88
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 57
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5248864db36889600800000000000000
+      internalID: 475277352212399141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_89
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 61
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6893ef475b13b3680800000000000000
+      internalID: -8774364793579619962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_90
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 57
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5850600e5604010800000000000000
+      internalID: 1171047915964433850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_91
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 53
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69116cc5052e544b0800000000000000
+      internalID: -5456706538707742314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_92
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 44
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a81945bc02209ce0800000000000000
+      internalID: -1400582046135805783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_93
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 46
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4307985155082dc90800000000000000
+      internalID: -7146508555761651660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_94
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 45
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599dddf91c68c9cb0800000000000000
+      internalID: -4855858132043310699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_95
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 46
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4098af3d282d50e90800000000000000
+      internalID: -7060005381489391356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_96
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 48
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b070f14fd912979d0800000000000000
+      internalID: -2776150733007943925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_97
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 43
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7395fa55b59dd7f0800000000000000
+      internalID: -586147770340633731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_98
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 40
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842c6694340ac5a40800000000000000
+      internalID: 5358333867518771784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_99
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 48
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced37921a936e0eb0800000000000000
+      internalID: -4751751043441279508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_100
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 46
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13ec1c0d73ff13e0800000000000000
+      internalID: -2080676784422198500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_101
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 46
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a3c3bceafb2eb10800000000000000
+      internalID: 2009379141215599114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_102
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 46
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b3016237da673d0800000000000000
+      internalID: -3209186974383457446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_103
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 52
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a86aa0f003221a0800000000000000
+      internalID: -6835848443233662445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_104
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 49
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b4efe1159e79270800000000000000
+      internalID: 8257324976428698449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_105
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 45
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e2c6b8b51b7e610800000000000000
+      internalID: 1650482795193839127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_106
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 40
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2814beb556b17570800000000000000
+      internalID: 8462745654193821739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_107
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 32
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5c066aab86a4b70800000000000000
+      internalID: 8884028365806290405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_108
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 39
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09596f975b731120800000000000000
+      internalID: 2383384244075976973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_109
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 43
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce902a01082e36ba0800000000000000
+      internalID: -6096780430866773524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_110
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 32
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d77ee6de6a401820800000000000000
+      internalID: 2886889201057298390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_111
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 40
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697db4c8be190bbb0800000000000000
+      internalID: -4922273951858829418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_112
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 36
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c217d11d7074878a0800000000000000
+      internalID: -6307213179233668820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_113
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 38
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa092e14c13b0b80800000000000000
+      internalID: -8427587559304394068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_114
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 44
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab6da20701390c90800000000000000
+      internalID: -7203172222822945879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_115
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 31
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7504e88d1348eb6d0800000000000000
+      internalID: -2972793354396483497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_116
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 45
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28162442f1d70410800000000000000
+      internalID: 1443353044051171372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_117
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 36
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1af5907d36e5980800000000000000
+      internalID: -8548285267476242008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_118
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 29
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f08510f3d5e1d20800000000000000
+      internalID: 3251138506194947845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_119
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 32
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0eda3af2c8be6a0800000000000000
+      internalID: -6418882707649077054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_120
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 34
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa37ee782faca4a90800000000000000
+      internalID: -7328822300580613206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_121
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 35
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76caf70ccdcc3c930800000000000000
+      internalID: 4162395729114934375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_122
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 33
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ff3797ae162cae0800000000000000
+      internalID: -1530553263664660665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_123
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c02ef2398a979490800000000000000
+      internalID: -7739547520556195643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_124
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 35
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e5d610311c63af0800000000000000
+      internalID: -416933628112707978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_125
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 29
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13946fc14751679b0800000000000000
+      internalID: -5082851540994733775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_126
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 35
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef99be04b23b2a90800000000000000
+      internalID: -7337715418947543062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_127
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 33
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd91980b7623584d0800000000000000
+      internalID: -3133042544841516577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_128
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 26
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eef1e430ff52cee0800000000000000
+      internalID: -1242325061916819742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_129
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 18
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9961571975c230090800000000000000
+      internalID: -8069557352703650151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_130
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 21
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f63c998770d8efb0800000000000000
+      internalID: -4618212206040041736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_131
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 20
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bad9de0516a8eb0800000000000000
+      internalID: -4716850659505362115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_132
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 22
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e481b9ed719095ad0800000000000000
+      internalID: -2713127302390409138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_133
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 20
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f3fc1df73c13350800000000000000
+      internalID: 5994787532755124105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_134
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 13
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef3970dbe2ba9d80800000000000000
+      internalID: -8243079442063605790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_135
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 19
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c648c5b3612577840800000000000000
+      internalID: 5221732548398056556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_136
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 25
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91570e671f708a30800000000000000
+      internalID: 4215508989825733023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_137
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 16
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595ea5d173ae54230800000000000000
+      internalID: 3622558997726029205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_138
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 12
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbfa84e005c22540800000000000000
+      internalID: 4981760745450175454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_139
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 14
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51bcef790df7a8690800000000000000
+      internalID: -7599120887354307819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_140
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 13
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48368fdeba1bbe7d0800000000000000
+      internalID: -2888019384038038652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_141
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 11
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fef6fe91e35ed7a0800000000000000
+      internalID: -6350546196046086413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_142
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 13
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0db4c6906054e30800000000000000
+      internalID: 4486999241285947641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_143
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 18
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45287ca5182413400800000000000000
+      internalID: 302095773351772756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_144
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 12
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00c74264e2775980800000000000000
+      internalID: -8550239042312617971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_145
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 6
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22be660fd0a9c6c80800000000000000
+      internalID: -8328112226256360670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_146
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 7
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987a1f6c35b54b500800000000000000
+      internalID: 411053881375696777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_147
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3eea970638ec430800000000000000
+      internalID: 3805123185556251603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_148
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 4
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49a4c4e03f906c70800000000000000
+      internalID: 8962338290812627279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_149
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2096f5f8f947696b0800000000000000
+      internalID: -5289912483646052094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_150
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 0
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98311eecda5810bd0800000000000000
+      internalID: -2665702522879929463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_151
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 0
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569bf1bfe1628b6e0800000000000000
+      internalID: -1821664134767330971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_152
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da56dc4c8f68e67d0800000000000000
+      internalID: -2923250705105066579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_153
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 0
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd23e6d3543139f0800000000000000
+      internalID: -490553349714530820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_154
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 0
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33499a357c82a1cc0800000000000000
+      internalID: -3739631704010550221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunting_155
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 0
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39d1269eddde4ee0800000000000000
+      internalID: -1274837696427992769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gunting_0: -5208126765859091201
+      Gunting_1: -5074878058509400959
+      Gunting_10: -1363527569891550859
+      Gunting_100: -2080676784422198500
+      Gunting_101: 2009379141215599114
+      Gunting_102: -3209186974383457446
+      Gunting_103: -6835848443233662445
+      Gunting_104: 8257324976428698449
+      Gunting_105: 1650482795193839127
+      Gunting_106: 8462745654193821739
+      Gunting_107: 8884028365806290405
+      Gunting_108: 2383384244075976973
+      Gunting_109: -6096780430866773524
+      Gunting_11: 8984406624572569332
+      Gunting_110: 2886889201057298390
+      Gunting_111: -4922273951858829418
+      Gunting_112: -6307213179233668820
+      Gunting_113: -8427587559304394068
+      Gunting_114: -7203172222822945879
+      Gunting_115: -2972793354396483497
+      Gunting_116: 1443353044051171372
+      Gunting_117: -8548285267476242008
+      Gunting_118: 3251138506194947845
+      Gunting_119: -6418882707649077054
+      Gunting_12: 2034316284020063358
+      Gunting_120: -7328822300580613206
+      Gunting_121: 4162395729114934375
+      Gunting_122: -1530553263664660665
+      Gunting_123: -7739547520556195643
+      Gunting_124: -416933628112707978
+      Gunting_125: -5082851540994733775
+      Gunting_126: -7337715418947543062
+      Gunting_127: -3133042544841516577
+      Gunting_128: -1242325061916819742
+      Gunting_129: -8069557352703650151
+      Gunting_13: 7707990485304524550
+      Gunting_130: -4618212206040041736
+      Gunting_131: -4716850659505362115
+      Gunting_132: -2713127302390409138
+      Gunting_133: 5994787532755124105
+      Gunting_134: -8243079442063605790
+      Gunting_135: 5221732548398056556
+      Gunting_136: 4215508989825733023
+      Gunting_137: 3622558997726029205
+      Gunting_138: 4981760745450175454
+      Gunting_139: -7599120887354307819
+      Gunting_14: 5389783670266811315
+      Gunting_140: -2888019384038038652
+      Gunting_141: -6350546196046086413
+      Gunting_142: 4486999241285947641
+      Gunting_143: 302095773351772756
+      Gunting_144: -8550239042312617971
+      Gunting_145: -8328112226256360670
+      Gunting_146: 411053881375696777
+      Gunting_147: 3805123185556251603
+      Gunting_148: 8962338290812627279
+      Gunting_149: -5289912483646052094
+      Gunting_15: -331311588983939481
+      Gunting_150: -2665702522879929463
+      Gunting_151: -1821664134767330971
+      Gunting_152: -2923250705105066579
+      Gunting_153: -490553349714530820
+      Gunting_154: -3739631704010550221
+      Gunting_155: -1274837696427992769
+      Gunting_16: 1309525706321363507
+      Gunting_17: -3057335220561083094
+      Gunting_18: 3162629688749412103
+      Gunting_19: -8674263628354356368
+      Gunting_2: 5923196720004958582
+      Gunting_20: 1238075067875162335
+      Gunting_21: -7448278336764803071
+      Gunting_22: 6364916560643229107
+      Gunting_23: -8698115798388143957
+      Gunting_24: 7778203346830123450
+      Gunting_25: -8886302916398891845
+      Gunting_26: -1855288323495761956
+      Gunting_27: -7346300713738824766
+      Gunting_28: -8611496027937903393
+      Gunting_29: -1888673643211101504
+      Gunting_3: 2851647488923637388
+      Gunting_30: 6310180312345692826
+      Gunting_31: -4604538541941709565
+      Gunting_32: -3266798742933361013
+      Gunting_33: -7037757009559122395
+      Gunting_34: 1860748321538455743
+      Gunting_35: -2155331954361006848
+      Gunting_36: 710940870325001843
+      Gunting_37: 4819124677836502327
+      Gunting_38: 4942348337630080833
+      Gunting_39: -2168528005042153312
+      Gunting_4: -6623720465499451366
+      Gunting_40: 2402078856142987197
+      Gunting_41: -4284632540645432944
+      Gunting_42: -8419775668751436068
+      Gunting_43: -6455032647633507491
+      Gunting_44: 8943283947441703759
+      Gunting_45: -6872364021720823079
+      Gunting_46: 5284198345713115136
+      Gunting_47: 7814622636120621132
+      Gunting_48: -573226504190837361
+      Gunting_49: -7139060405466864468
+      Gunting_5: -4723377981378846097
+      Gunting_50: -1127641010111998820
+      Gunting_51: 2112650341800402847
+      Gunting_52: 673299855805925810
+      Gunting_53: -1349184422198530376
+      Gunting_54: -1263751212096909953
+      Gunting_55: -2296113236790521111
+      Gunting_56: -3888383251315494183
+      Gunting_57: 3432656336973723754
+      Gunting_58: -8649176883163852246
+      Gunting_59: -5422334936450700541
+      Gunting_6: 4632228879065028392
+      Gunting_60: 6257791872307625540
+      Gunting_61: -1120270614679845934
+      Gunting_62: -7039936042612941938
+      Gunting_63: 5146206016237826335
+      Gunting_64: 3649812371823256234
+      Gunting_65: 346423114224390026
+      Gunting_66: 8701929608783611539
+      Gunting_67: -5383493820574985733
+      Gunting_68: -819714817057504273
+      Gunting_69: -1832674680423839173
+      Gunting_7: -4880352654649301672
+      Gunting_70: -6945251643226346154
+      Gunting_71: -5823441896088115331
+      Gunting_72: -90303572108339522
+      Gunting_73: 2602511327657709387
+      Gunting_74: 6534846590248397637
+      Gunting_75: 2502520432412230899
+      Gunting_76: 3630422693511663993
+      Gunting_77: 1348094985353502745
+      Gunting_78: -246532249629760697
+      Gunting_79: 7495406540225628821
+      Gunting_8: -6042299218990255910
+      Gunting_80: 2680594192655975672
+      Gunting_81: 3690356418735216304
+      Gunting_82: -5253013528499287713
+      Gunting_83: -7954501431963110635
+      Gunting_84: 2493732486881055748
+      Gunting_85: 8932697757880807899
+      Gunting_86: -353986211853706293
+      Gunting_87: 418447513827654302
+      Gunting_88: 475277352212399141
+      Gunting_89: -8774364793579619962
+      Gunting_9: 9138258396016295138
+      Gunting_90: 1171047915964433850
+      Gunting_91: -5456706538707742314
+      Gunting_92: -1400582046135805783
+      Gunting_93: -7146508555761651660
+      Gunting_94: -4855858132043310699
+      Gunting_95: -7060005381489391356
+      Gunting_96: -2776150733007943925
+      Gunting_97: -586147770340633731
+      Gunting_98: 5358333867518771784
+      Gunting_99: -4751751043441279508
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

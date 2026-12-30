@@ -1,0 +1,6058 @@
+fileFormatVersion: 2
+guid: c901726162623f8489a9e268c34ed20f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3676817555240589352
+    second: Lem_0
+  - first:
+      213: -1358857217265604991
+    second: Lem_1
+  - first:
+      213: 8615764109002350837
+    second: Lem_2
+  - first:
+      213: 8338954347840932025
+    second: Lem_3
+  - first:
+      213: 1942446498724573056
+    second: Lem_4
+  - first:
+      213: -8268465239526597643
+    second: Lem_5
+  - first:
+      213: -3718228530199542046
+    second: Lem_6
+  - first:
+      213: -6804486936220172855
+    second: Lem_7
+  - first:
+      213: -2176838409469497803
+    second: Lem_8
+  - first:
+      213: -2674315500959875339
+    second: Lem_9
+  - first:
+      213: 4525451780025949671
+    second: Lem_10
+  - first:
+      213: 2882346545068933397
+    second: Lem_11
+  - first:
+      213: -4874355225646320609
+    second: Lem_12
+  - first:
+      213: 8798182670673715041
+    second: Lem_13
+  - first:
+      213: -9111816786062334357
+    second: Lem_14
+  - first:
+      213: 6937251596175012836
+    second: Lem_15
+  - first:
+      213: 4394171782956190582
+    second: Lem_16
+  - first:
+      213: -843530041089487642
+    second: Lem_17
+  - first:
+      213: -5970429033515778876
+    second: Lem_18
+  - first:
+      213: 4137250182808960437
+    second: Lem_19
+  - first:
+      213: -5001637163319903137
+    second: Lem_20
+  - first:
+      213: 7507988850285395555
+    second: Lem_21
+  - first:
+      213: -7200023511915161230
+    second: Lem_22
+  - first:
+      213: -242631819687541113
+    second: Lem_23
+  - first:
+      213: 8522185820565445734
+    second: Lem_24
+  - first:
+      213: -3467091716058436224
+    second: Lem_25
+  - first:
+      213: 1985669937899212381
+    second: Lem_26
+  - first:
+      213: -5254717188295929619
+    second: Lem_27
+  - first:
+      213: -7400439931632423296
+    second: Lem_28
+  - first:
+      213: -1235939346275145605
+    second: Lem_29
+  - first:
+      213: -4192670485956576010
+    second: Lem_30
+  - first:
+      213: -1543903499519468064
+    second: Lem_31
+  - first:
+      213: 9179745769406441058
+    second: Lem_32
+  - first:
+      213: 757236423520425812
+    second: Lem_33
+  - first:
+      213: -5153540863134323835
+    second: Lem_34
+  - first:
+      213: -4123403190280526833
+    second: Lem_35
+  - first:
+      213: -4680447409695265944
+    second: Lem_36
+  - first:
+      213: 4774584317327433537
+    second: Lem_37
+  - first:
+      213: 4035928618379201480
+    second: Lem_38
+  - first:
+      213: 3470042010191549732
+    second: Lem_39
+  - first:
+      213: 8728125527717160145
+    second: Lem_40
+  - first:
+      213: 2926205433687691433
+    second: Lem_41
+  - first:
+      213: 905709255812724969
+    second: Lem_42
+  - first:
+      213: 7704043592363401082
+    second: Lem_43
+  - first:
+      213: 553954269432066185
+    second: Lem_44
+  - first:
+      213: -2266870162327624951
+    second: Lem_45
+  - first:
+      213: 6725937711490930266
+    second: Lem_46
+  - first:
+      213: 7311315994611557633
+    second: Lem_47
+  - first:
+      213: -470218582760672545
+    second: Lem_48
+  - first:
+      213: -995466398706772365
+    second: Lem_49
+  - first:
+      213: -5265579775561192089
+    second: Lem_50
+  - first:
+      213: -7763443868829043313
+    second: Lem_51
+  - first:
+      213: 2215817607579181881
+    second: Lem_52
+  - first:
+      213: -5650450177670292629
+    second: Lem_53
+  - first:
+      213: -3123430256944673817
+    second: Lem_54
+  - first:
+      213: 4677862597385414807
+    second: Lem_55
+  - first:
+      213: -7329020677370205244
+    second: Lem_56
+  - first:
+      213: 6574016490420867249
+    second: Lem_57
+  - first:
+      213: 6115027240150656001
+    second: Lem_58
+  - first:
+      213: 1878726120030522938
+    second: Lem_59
+  - first:
+      213: 5149104060256955369
+    second: Lem_60
+  - first:
+      213: 586437185091609641
+    second: Lem_61
+  - first:
+      213: 4927535211966382234
+    second: Lem_62
+  - first:
+      213: -711735835878407747
+    second: Lem_63
+  - first:
+      213: 2010732123503157512
+    second: Lem_64
+  - first:
+      213: -7590724124389144137
+    second: Lem_65
+  - first:
+      213: -1929528679909049101
+    second: Lem_66
+  - first:
+      213: -5477853604908669575
+    second: Lem_67
+  - first:
+      213: 4978760673772329288
+    second: Lem_68
+  - first:
+      213: -62273474987040335
+    second: Lem_69
+  - first:
+      213: 307615096462092596
+    second: Lem_70
+  - first:
+      213: 5517164664746147201
+    second: Lem_71
+  - first:
+      213: 5008269264063060970
+    second: Lem_72
+  - first:
+      213: 4466253908324993382
+    second: Lem_73
+  - first:
+      213: -1565149445991280554
+    second: Lem_74
+  - first:
+      213: 4986932349053785567
+    second: Lem_75
+  - first:
+      213: 8732344325774188247
+    second: Lem_76
+  - first:
+      213: -2601648356834857821
+    second: Lem_77
+  - first:
+      213: 8101946756899759458
+    second: Lem_78
+  - first:
+      213: 6012136218329981716
+    second: Lem_79
+  - first:
+      213: -7644018064002100981
+    second: Lem_80
+  - first:
+      213: -4060859825333388649
+    second: Lem_81
+  - first:
+      213: 2681827722265180016
+    second: Lem_82
+  - first:
+      213: -8952511021613755090
+    second: Lem_83
+  - first:
+      213: -4145410401879516869
+    second: Lem_84
+  - first:
+      213: -1001274319455412223
+    second: Lem_85
+  - first:
+      213: 5898870699181356627
+    second: Lem_86
+  - first:
+      213: 4769331035287552458
+    second: Lem_87
+  - first:
+      213: -9169094584857820780
+    second: Lem_88
+  - first:
+      213: 2547654433935497204
+    second: Lem_89
+  - first:
+      213: 5862381851624948968
+    second: Lem_90
+  - first:
+      213: -5952020806320172762
+    second: Lem_91
+  - first:
+      213: 4463780921173613016
+    second: Lem_92
+  - first:
+      213: -2433312902917328412
+    second: Lem_93
+  - first:
+      213: -6386453058657589168
+    second: Lem_94
+  - first:
+      213: -4352550177893762502
+    second: Lem_95
+  - first:
+      213: 1148887459287483344
+    second: Lem_96
+  - first:
+      213: 7272810564676774118
+    second: Lem_97
+  - first:
+      213: -3713736283821375993
+    second: Lem_98
+  - first:
+      213: 8259133167851878431
+    second: Lem_99
+  - first:
+      213: -6733100382303147328
+    second: Lem_100
+  - first:
+      213: 142473425824603238
+    second: Lem_101
+  - first:
+      213: -6823072614030327386
+    second: Lem_102
+  - first:
+      213: -2031031844692807563
+    second: Lem_103
+  - first:
+      213: 4802555275601179737
+    second: Lem_104
+  - first:
+      213: 8368211556656524481
+    second: Lem_105
+  - first:
+      213: -5008576562056510827
+    second: Lem_106
+  - first:
+      213: -8309945683723608573
+    second: Lem_107
+  - first:
+      213: 5699984682934495287
+    second: Lem_108
+  - first:
+      213: 3279877319632247819
+    second: Lem_109
+  - first:
+      213: 8076959208476265410
+    second: Lem_110
+  - first:
+      213: 4270471464807956709
+    second: Lem_111
+  - first:
+      213: 3751614894141754354
+    second: Lem_112
+  - first:
+      213: -808907715818290508
+    second: Lem_113
+  - first:
+      213: 2740210090644227808
+    second: Lem_114
+  - first:
+      213: -3602966803868918246
+    second: Lem_115
+  - first:
+      213: 4898985075745550688
+    second: Lem_116
+  - first:
+      213: 4692441717427548165
+    second: Lem_117
+  - first:
+      213: 5199003126259407130
+    second: Lem_118
+  - first:
+      213: 2439571205407807638
+    second: Lem_119
+  - first:
+      213: 873044114187217165
+    second: Lem_120
+  - first:
+      213: -3100986210855025823
+    second: Lem_121
+  - first:
+      213: 7325834399502195908
+    second: Lem_122
+  - first:
+      213: 7396417403853478755
+    second: Lem_123
+  - first:
+      213: -2728201659894611322
+    second: Lem_124
+  - first:
+      213: -3891049345558337131
+    second: Lem_125
+  - first:
+      213: 3862952964384463847
+    second: Lem_126
+  - first:
+      213: -7056629188538444397
+    second: Lem_127
+  - first:
+      213: 4331267579057648
+    second: Lem_128
+  - first:
+      213: -536016784463686229
+    second: Lem_129
+  - first:
+      213: 2899986631038180155
+    second: Lem_130
+  - first:
+      213: -426074510567408225
+    second: Lem_131
+  - first:
+      213: 935947218121472213
+    second: Lem_132
+  - first:
+      213: 3246935450287455134
+    second: Lem_133
+  - first:
+      213: 1335081096632708880
+    second: Lem_134
+  - first:
+      213: 4409348191227605172
+    second: Lem_135
+  - first:
+      213: -6241045811643159671
+    second: Lem_136
+  - first:
+      213: -3663304739004810785
+    second: Lem_137
+  - first:
+      213: -5332426897026348422
+    second: Lem_138
+  - first:
+      213: -4073592675167518571
+    second: Lem_139
+  - first:
+      213: -4684153476238576133
+    second: Lem_140
+  - first:
+      213: -3123288290213018535
+    second: Lem_141
+  - first:
+      213: 2265084868535342386
+    second: Lem_142
+  - first:
+      213: -8293193263855599684
+    second: Lem_143
+  - first:
+      213: -4176651925731807276
+    second: Lem_144
+  - first:
+      213: 3772092977785148543
+    second: Lem_145
+  - first:
+      213: 1857980453233986783
+    second: Lem_146
+  - first:
+      213: -9211701263211947165
+    second: Lem_147
+  - first:
+      213: -394572590778358860
+    second: Lem_148
+  - first:
+      213: 3414790868479780850
+    second: Lem_149
+  - first:
+      213: 2964460969205408709
+    second: Lem_150
+  - first:
+      213: 3732917441276010131
+    second: Lem_151
+  - first:
+      213: 2309794946885392563
+    second: Lem_152
+  - first:
+      213: 2951014095323297007
+    second: Lem_153
+  - first:
+      213: -3313655545369268210
+    second: Lem_154
+  - first:
+      213: 8407161053198960392
+    second: Lem_155
+  - first:
+      213: 8088432444559794211
+    second: Lem_156
+  - first:
+      213: -9160744047379485719
+    second: Lem_157
+  - first:
+      213: -3711221111136933301
+    second: Lem_158
+  - first:
+      213: 5758979171744007633
+    second: Lem_159
+  - first:
+      213: -2968280992780611971
+    second: Lem_160
+  - first:
+      213: -115960449674199344
+    second: Lem_161
+  - first:
+      213: 6399712988554501176
+    second: Lem_162
+  - first:
+      213: -7155210332870859301
+    second: Lem_163
+  - first:
+      213: 2333612625712341327
+    second: Lem_164
+  - first:
+      213: -2863394972746270887
+    second: Lem_165
+  - first:
+      213: 1711823698611192042
+    second: Lem_166
+  - first:
+      213: 1850778524016707618
+    second: Lem_167
+  - first:
+      213: -3897286194932472463
+    second: Lem_168
+  - first:
+      213: 6103128297884126991
+    second: Lem_169
+  - first:
+      213: 4934213160416519757
+    second: Lem_170
+  - first:
+      213: 5660836316107339498
+    second: Lem_171
+  - first:
+      213: -2255166937376402353
+    second: Lem_172
+  - first:
+      213: 4084981414981403318
+    second: Lem_173
+  - first:
+      213: -3885723746150578283
+    second: Lem_174
+  - first:
+      213: 545838450129511691
+    second: Lem_175
+  - first:
+      213: -7948489666140522350
+    second: Lem_176
+  - first:
+      213: 3376456160203834874
+    second: Lem_177
+  - first:
+      213: -210201837535864032
+    second: Lem_178
+  - first:
+      213: 3223385758332967512
+    second: Lem_179
+  - first:
+      213: 7625577129080028856
+    second: Lem_180
+  - first:
+      213: -7627112614593872158
+    second: Lem_181
+  - first:
+      213: 1993787832826854776
+    second: Lem_182
+  - first:
+      213: -350563981342486874
+    second: Lem_183
+  - first:
+      213: -755483439098953049
+    second: Lem_184
+  - first:
+      213: 4349460863917778828
+    second: Lem_185
+  - first:
+      213: 4501441165207423684
+    second: Lem_186
+  - first:
+      213: -5005033139560779728
+    second: Lem_187
+  - first:
+      213: -5944500585563167166
+    second: Lem_188
+  - first:
+      213: -7308609287802705053
+    second: Lem_189
+  - first:
+      213: -5294379367872817916
+    second: Lem_190
+  - first:
+      213: 4587058434243437707
+    second: Lem_191
+  - first:
+      213: 61044749937115722
+    second: Lem_192
+  - first:
+      213: 845652688696749991
+    second: Lem_193
+  - first:
+      213: 6087276340446026587
+    second: Lem_194
+  - first:
+      213: 6976816706335473875
+    second: Lem_195
+  - first:
+      213: 6646266043597365081
+    second: Lem_196
+  - first:
+      213: -4116386927893999627
+    second: Lem_197
+  - first:
+      213: -558842265831265828
+    second: Lem_198
+  - first:
+      213: -2000293352560148631
+    second: Lem_199
+  - first:
+      213: 4118930260372924865
+    second: Lem_200
+  - first:
+      213: 47995070269485173
+    second: Lem_201
+  - first:
+      213: -7419280975494697066
+    second: Lem_202
+  - first:
+      213: -2906864939623239309
+    second: Lem_203
+  - first:
+      213: -5053373250531653997
+    second: Lem_204
+  - first:
+      213: 3285141123770286263
+    second: Lem_205
+  - first:
+      213: 4949105442953576241
+    second: Lem_206
+  - first:
+      213: 8559692051608665782
+    second: Lem_207
+  - first:
+      213: 6994933800940688833
+    second: Lem_208
+  - first:
+      213: 5874541696750467303
+    second: Lem_209
+  - first:
+      213: -2479589003936211507
+    second: Lem_210
+  - first:
+      213: -7369273952892266922
+    second: Lem_211
+  - first:
+      213: -3840522088139751349
+    second: Lem_212
+  - first:
+      213: 5789212365213860137
+    second: Lem_213
+  - first:
+      213: 7964015962174376490
+    second: Lem_214
+  - first:
+      213: -4287855799467018459
+    second: Lem_215
+  - first:
+      213: 154304538996804025
+    second: Lem_216
+  - first:
+      213: -4966482722529330445
+    second: Lem_217
+  - first:
+      213: 8121983210389862342
+    second: Lem_218
+  - first:
+      213: 1505064042137676167
+    second: Lem_219
+  - first:
+      213: -52427709119501775
+    second: Lem_220
+  - first:
+      213: 6904270465998093571
+    second: Lem_221
+  - first:
+      213: 6282676155071583660
+    second: Lem_222
+  - first:
+      213: -8909477654079937894
+    second: Lem_223
+  - first:
+      213: 3935587298497839907
+    second: Lem_224
+  - first:
+      213: -6000512460966405045
+    second: Lem_225
+  - first:
+      213: 2200294455024838241
+    second: Lem_226
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lem_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1893
+        width: 126
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828190cf51ea60330800000000000000
+      internalID: 3676817555240589352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1567
+        width: 30
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18668687f8e542de0800000000000000
+      internalID: -1358857217265604991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_2
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1887
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f025a11fc7519770800000000000000
+      internalID: 8615764109002350837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_3
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 23
+        width: 1552
+        height: 2025
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b802453ccae9b370800000000000000
+      internalID: 8338954347840932025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_4
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 1987
+        width: 59
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fedaf8cc4f4fa10800000000000000
+      internalID: 1942446498724573056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_5
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 1839
+        width: 228
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb1a504ca2804d80800000000000000
+      internalID: -8268465239526597643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_6
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 2015
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6cbbf0ad2366cc0800000000000000
+      internalID: -3718228530199542046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 821
+        width: 344
+        height: 733
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd7fc7ee2b9191a0800000000000000
+      internalID: -6804486936220172855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1469
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ee42efff05ac1e0800000000000000
+      internalID: -2176838409469497803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1345
+        width: 40
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe37f3983ce2ead0800000000000000
+      internalID: -2674315500959875339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1311
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed1b94ca62adce30800000000000000
+      internalID: 4525451780025949671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1288
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511886259e6200820800000000000000
+      internalID: 2882346545068933397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1247
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14384a6fbfca5cb0800000000000000
+      internalID: -4874355225646320609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1200
+        width: 16
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f1182368c691a70800000000000000
+      internalID: 8798182670673715041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1161
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b662058d8e25c8180800000000000000
+      internalID: -9111816786062334357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1141
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3f5835291164060800000000000000
+      internalID: 6937251596175012836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1089
+        width: 30
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b062d84fb3bfc30800000000000000
+      internalID: 4394171782956190582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1067
+        width: 6
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec8d7795ed2b44f0800000000000000
+      internalID: -843530041089487642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1045
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ccfc9c3d66c42da0800000000000000
+      internalID: -5970429033515778876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 965
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd7f350f177a6930800000000000000
+      internalID: 4137250182808960437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 181
+        width: 96
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cbce0ff7d969ab0800000000000000
+      internalID: -5001637163319903137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_21
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1100
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ebade841cb13860800000000000000
+      internalID: 7507988850285395555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_22
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1183
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27916d563c0641c90800000000000000
+      internalID: -7200023511915161230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_23
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1252
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786415045aff1acf0800000000000000
+      internalID: -242631819687541113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1062
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c9ca0f9d2e44670800000000000000
+      internalID: 8522185820565445734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_25
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1197
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d23a4247a62efc0800000000000000
+      internalID: -3467091716058436224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_26
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1074
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e87a9b9448e8b10800000000000000
+      internalID: 1985669937899212381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_27
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1162
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de05b74de8e7317b0800000000000000
+      internalID: -5254717188295929619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_28
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1303
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08eee65671b5c4990800000000000000
+      internalID: -7400439931632423296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_29
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1229
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78675d76bf09dee0800000000000000
+      internalID: -1235939346275145605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_30
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1207
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc3b402864a0d5c0800000000000000
+      internalID: -4192670485956576010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_31
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1025
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0edd8a772f3f29ae0800000000000000
+      internalID: -1543903499519468064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_32
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1200
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266add11422056f70800000000000000
+      internalID: 9179745769406441058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_33
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1342
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4571ce2e38e328a00800000000000000
+      internalID: 757236423520425812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_34
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1242
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b2b6db3e1fa78b0800000000000000
+      internalID: -5153540863134323835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_35
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1141
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04ed9925aab6c6c0800000000000000
+      internalID: -4123403190280526833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_36
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1185
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b673301e5bb0fb0800000000000000
+      internalID: -4680447409695265944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_37
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1511
+        width: 76
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fd378c32bb24240800000000000000
+      internalID: 4774584317327433537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_38
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1209
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb4355f1bf720830800000000000000
+      internalID: 4035928618379201480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_39
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1196
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425562db2d0182030800000000000000
+      internalID: 3470042010191549732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_40
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1081
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4a9928ce7802970800000000000000
+      internalID: 8728125527717160145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_41
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1286
+        width: 54
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0d5c69658fb9820800000000000000
+      internalID: 2926205433687691433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_42
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1218
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8308ef4c9b19c00800000000000000
+      internalID: 905709255812724969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_43
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1176
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fd1f854d24aea60800000000000000
+      internalID: 7704043592363401082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_44
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1337
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9803f4b197a00b700800000000000000
+      internalID: 553954269432066185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_45
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1331
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903a78609957a80e0800000000000000
+      internalID: -2266870162327624951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_46
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1313
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5612da86b4575d50800000000000000
+      internalID: 6725937711490930266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_47
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1170
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105247bf823077560800000000000000
+      internalID: 7311315994611557633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_48
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1160
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd233c7b0b27979f0800000000000000
+      internalID: -470218582760672545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_49
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1319
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376de37a5946f22f0800000000000000
+      internalID: -995466398706772365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_50
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1206
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76da135a717ece6b0800000000000000
+      internalID: -5265579775561192089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_51
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1046
+        width: 36
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85b2cc0fe4b24490800000000000000
+      internalID: -7763443868829043313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_52
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1361
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93320dacf5a20ce10800000000000000
+      internalID: 2215817607579181881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_53
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1162
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b5be230819591b0800000000000000
+      internalID: -5650450177670292629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_54
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1154
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb0b1edab857a4d0800000000000000
+      internalID: -3123430256944673817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_55
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1135
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7986e397f3b1be040800000000000000
+      internalID: 4677862597385414807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_56
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1450
+        width: 63
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb2bd556861a4a90800000000000000
+      internalID: -7329020677370205244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_57
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1123
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0981bda299b3b50800000000000000
+      internalID: 6574016490420867249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_58
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1228
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104640940e0fcd450800000000000000
+      internalID: 6115027240150656001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_59
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1296
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ecaa6c373921a10800000000000000
+      internalID: 1878726120030522938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_60
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1068
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb23279cda457740800000000000000
+      internalID: 5149104060256955369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_61
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1146
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92427744381732800800000000000000
+      internalID: 586437185091609641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_62
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1373
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a904c770b2f126440800000000000000
+      internalID: 4927535211966382234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_63
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1404
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db14d8837086f16f0800000000000000
+      internalID: -711735835878407747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_64
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1405
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8016fd7863e87eb10800000000000000
+      internalID: 2010732123503157512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_65
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1253
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b90cc150a458a690800000000000000
+      internalID: -7590724124389144137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_66
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1137
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fcb71283efe835e0800000000000000
+      internalID: -1929528679909049101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_67
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1114
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97563d35b21caf3b0800000000000000
+      internalID: -5477853604908669575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_68
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1337
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84952e5447c181540800000000000000
+      internalID: 4978760673772329288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_69
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1318
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1e77cba92c22ff0800000000000000
+      internalID: -62273474987040335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_70
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1267
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439ab28ec4ed44400800000000000000
+      internalID: 307615096462092596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_71
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1233
+        width: 8
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18df7890808e09c40800000000000000
+      internalID: 5517164664746147201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_72
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1226
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb5cf75c52f08540800000000000000
+      internalID: 5008269264063060970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_73
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1104
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669496234425bfd30800000000000000
+      internalID: 4466253908324993382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_74
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1290
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6505a431fd8774ae0800000000000000
+      internalID: -1565149445991280554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_75
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1330
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd55140bc84253540800000000000000
+      internalID: 4986932349053785567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_76
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1255
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de1b2af5e48f2970800000000000000
+      internalID: 8732344325774188247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_77
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1407
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac21648a9615ebd0800000000000000
+      internalID: -2601648356834857821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_78
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1365
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265632246a5ef6070800000000000000
+      internalID: 8101946756899759458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_79
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1237
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413a1d279066f6350800000000000000
+      internalID: 6012136218329981716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_80
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1384
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b015c7e021efae590800000000000000
+      internalID: -7644018064002100981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_81
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1218
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a3954118de4a7c0800000000000000
+      internalID: -4060859825333388649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_82
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1320
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077396eba14c73520800000000000000
+      internalID: 2681827722265180016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_83
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1186
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2551f488aa42c380800000000000000
+      internalID: -8952511021613755090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_84
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1288
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3913cbe33b8876c0800000000000000
+      internalID: -4145410401879516869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_85
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1283
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100a32abf42ca12f0800000000000000
+      internalID: -1001274319455412223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_86
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1325
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3563aa8b5affcd150800000000000000
+      internalID: 5898870699181356627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_87
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1313
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac18f8ebe41103240800000000000000
+      internalID: 4769331035287552458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_88
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1274
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49187951e05d0c080800000000000000
+      internalID: -9169094584857820780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_89
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1244
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f79c29a5361b5320800000000000000
+      internalID: 2547654433935497204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_90
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1234
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e44dcbdb3d5b5150800000000000000
+      internalID: 5862381851624948968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_91
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1100
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6215d8f9c9c266da0800000000000000
+      internalID: -5952020806320172762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_92
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1435
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d918b1091982fd30800000000000000
+      internalID: 4463780921173613016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_93
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1343
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1fc3a9ec22b3ed0800000000000000
+      internalID: -2433312902917328412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_94
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1226
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058e100b7c2ce57a0800000000000000
+      internalID: -6386453058657589168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_95
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1129
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a349b8ca2a893c0800000000000000
+      internalID: -4352550177893762502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_96
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1273
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d34bb1ae0ba1ff00800000000000000
+      internalID: 1148887459287483344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_97
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1400
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e86442fca63ee460800000000000000
+      internalID: 7272810564676774118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_98
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1299
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ef85da688267cc0800000000000000
+      internalID: -3713736283821375993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_99
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1236
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18357e7bd55e9270800000000000000
+      internalID: 8259133167851878431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_100
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1152
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca26c330e83f82a0800000000000000
+      internalID: -6733100382303147328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_101
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 373
+        width: 38
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c553073da2af100800000000000000
+      internalID: 142473425824603238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_102
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1461
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1c6049b939f41a0800000000000000
+      internalID: -6823072614030327386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_103
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1387
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57034915c4350d3e0800000000000000
+      internalID: -2031031844692807563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_104
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1292
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954f260049a16a240800000000000000
+      internalID: 4802555275601179737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_105
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1171
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cca4d7f21cd12470800000000000000
+      internalID: 8368211556656524481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_106
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1061
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59246444726fd7ab0800000000000000
+      internalID: -5008576562056510827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_107
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1317
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e1ddabd642dac80800000000000000
+      internalID: -8309945683723608573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_108
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1379
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7386a7b8ed96a1f40800000000000000
+      internalID: 5699984682934495287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_109
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1444
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c5a8f6b07748d20800000000000000
+      internalID: 3279877319632247819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_110
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1415
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb4c864b9f171070800000000000000
+      internalID: 8076959208476265410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_111
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1395
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0025bdb23c34b30800000000000000
+      internalID: 4270471464807956709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_112
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1260
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb426b8ed9601430800000000000000
+      internalID: 3751614894141754354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_113
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1277
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2049ed7be26c4f0800000000000000
+      internalID: -808907715818290508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_114
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1269
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e64ac62f8e270620800000000000000
+      internalID: 2740210090644227808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_115
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1262
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e5eddf7c0bffdc0800000000000000
+      internalID: -3602966803868918246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_116
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1095
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061f0cf68f0bcf340800000000000000
+      internalID: 4898985075745550688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_117
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1440
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5003e7061e6ee1140800000000000000
+      internalID: 4692441717427548165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_118
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1334
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1956de3cc1962840800000000000000
+      internalID: 5199003126259407130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_119
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1279
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6989a9ef5191bd120800000000000000
+      internalID: 2439571205407807638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_120
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1267
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09ef5b0ffcad1c00800000000000000
+      internalID: 873044114187217165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_121
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1421
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1630a90987517f4d0800000000000000
+      internalID: -3100986210855025823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_122
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1353
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc5aa982979aa560800000000000000
+      internalID: 7325834399502195908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_123
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1338
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b143fd07a55a660800000000000000
+      internalID: 7396417403853478755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_124
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1077
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682c9528b0b732ad0800000000000000
+      internalID: -2728201659894611322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_125
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1373
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599aa726c37300ac0800000000000000
+      internalID: -3891049345558337131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_126
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1297
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb9d2a1147fb9530800000000000000
+      internalID: 3862952964384463847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_127
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1210
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39553810421d11e90800000000000000
+      internalID: -7056629188538444397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_128
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1409
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f51a71d3436f0000800000000000000
+      internalID: 4331267579057648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_129
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1324
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba51560139faf88f0800000000000000
+      internalID: -536016784463686229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_130
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 1492
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b9964e972de3820800000000000000
+      internalID: 2899986631038180155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_131
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 1430
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9df7c57d77461af0800000000000000
+      internalID: -426074510567408225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_132
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 1393
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d835a839072dfc00800000000000000
+      internalID: 935947218121472213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_133
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1334
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bb10bc69e6f0d20800000000000000
+      internalID: 3246935450287455134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_134
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1319
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fa12f0f29278210800000000000000
+      internalID: 1335081096632708880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_135
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1357
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0f12571d6213d30800000000000000
+      internalID: 4409348191227605172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_136
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1217
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98be11a96e95369a0800000000000000
+      internalID: -6241045811643159671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_137
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 1377
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9fc97bfb3592dc0800000000000000
+      internalID: -3663304739004810785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_138
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 1350
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a81045df96ff5b0800000000000000
+      internalID: -5332426897026348422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_139
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1409
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590c1057b01b777c0800000000000000
+      internalID: -4073592675167518571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_140
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1351
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf573672b3b8efeb0800000000000000
+      internalID: -4684153476238576133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_141
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1346
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95447b219d9d7a4d0800000000000000
+      internalID: -3123288290213018535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_142
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1315
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235592fdfa23f6f10800000000000000
+      internalID: 2265084868535342386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_143
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1236
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf793e6aa8a8ec80800000000000000
+      internalID: -8293193263855599684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_144
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1281
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfed40d33d8906c0800000000000000
+      internalID: -4176651925731807276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_145
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 1413
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7411a0f39a295430800000000000000
+      internalID: 3772092977785148543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_146
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 1142
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc81a2d06fd8c910800000000000000
+      internalID: 1857980453233986783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_147
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1374
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b1c3db186792080800000000000000
+      internalID: -9211701263211947165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_148
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1230
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3ec88b152368af0800000000000000
+      internalID: -394572590778358860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_149
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 1353
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f72cf9d336c36f20800000000000000
+      internalID: 3414790868479780850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_150
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1399
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3affb8b81e32920800000000000000
+      internalID: 2964460969205408709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_151
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 1282
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39edd1f82acfdc330800000000000000
+      internalID: 3732917441276010131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_152
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1348
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b89811344a0e0020800000000000000
+      internalID: 2309794946885392563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_153
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1101
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe47aee3fab14f820800000000000000
+      internalID: 2951014095323297007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_154
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 1227
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00f24686d78302d0800000000000000
+      internalID: -3313655545369268210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_155
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1401
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8074c615f6c3ca470800000000000000
+      internalID: 8407161053198960392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_156
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1301
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3202bb73472ef3070800000000000000
+      internalID: 8088432444559794211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_157
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1251
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebeba913df7ed080800000000000000
+      internalID: -9160744047379485719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_158
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1222
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4aa0c3ff081f7cc0800000000000000
+      internalID: -3711221111136933301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_159
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1097
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5cca85b010cef40800000000000000
+      internalID: 5758979171744007633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_160
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1384
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e84c7e92c8ec6d0800000000000000
+      internalID: -2968280992780611971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_161
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1218
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0debc2dd596046ef0800000000000000
+      internalID: -115960449674199344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_162
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1397
+        width: 92
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c9e335e0950d850800000000000000
+      internalID: 6399712988554501176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_163
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1366
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd52708bc1693bc90800000000000000
+      internalID: -7155210332870859301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_164
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 1372
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4163fea158a26020800000000000000
+      internalID: 2333612625712341327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_165
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 1257
+        width: 88
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957b1d5717d2348d0800000000000000
+      internalID: -2863394972746270887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_166
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1280
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0c0d1959e91c710800000000000000
+      internalID: 1711823698611192042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_167
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1308
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22800f103494fa910800000000000000
+      internalID: 1850778524016707618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_168
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 589
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175240bbade0ae9c0800000000000000
+      internalID: -3897286194932472463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_169
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 562
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f8406e9daa2b450800000000000000
+      internalID: 6103128297884126991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_170
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 590
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d462fa01ab8d97440800000000000000
+      internalID: 4934213160416519757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_171
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 588
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6753913a45f8e40800000000000000
+      internalID: 5660836316107339498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_172
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 602
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44597c6e9904b0e0800000000000000
+      internalID: -2255166937376402353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_173
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 769
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b20a0a24f4c0b830800000000000000
+      internalID: 4084981414981403318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_174
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 639
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597056f17d2231ac0800000000000000
+      internalID: -3885723746150578283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_175
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 702
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0528bcad25339700800000000000000
+      internalID: 545838450129511691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_176
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 714
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298b4d4f2ca41b190800000000000000
+      internalID: -7948489666140522350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_177
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 749
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af501ac0df49bde20800000000000000
+      internalID: 3376456160203834874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_178
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 343
+        width: 346
+        height: 1485
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b5a8eda86351df0800000000000000
+      internalID: -210201837535864032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_179
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 648
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a5d7bd444cbbc20800000000000000
+      internalID: 3223385758332967512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_180
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 769
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be78223ffd73d960800000000000000
+      internalID: 7625577129080028856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_181
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 750
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee3b39bc7d072690800000000000000
+      internalID: -7627112614593872158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_182
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 858
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87df32d687b5bab10800000000000000
+      internalID: 1993787832826854776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_183
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 737
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aec8059aeb822bf0800000000000000
+      internalID: -350563981342486874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_184
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 735
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a201da90dbf385f0800000000000000
+      internalID: -755483439098953049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_185
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 821
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87684e7c936c5c30800000000000000
+      internalID: 4349460863917778828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_186
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 721
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca428dd3e4587e30800000000000000
+      internalID: 4501441165207423684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_187
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 779
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030fb6b90ec8a8ab0800000000000000
+      internalID: -5005033139560779728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_188
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 781
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246e7667634e08da0800000000000000
+      internalID: -5944500585563167166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_189
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 842
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b266e439a929a90800000000000000
+      internalID: -7308609287802705053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_190
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 757
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40598c704069686b0800000000000000
+      internalID: -5294379367872817916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_191
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 757
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b842a09b75188af30800000000000000
+      internalID: 4587058434243437707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_192
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 780
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42876b60efd8d000800000000000000
+      internalID: 61044749937115722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_193
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 736
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afaf11d3ac5cbb00800000000000000
+      internalID: 845652688696749991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_194
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 841
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bdce174995a7450800000000000000
+      internalID: 6087276340446026587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_195
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 764
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0032464d1a2d060800000000000000
+      internalID: 6976816706335473875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_196
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 655
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f9c53d0c74c3c50800000000000000
+      internalID: 6646266043597365081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_197
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 801
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff01dc06e7afd6c0800000000000000
+      internalID: -4116386927893999627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_198
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 757
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd927ab8be79e38f0800000000000000
+      internalID: -558842265831265828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_199
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 844
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96fb31a3bc78d34e0800000000000000
+      internalID: -2000293352560148631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_200
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 760
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9a220bf31692930800000000000000
+      internalID: 4118930260372924865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_201
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 756
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570f16a13438aa000800000000000000
+      internalID: 47995070269485173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_202
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 853
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f23d6034b690990800000000000000
+      internalID: -7419280975494697066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_203
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 933
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37138b71dbdb8a7d0800000000000000
+      internalID: -2906864939623239309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_204
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 695
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39689947dcfced9b0800000000000000
+      internalID: -5053373250531653997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_205
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 1029
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b00b57527a279d20800000000000000
+      internalID: 3285141123770286263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_206
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 1589
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f333bcd21cea440800000000000000
+      internalID: 4949105442953576241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_207
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 910
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be7edad1922ac670800000000000000
+      internalID: 8559692051608665782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_208
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 768
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c551703b3ff21160800000000000000
+      internalID: 6994933800940688833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_209
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 1270
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8380d6c80968150800000000000000
+      internalID: 5874541696750467303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_210
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 858
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcdda6730fab69dd0800000000000000
+      internalID: -2479589003936211507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_211
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 779
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656515942641bb990800000000000000
+      internalID: -7369273952892266922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_212
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 74
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4083604289b3bac0800000000000000
+      internalID: -3840522088139751349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_213
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 221
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9210fdd39f9675050800000000000000
+      internalID: 5789212365213860137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_214
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 251
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ac1fa825ed58e60800000000000000
+      internalID: 7964015962174376490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_215
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 129
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5277ba05ed97e74c0800000000000000
+      internalID: -4287855799467018459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_216
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 236
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b982222923342200800000000000000
+      internalID: 154304538996804025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_217
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 201
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa36840742831bb0800000000000000
+      internalID: -4966482722529330445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_218
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 119
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c779fe92b417b070800000000000000
+      internalID: 8121983210389862342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_219
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78964dba5cf03e410800000000000000
+      internalID: 1505064042137676167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_220
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 145
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a6b8db64db54ff0800000000000000
+      internalID: -52427709119501775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_221
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 175
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d790f8865e0df50800000000000000
+      internalID: 6904270465998093571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_222
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 135
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5dbdd0dac803750800000000000000
+      internalID: 6282676155071583660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_223
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 144
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92e84e274d2b5480800000000000000
+      internalID: -8909477654079937894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_224
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 140
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323c08ddbc30e9630800000000000000
+      internalID: 3935587298497839907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_225
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 141
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4cdac575b5e9bca0800000000000000
+      internalID: -6000512460966405045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lem_226
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 145
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16664013624098e10800000000000000
+      internalID: 2200294455024838241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lem_0: 3676817555240589352
+      Lem_1: -1358857217265604991
+      Lem_10: 4525451780025949671
+      Lem_100: -6733100382303147328
+      Lem_101: 142473425824603238
+      Lem_102: -6823072614030327386
+      Lem_103: -2031031844692807563
+      Lem_104: 4802555275601179737
+      Lem_105: 8368211556656524481
+      Lem_106: -5008576562056510827
+      Lem_107: -8309945683723608573
+      Lem_108: 5699984682934495287
+      Lem_109: 3279877319632247819
+      Lem_11: 2882346545068933397
+      Lem_110: 8076959208476265410
+      Lem_111: 4270471464807956709
+      Lem_112: 3751614894141754354
+      Lem_113: -808907715818290508
+      Lem_114: 2740210090644227808
+      Lem_115: -3602966803868918246
+      Lem_116: 4898985075745550688
+      Lem_117: 4692441717427548165
+      Lem_118: 5199003126259407130
+      Lem_119: 2439571205407807638
+      Lem_12: -4874355225646320609
+      Lem_120: 873044114187217165
+      Lem_121: -3100986210855025823
+      Lem_122: 7325834399502195908
+      Lem_123: 7396417403853478755
+      Lem_124: -2728201659894611322
+      Lem_125: -3891049345558337131
+      Lem_126: 3862952964384463847
+      Lem_127: -7056629188538444397
+      Lem_128: 4331267579057648
+      Lem_129: -536016784463686229
+      Lem_13: 8798182670673715041
+      Lem_130: 2899986631038180155
+      Lem_131: -426074510567408225
+      Lem_132: 935947218121472213
+      Lem_133: 3246935450287455134
+      Lem_134: 1335081096632708880
+      Lem_135: 4409348191227605172
+      Lem_136: -6241045811643159671
+      Lem_137: -3663304739004810785
+      Lem_138: -5332426897026348422
+      Lem_139: -4073592675167518571
+      Lem_14: -9111816786062334357
+      Lem_140: -4684153476238576133
+      Lem_141: -3123288290213018535
+      Lem_142: 2265084868535342386
+      Lem_143: -8293193263855599684
+      Lem_144: -4176651925731807276
+      Lem_145: 3772092977785148543
+      Lem_146: 1857980453233986783
+      Lem_147: -9211701263211947165
+      Lem_148: -394572590778358860
+      Lem_149: 3414790868479780850
+      Lem_15: 6937251596175012836
+      Lem_150: 2964460969205408709
+      Lem_151: 3732917441276010131
+      Lem_152: 2309794946885392563
+      Lem_153: 2951014095323297007
+      Lem_154: -3313655545369268210
+      Lem_155: 8407161053198960392
+      Lem_156: 8088432444559794211
+      Lem_157: -9160744047379485719
+      Lem_158: -3711221111136933301
+      Lem_159: 5758979171744007633
+      Lem_16: 4394171782956190582
+      Lem_160: -2968280992780611971
+      Lem_161: -115960449674199344
+      Lem_162: 6399712988554501176
+      Lem_163: -7155210332870859301
+      Lem_164: 2333612625712341327
+      Lem_165: -2863394972746270887
+      Lem_166: 1711823698611192042
+      Lem_167: 1850778524016707618
+      Lem_168: -3897286194932472463
+      Lem_169: 6103128297884126991
+      Lem_17: -843530041089487642
+      Lem_170: 4934213160416519757
+      Lem_171: 5660836316107339498
+      Lem_172: -2255166937376402353
+      Lem_173: 4084981414981403318
+      Lem_174: -3885723746150578283
+      Lem_175: 545838450129511691
+      Lem_176: -7948489666140522350
+      Lem_177: 3376456160203834874
+      Lem_178: -210201837535864032
+      Lem_179: 3223385758332967512
+      Lem_18: -5970429033515778876
+      Lem_180: 7625577129080028856
+      Lem_181: -7627112614593872158
+      Lem_182: 1993787832826854776
+      Lem_183: -350563981342486874
+      Lem_184: -755483439098953049
+      Lem_185: 4349460863917778828
+      Lem_186: 4501441165207423684
+      Lem_187: -5005033139560779728
+      Lem_188: -5944500585563167166
+      Lem_189: -7308609287802705053
+      Lem_19: 4137250182808960437
+      Lem_190: -5294379367872817916
+      Lem_191: 4587058434243437707
+      Lem_192: 61044749937115722
+      Lem_193: 845652688696749991
+      Lem_194: 6087276340446026587
+      Lem_195: 6976816706335473875
+      Lem_196: 6646266043597365081
+      Lem_197: -4116386927893999627
+      Lem_198: -558842265831265828
+      Lem_199: -2000293352560148631
+      Lem_2: 8615764109002350837
+      Lem_20: -5001637163319903137
+      Lem_200: 4118930260372924865
+      Lem_201: 47995070269485173
+      Lem_202: -7419280975494697066
+      Lem_203: -2906864939623239309
+      Lem_204: -5053373250531653997
+      Lem_205: 3285141123770286263
+      Lem_206: 4949105442953576241
+      Lem_207: 8559692051608665782
+      Lem_208: 6994933800940688833
+      Lem_209: 5874541696750467303
+      Lem_21: 7507988850285395555
+      Lem_210: -2479589003936211507
+      Lem_211: -7369273952892266922
+      Lem_212: -3840522088139751349
+      Lem_213: 5789212365213860137
+      Lem_214: 7964015962174376490
+      Lem_215: -4287855799467018459
+      Lem_216: 154304538996804025
+      Lem_217: -4966482722529330445
+      Lem_218: 8121983210389862342
+      Lem_219: 1505064042137676167
+      Lem_22: -7200023511915161230
+      Lem_220: -52427709119501775
+      Lem_221: 6904270465998093571
+      Lem_222: 6282676155071583660
+      Lem_223: -8909477654079937894
+      Lem_224: 3935587298497839907
+      Lem_225: -6000512460966405045
+      Lem_226: 2200294455024838241
+      Lem_23: -242631819687541113
+      Lem_24: 8522185820565445734
+      Lem_25: -3467091716058436224
+      Lem_26: 1985669937899212381
+      Lem_27: -5254717188295929619
+      Lem_28: -7400439931632423296
+      Lem_29: -1235939346275145605
+      Lem_3: 8338954347840932025
+      Lem_30: -4192670485956576010
+      Lem_31: -1543903499519468064
+      Lem_32: 9179745769406441058
+      Lem_33: 757236423520425812
+      Lem_34: -5153540863134323835
+      Lem_35: -4123403190280526833
+      Lem_36: -4680447409695265944
+      Lem_37: 4774584317327433537
+      Lem_38: 4035928618379201480
+      Lem_39: 3470042010191549732
+      Lem_4: 1942446498724573056
+      Lem_40: 8728125527717160145
+      Lem_41: 2926205433687691433
+      Lem_42: 905709255812724969
+      Lem_43: 7704043592363401082
+      Lem_44: 553954269432066185
+      Lem_45: -2266870162327624951
+      Lem_46: 6725937711490930266
+      Lem_47: 7311315994611557633
+      Lem_48: -470218582760672545
+      Lem_49: -995466398706772365
+      Lem_5: -8268465239526597643
+      Lem_50: -5265579775561192089
+      Lem_51: -7763443868829043313
+      Lem_52: 2215817607579181881
+      Lem_53: -5650450177670292629
+      Lem_54: -3123430256944673817
+      Lem_55: 4677862597385414807
+      Lem_56: -7329020677370205244
+      Lem_57: 6574016490420867249
+      Lem_58: 6115027240150656001
+      Lem_59: 1878726120030522938
+      Lem_6: -3718228530199542046
+      Lem_60: 5149104060256955369
+      Lem_61: 586437185091609641
+      Lem_62: 4927535211966382234
+      Lem_63: -711735835878407747
+      Lem_64: 2010732123503157512
+      Lem_65: -7590724124389144137
+      Lem_66: -1929528679909049101
+      Lem_67: -5477853604908669575
+      Lem_68: 4978760673772329288
+      Lem_69: -62273474987040335
+      Lem_7: -6804486936220172855
+      Lem_70: 307615096462092596
+      Lem_71: 5517164664746147201
+      Lem_72: 5008269264063060970
+      Lem_73: 4466253908324993382
+      Lem_74: -1565149445991280554
+      Lem_75: 4986932349053785567
+      Lem_76: 8732344325774188247
+      Lem_77: -2601648356834857821
+      Lem_78: 8101946756899759458
+      Lem_79: 6012136218329981716
+      Lem_8: -2176838409469497803
+      Lem_80: -7644018064002100981
+      Lem_81: -4060859825333388649
+      Lem_82: 2681827722265180016
+      Lem_83: -8952511021613755090
+      Lem_84: -4145410401879516869
+      Lem_85: -1001274319455412223
+      Lem_86: 5898870699181356627
+      Lem_87: 4769331035287552458
+      Lem_88: -9169094584857820780
+      Lem_89: 2547654433935497204
+      Lem_9: -2674315500959875339
+      Lem_90: 5862381851624948968
+      Lem_91: -5952020806320172762
+      Lem_92: 4463780921173613016
+      Lem_93: -2433312902917328412
+      Lem_94: -6386453058657589168
+      Lem_95: -4352550177893762502
+      Lem_96: 1148887459287483344
+      Lem_97: 7272810564676774118
+      Lem_98: -3713736283821375993
+      Lem_99: 8259133167851878431
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

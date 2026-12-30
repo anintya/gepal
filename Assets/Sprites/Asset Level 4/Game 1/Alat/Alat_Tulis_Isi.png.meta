@@ -1,0 +1,3198 @@
+fileFormatVersion: 2
+guid: fda1af151fc091249ae4d7a0f030f6e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1689420080489778852
+    second: Alat_Tulis_Isi_0
+  - first:
+      213: 8621086645274651879
+    second: Alat_Tulis_Isi_1
+  - first:
+      213: -1138315877564443117
+    second: Alat_Tulis_Isi_2
+  - first:
+      213: 1642337561572526226
+    second: Alat_Tulis_Isi_3
+  - first:
+      213: 3616858454508012773
+    second: Alat_Tulis_Isi_4
+  - first:
+      213: 6243671060180655759
+    second: Alat_Tulis_Isi_5
+  - first:
+      213: 7956487067312243999
+    second: Alat_Tulis_Isi_6
+  - first:
+      213: -1703566377461107122
+    second: Alat_Tulis_Isi_7
+  - first:
+      213: 2231809092595241943
+    second: Alat_Tulis_Isi_8
+  - first:
+      213: 6883950500712531911
+    second: Alat_Tulis_Isi_9
+  - first:
+      213: 579114005233537863
+    second: Alat_Tulis_Isi_10
+  - first:
+      213: 6025286474608818878
+    second: Alat_Tulis_Isi_11
+  - first:
+      213: -1059272772104422131
+    second: Alat_Tulis_Isi_12
+  - first:
+      213: -5784520615915369388
+    second: Alat_Tulis_Isi_13
+  - first:
+      213: 4020734721534305660
+    second: Alat_Tulis_Isi_14
+  - first:
+      213: 360275635232217759
+    second: Alat_Tulis_Isi_15
+  - first:
+      213: 341478299806950301
+    second: Alat_Tulis_Isi_16
+  - first:
+      213: -4482235834501248944
+    second: Alat_Tulis_Isi_17
+  - first:
+      213: 4318663845925089222
+    second: Alat_Tulis_Isi_18
+  - first:
+      213: -1690410197853634473
+    second: Alat_Tulis_Isi_19
+  - first:
+      213: -4191065717330587693
+    second: Alat_Tulis_Isi_20
+  - first:
+      213: 7960857083825685428
+    second: Alat_Tulis_Isi_21
+  - first:
+      213: 7724493054054741372
+    second: Alat_Tulis_Isi_22
+  - first:
+      213: 1022900821384113044
+    second: Alat_Tulis_Isi_23
+  - first:
+      213: -2483980148450586430
+    second: Alat_Tulis_Isi_24
+  - first:
+      213: 2709558691251256336
+    second: Alat_Tulis_Isi_25
+  - first:
+      213: 1465459867631710186
+    second: Alat_Tulis_Isi_26
+  - first:
+      213: -2915388665329215665
+    second: Alat_Tulis_Isi_27
+  - first:
+      213: -6454484822355725131
+    second: Alat_Tulis_Isi_28
+  - first:
+      213: 8997947729575422536
+    second: Alat_Tulis_Isi_29
+  - first:
+      213: -4703211960054248530
+    second: Alat_Tulis_Isi_30
+  - first:
+      213: 8626352578358934739
+    second: Alat_Tulis_Isi_31
+  - first:
+      213: -2705862013695872589
+    second: Alat_Tulis_Isi_32
+  - first:
+      213: -6653685136650244896
+    second: Alat_Tulis_Isi_33
+  - first:
+      213: 4486619245146291441
+    second: Alat_Tulis_Isi_34
+  - first:
+      213: -8072776280812024461
+    second: Alat_Tulis_Isi_35
+  - first:
+      213: 1642484884800637511
+    second: Alat_Tulis_Isi_36
+  - first:
+      213: -7469848102134553166
+    second: Alat_Tulis_Isi_37
+  - first:
+      213: 8786840137983655120
+    second: Alat_Tulis_Isi_38
+  - first:
+      213: 4028655979536449585
+    second: Alat_Tulis_Isi_39
+  - first:
+      213: -9031641231417147711
+    second: Alat_Tulis_Isi_40
+  - first:
+      213: 7431310718789969038
+    second: Alat_Tulis_Isi_41
+  - first:
+      213: 6759395399226862599
+    second: Alat_Tulis_Isi_42
+  - first:
+      213: -8769566165348156649
+    second: Alat_Tulis_Isi_43
+  - first:
+      213: 3814883459705622873
+    second: Alat_Tulis_Isi_44
+  - first:
+      213: -7257626068614142280
+    second: Alat_Tulis_Isi_45
+  - first:
+      213: 5388443511767198519
+    second: Alat_Tulis_Isi_46
+  - first:
+      213: -2624649894108292196
+    second: Alat_Tulis_Isi_47
+  - first:
+      213: -3988459837557417154
+    second: Alat_Tulis_Isi_48
+  - first:
+      213: -7562347400017559194
+    second: Alat_Tulis_Isi_49
+  - first:
+      213: -6513254392906142336
+    second: Alat_Tulis_Isi_50
+  - first:
+      213: -3292747486670465307
+    second: Alat_Tulis_Isi_51
+  - first:
+      213: -7687875000972397340
+    second: Alat_Tulis_Isi_52
+  - first:
+      213: 4559993991728052412
+    second: Alat_Tulis_Isi_53
+  - first:
+      213: 8043379113949415604
+    second: Alat_Tulis_Isi_54
+  - first:
+      213: -5754253213350344583
+    second: Alat_Tulis_Isi_55
+  - first:
+      213: 3911794059276431537
+    second: Alat_Tulis_Isi_56
+  - first:
+      213: -1372496413101759730
+    second: Alat_Tulis_Isi_57
+  - first:
+      213: 6092973995833405054
+    second: Alat_Tulis_Isi_58
+  - first:
+      213: 1543709958887707735
+    second: Alat_Tulis_Isi_59
+  - first:
+      213: -7973143663488886405
+    second: Alat_Tulis_Isi_60
+  - first:
+      213: 7950418592592846785
+    second: Alat_Tulis_Isi_61
+  - first:
+      213: -2696477945253293887
+    second: Alat_Tulis_Isi_62
+  - first:
+      213: 6522808434504582315
+    second: Alat_Tulis_Isi_63
+  - first:
+      213: -6299925835009264493
+    second: Alat_Tulis_Isi_64
+  - first:
+      213: 6226739238834133774
+    second: Alat_Tulis_Isi_65
+  - first:
+      213: -8698665812612001745
+    second: Alat_Tulis_Isi_66
+  - first:
+      213: -996702784131144205
+    second: Alat_Tulis_Isi_67
+  - first:
+      213: 2090190506517039583
+    second: Alat_Tulis_Isi_68
+  - first:
+      213: 8587519122227954857
+    second: Alat_Tulis_Isi_69
+  - first:
+      213: 8169348180873967928
+    second: Alat_Tulis_Isi_70
+  - first:
+      213: -1065040971797335417
+    second: Alat_Tulis_Isi_71
+  - first:
+      213: -8148026605707511004
+    second: Alat_Tulis_Isi_72
+  - first:
+      213: 3895234200443250671
+    second: Alat_Tulis_Isi_73
+  - first:
+      213: -7377507285421884343
+    second: Alat_Tulis_Isi_74
+  - first:
+      213: -8984849695181924541
+    second: Alat_Tulis_Isi_75
+  - first:
+      213: -7476193257663281979
+    second: Alat_Tulis_Isi_76
+  - first:
+      213: 6078894850304228826
+    second: Alat_Tulis_Isi_77
+  - first:
+      213: -2122402738988590813
+    second: Alat_Tulis_Isi_78
+  - first:
+      213: -7338073819118388899
+    second: Alat_Tulis_Isi_79
+  - first:
+      213: -925859120352830931
+    second: Alat_Tulis_Isi_80
+  - first:
+      213: -4147505281599348017
+    second: Alat_Tulis_Isi_81
+  - first:
+      213: 4583203435600971138
+    second: Alat_Tulis_Isi_82
+  - first:
+      213: -2576218030132100719
+    second: Alat_Tulis_Isi_83
+  - first:
+      213: 6747652920548914086
+    second: Alat_Tulis_Isi_84
+  - first:
+      213: -3685206645486970511
+    second: Alat_Tulis_Isi_85
+  - first:
+      213: -7391777319741536463
+    second: Alat_Tulis_Isi_86
+  - first:
+      213: 4938478599022068415
+    second: Alat_Tulis_Isi_87
+  - first:
+      213: 3324533282651123696
+    second: Alat_Tulis_Isi_88
+  - first:
+      213: -9002690706189425247
+    second: Alat_Tulis_Isi_89
+  - first:
+      213: -7285634364991833913
+    second: Alat_Tulis_Isi_90
+  - first:
+      213: 6769769214403934354
+    second: Alat_Tulis_Isi_91
+  - first:
+      213: 2526180223252628347
+    second: Alat_Tulis_Isi_92
+  - first:
+      213: -7309144657219840471
+    second: Alat_Tulis_Isi_93
+  - first:
+      213: 8824147940107597617
+    second: Alat_Tulis_Isi_94
+  - first:
+      213: -3063401817021585146
+    second: Alat_Tulis_Isi_95
+  - first:
+      213: 8402190523203382395
+    second: Alat_Tulis_Isi_96
+  - first:
+      213: 519295118928569041
+    second: Alat_Tulis_Isi_97
+  - first:
+      213: 695177143273485649
+    second: Alat_Tulis_Isi_98
+  - first:
+      213: -3022312551176065993
+    second: Alat_Tulis_Isi_99
+  - first:
+      213: 4089466959641920458
+    second: Alat_Tulis_Isi_100
+  - first:
+      213: 2853269296866426309
+    second: Alat_Tulis_Isi_101
+  - first:
+      213: -8147638332202189741
+    second: Alat_Tulis_Isi_102
+  - first:
+      213: 2436082049147356375
+    second: Alat_Tulis_Isi_103
+  - first:
+      213: 6347878040111071021
+    second: Alat_Tulis_Isi_104
+  - first:
+      213: -3623057451002625577
+    second: Alat_Tulis_Isi_105
+  - first:
+      213: 6384941148953629379
+    second: Alat_Tulis_Isi_106
+  - first:
+      213: -7320759212495659513
+    second: Alat_Tulis_Isi_107
+  - first:
+      213: -1319440653353628277
+    second: Alat_Tulis_Isi_108
+  - first:
+      213: 7029046537510949268
+    second: Alat_Tulis_Isi_109
+  - first:
+      213: 8179611249351869323
+    second: Alat_Tulis_Isi_110
+  - first:
+      213: -6710410758568956662
+    second: Alat_Tulis_Isi_111
+  - first:
+      213: -2841449310361972620
+    second: Alat_Tulis_Isi_112
+  - first:
+      213: -59012954881644302
+    second: Alat_Tulis_Isi_113
+  - first:
+      213: 2601529034100874869
+    second: Alat_Tulis_Isi_114
+  - first:
+      213: -7888227089113378549
+    second: Alat_Tulis_Isi_115
+  - first:
+      213: -2732408597179007895
+    second: Alat_Tulis_Isi_116
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 500
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51bef14369fd88e0800000000000000
+      internalID: -1689420080489778852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1257
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eca57d90a044a770800000000000000
+      internalID: 8621086645274651879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_2
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1256
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316959b8db3e330f0800000000000000
+      internalID: -1138315877564443117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_3
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1148
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298cfce8f41cac610800000000000000
+      internalID: 1642337561572526226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_4
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1251
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e481d7f999a13230800000000000000
+      internalID: 3616858454508012773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_5
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 1936
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e5474bfb9f5a650800000000000000
+      internalID: 6243671060180655759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_6
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 1920
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15c22b15de1b6e60800000000000000
+      internalID: 7956487067312243999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_7
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1922
+        width: 88
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46b124d767bb58e0800000000000000
+      internalID: -1703566377461107122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_8
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 5
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d350aa8b8af8fe10800000000000000
+      internalID: 2231809092595241943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_9
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 14
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7c756f184b88f50800000000000000
+      internalID: 6883950500712531911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_10
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 26
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74316669e1d690800800000000000000
+      internalID: 579114005233537863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_11
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 2
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba3605102e1e9350800000000000000
+      internalID: 6025286474608818878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_12
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 0
+        width: 13
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0df87aa605bc41f0800000000000000
+      internalID: -1059272772104422131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_13
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 47
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45cc074c52149bfa0800000000000000
+      internalID: -5784520615915369388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_14
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 16
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75a12d2de48cc730800000000000000
+      internalID: 4020734721534305660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_15
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a9e3b08c4fff400800000000000000
+      internalID: 360275635232217759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_16
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 41
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d936f7654bc2db400800000000000000
+      internalID: 341478299806950301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_17
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 36
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058c605a146ebc1c0800000000000000
+      internalID: -4482235834501248944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_18
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 28
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfefa8f2e9feeb30800000000000000
+      internalID: 4318663845925089222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_19
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7508c3891e47a88e0800000000000000
+      internalID: -1690410197853634473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_20
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 49
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df41307fe756d5c0800000000000000
+      internalID: -4191065717330587693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_21
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 36
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3051dd655aa7e60800000000000000
+      internalID: 7960857083825685428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_22
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 22
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75b7eca189e23b60800000000000000
+      internalID: 7724493054054741372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_23
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b2e03a0e2123e00800000000000000
+      internalID: 1022900821384113044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_24
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 24
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c01b763731278dd0800000000000000
+      internalID: -2483980148450586430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_25
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 1895
+        width: 229
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c7a1a16494a9520800000000000000
+      internalID: 2709558691251256336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_26
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 45
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef67ca3cfb565410800000000000000
+      internalID: 1465459867631710186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_27
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 14
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f471adc84757a87d0800000000000000
+      internalID: -2915388665329215665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_28
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 5
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4365b50401d66a0800000000000000
+      internalID: -6454484822355725131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_29
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 30
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a20e079c12fdc70800000000000000
+      internalID: 8997947729575422536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_30
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 87
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab099914a5dabeb0800000000000000
+      internalID: -4703211960054248530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_31
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 32
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dcfb5437f5f6b770800000000000000
+      internalID: 8626352578358934739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_32
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 64
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b13f66b5d8d27ad0800000000000000
+      internalID: -2705862013695872589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_33
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 11
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec6aa6fe9c59a3a0800000000000000
+      internalID: -6653685136650244896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_34
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 5
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc306dae6ca34e30800000000000000
+      internalID: 4486619245146291441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_35
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 58
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d00077ebcb7ff80800000000000000
+      internalID: -8072776280812024461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_36
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 15
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a8d7bec474bc610800000000000000
+      internalID: 1642484884800637511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_37
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 25
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5e4226ab4c55890800000000000000
+      internalID: -7469848102134553166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_38
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 169
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcf8a20d8021f970800000000000000
+      internalID: 8786840137983655120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_39
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 48
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1300686c449a8e730800000000000000
+      internalID: 4028655979536449585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_40
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 2
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cefb96d62a29a280800000000000000
+      internalID: -9031641231417147711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_41
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e846709d9b1512760800000000000000
+      internalID: 7431310718789969038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_42
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 69
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ca3538d423ecd50800000000000000
+      internalID: 6759395399226862599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_43
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 54
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b7328290e3c4680800000000000000
+      internalID: -8769566165348156649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_44
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 33
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95154436b4031f430800000000000000
+      internalID: 3814883459705622873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_45
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 2
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6a3ab0b8bb74b90800000000000000
+      internalID: -7257626068614142280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_46
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 25
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b642323d897ca40800000000000000
+      internalID: 5388443511767198519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_47
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 20
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b98e9c3de539bd0800000000000000
+      internalID: -2624649894108292196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_48
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 6
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b5a75d8e426a8c0800000000000000
+      internalID: -3988459837557417154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_49
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 46
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661cad15b152d0790800000000000000
+      internalID: -7562347400017559194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_50
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 21
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08da31b63a54c95a0800000000000000
+      internalID: -6513254392906142336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_51
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 34
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e652f94b9fcd42d0800000000000000
+      internalID: -3292747486670465307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_52
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 0
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e43f613b6e2f4590800000000000000
+      internalID: -7687875000972397340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_53
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 56
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8bdd6206a584f30800000000000000
+      internalID: 4559993991728052412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_54
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 22
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b840c040b2df9f60800000000000000
+      internalID: 8043379113949415604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_55
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 40
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9784a969039c420b0800000000000000
+      internalID: -5754253213350344583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_56
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 0
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0b7a9a8fb794630800000000000000
+      internalID: 3911794059276431537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_57
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 17
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e036299b8c9e3fce0800000000000000
+      internalID: -1372496413101759730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_58
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 31
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ea75731979e8450800000000000000
+      internalID: 6092973995833405054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_59
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 0
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7541cb7570c5c6510800000000000000
+      internalID: 1543709958887707735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_60
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 29
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b799692e414b95190800000000000000
+      internalID: -7973143663488886405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_61
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 39
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf582b369f855e60800000000000000
+      internalID: 7950418592592846785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_62
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 46
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c09088689f249ad0800000000000000
+      internalID: -2696477945253293887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_63
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 61
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4419c36bba58a50800000000000000
+      internalID: 6522808434504582315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_64
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 6
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39477fcd4da2298a0800000000000000
+      internalID: -6299925835009264493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_65
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 57
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0bd1b7d852d96650800000000000000
+      internalID: 6226739238834133774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_66
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 0
+        width: 1581
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f205d6be781284780800000000000000
+      internalID: -8698665812612001745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_67
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 15
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5683d39100b22f0800000000000000
+      internalID: -996702784131144205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_68
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 6
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd987ddf039d10d10800000000000000
+      internalID: 2090190506517039583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_69
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 31
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4854e942ffc2770800000000000000
+      internalID: 8587519122227954857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_70
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 19
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839f97f23ea5f5170800000000000000
+      internalID: 8169348180873967928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_71
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 72
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78278c401e63831f0800000000000000
+      internalID: -1065040971797335417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_72
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 80
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b3f52e8f46cee80800000000000000
+      internalID: -8148026605707511004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_73
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 63
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe76f521ed6ae0630800000000000000
+      internalID: 3895234200443250671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_74
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c729c2634dd9990800000000000000
+      internalID: -7377507285421884343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_75
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 15
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34797665ec66f4380800000000000000
+      internalID: -8984849695181924541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_76
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 105
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c44fccb7d93f3890800000000000000
+      internalID: -7476193257663281979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_77
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 102
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addb553b8a29c5450800000000000000
+      internalID: 6078894850304228826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_78
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 42
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329d44034f5bb82e0800000000000000
+      internalID: -2122402738988590813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_79
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 24
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59bad38dbce92a90800000000000000
+      internalID: -7338073819118388899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_80
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 6
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a50531900b623f0800000000000000
+      internalID: -925859120352830931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_81
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 14
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc2e63abbe91176c0800000000000000
+      internalID: -4147505281599348017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_82
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 26
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2858858ed3fca9f30800000000000000
+      internalID: 4583203435600971138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_83
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 34
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191050ad95f6f3cd0800000000000000
+      internalID: -2576218030132100719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_84
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 62
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3f1f4a49a74ad50800000000000000
+      internalID: 6747652920548914086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_85
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 28
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17917dbb4148bdcc0800000000000000
+      internalID: -3685206645486970511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_86
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 32
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1374406e0b12b6990800000000000000
+      internalID: -7391777319741536463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_87
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 66
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb24491ee10098440800000000000000
+      internalID: 4938478599022068415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_88
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 22
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff226c086d132e20800000000000000
+      internalID: 3324533282651123696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_89
+      rect:
+        serializedVersion: 2
+        x: 1883
+        y: 17
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a56ed24084001380800000000000000
+      internalID: -9002690706189425247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_90
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8784f552a34ea90800000000000000
+      internalID: -7285634364991833913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_91
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 21
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298fbe39b3d03fd50800000000000000
+      internalID: 6769769214403934354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_92
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 31
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73079d578bce0320800000000000000
+      internalID: 2526180223252628347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_93
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 4
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9269776e8a3b09a90800000000000000
+      internalID: -7309144657219840471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_94
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 27
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137bb979ccba57a70800000000000000
+      internalID: 8824147940107597617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_95
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 40
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609642c274c9c75d0800000000000000
+      internalID: -3063401817021585146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_96
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 48
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ce0be93c39a9470800000000000000
+      internalID: 8402190523203382395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_97
+      rect:
+        serializedVersion: 2
+        x: 1911
+        y: 2
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2e459c828e43700800000000000000
+      internalID: 519295118928569041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_98
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 68
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15579c8bde3c5a900800000000000000
+      internalID: 695177143273485649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_99
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 26
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c22f26fb69e06d0800000000000000
+      internalID: -3022312551176065993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_100
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 12
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3472a6884b0c830800000000000000
+      internalID: 4089466959641920458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_101
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 40
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd7048ee49d89720800000000000000
+      internalID: 2853269296866426309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_102
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 68
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c7bbada16cdee80800000000000000
+      internalID: -8147638332202189741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_103
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 65
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4422f77b3bec120800000000000000
+      internalID: 2436082049147356375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_104
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 8
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fb25ae171381850800000000000000
+      internalID: 6347878040111071021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_105
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 62
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d10820b17058bdc0800000000000000
+      internalID: -3623057451002625577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_106
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 36
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2d727652edb9850800000000000000
+      internalID: 6384941148953629379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_107
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 41
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e17058840776a90800000000000000
+      internalID: -7320759212495659513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_108
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 4
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dc5aa67b760bde0800000000000000
+      internalID: -1319440653353628277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_109
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 15
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491970a95903c8160800000000000000
+      internalID: 7029046537510949268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_110
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 50
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8348660811d38170800000000000000
+      internalID: 8179611249351869323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_111
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 33
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0da986e7f4dfd2a0800000000000000
+      internalID: -6710410758568956662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_112
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470989828e42198d0800000000000000
+      internalID: -2841449310361972620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_113
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 35
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8222bb7085e2ff0800000000000000
+      internalID: -59012954881644302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_114
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 4
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e927e7fdc7a1420800000000000000
+      internalID: 2601529034100874869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_115
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 26
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0198cd8143678290800000000000000
+      internalID: -7888227089113378549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alat_Tulis_Isi_116
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 32
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cfbe79bd8841ad0800000000000000
+      internalID: -2732408597179007895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Alat_Tulis_Isi_0: -1689420080489778852
+      Alat_Tulis_Isi_1: 8621086645274651879
+      Alat_Tulis_Isi_10: 579114005233537863
+      Alat_Tulis_Isi_100: 4089466959641920458
+      Alat_Tulis_Isi_101: 2853269296866426309
+      Alat_Tulis_Isi_102: -8147638332202189741
+      Alat_Tulis_Isi_103: 2436082049147356375
+      Alat_Tulis_Isi_104: 6347878040111071021
+      Alat_Tulis_Isi_105: -3623057451002625577
+      Alat_Tulis_Isi_106: 6384941148953629379
+      Alat_Tulis_Isi_107: -7320759212495659513
+      Alat_Tulis_Isi_108: -1319440653353628277
+      Alat_Tulis_Isi_109: 7029046537510949268
+      Alat_Tulis_Isi_11: 6025286474608818878
+      Alat_Tulis_Isi_110: 8179611249351869323
+      Alat_Tulis_Isi_111: -6710410758568956662
+      Alat_Tulis_Isi_112: -2841449310361972620
+      Alat_Tulis_Isi_113: -59012954881644302
+      Alat_Tulis_Isi_114: 2601529034100874869
+      Alat_Tulis_Isi_115: -7888227089113378549
+      Alat_Tulis_Isi_116: -2732408597179007895
+      Alat_Tulis_Isi_12: -1059272772104422131
+      Alat_Tulis_Isi_13: -5784520615915369388
+      Alat_Tulis_Isi_14: 4020734721534305660
+      Alat_Tulis_Isi_15: 360275635232217759
+      Alat_Tulis_Isi_16: 341478299806950301
+      Alat_Tulis_Isi_17: -4482235834501248944
+      Alat_Tulis_Isi_18: 4318663845925089222
+      Alat_Tulis_Isi_19: -1690410197853634473
+      Alat_Tulis_Isi_2: -1138315877564443117
+      Alat_Tulis_Isi_20: -4191065717330587693
+      Alat_Tulis_Isi_21: 7960857083825685428
+      Alat_Tulis_Isi_22: 7724493054054741372
+      Alat_Tulis_Isi_23: 1022900821384113044
+      Alat_Tulis_Isi_24: -2483980148450586430
+      Alat_Tulis_Isi_25: 2709558691251256336
+      Alat_Tulis_Isi_26: 1465459867631710186
+      Alat_Tulis_Isi_27: -2915388665329215665
+      Alat_Tulis_Isi_28: -6454484822355725131
+      Alat_Tulis_Isi_29: 8997947729575422536
+      Alat_Tulis_Isi_3: 1642337561572526226
+      Alat_Tulis_Isi_30: -4703211960054248530
+      Alat_Tulis_Isi_31: 8626352578358934739
+      Alat_Tulis_Isi_32: -2705862013695872589
+      Alat_Tulis_Isi_33: -6653685136650244896
+      Alat_Tulis_Isi_34: 4486619245146291441
+      Alat_Tulis_Isi_35: -8072776280812024461
+      Alat_Tulis_Isi_36: 1642484884800637511
+      Alat_Tulis_Isi_37: -7469848102134553166
+      Alat_Tulis_Isi_38: 8786840137983655120
+      Alat_Tulis_Isi_39: 4028655979536449585
+      Alat_Tulis_Isi_4: 3616858454508012773
+      Alat_Tulis_Isi_40: -9031641231417147711
+      Alat_Tulis_Isi_41: 7431310718789969038
+      Alat_Tulis_Isi_42: 6759395399226862599
+      Alat_Tulis_Isi_43: -8769566165348156649
+      Alat_Tulis_Isi_44: 3814883459705622873
+      Alat_Tulis_Isi_45: -7257626068614142280
+      Alat_Tulis_Isi_46: 5388443511767198519
+      Alat_Tulis_Isi_47: -2624649894108292196
+      Alat_Tulis_Isi_48: -3988459837557417154
+      Alat_Tulis_Isi_49: -7562347400017559194
+      Alat_Tulis_Isi_5: 6243671060180655759
+      Alat_Tulis_Isi_50: -6513254392906142336
+      Alat_Tulis_Isi_51: -3292747486670465307
+      Alat_Tulis_Isi_52: -7687875000972397340
+      Alat_Tulis_Isi_53: 4559993991728052412
+      Alat_Tulis_Isi_54: 8043379113949415604
+      Alat_Tulis_Isi_55: -5754253213350344583
+      Alat_Tulis_Isi_56: 3911794059276431537
+      Alat_Tulis_Isi_57: -1372496413101759730
+      Alat_Tulis_Isi_58: 6092973995833405054
+      Alat_Tulis_Isi_59: 1543709958887707735
+      Alat_Tulis_Isi_6: 7956487067312243999
+      Alat_Tulis_Isi_60: -7973143663488886405
+      Alat_Tulis_Isi_61: 7950418592592846785
+      Alat_Tulis_Isi_62: -2696477945253293887
+      Alat_Tulis_Isi_63: 6522808434504582315
+      Alat_Tulis_Isi_64: -6299925835009264493
+      Alat_Tulis_Isi_65: 6226739238834133774
+      Alat_Tulis_Isi_66: -8698665812612001745
+      Alat_Tulis_Isi_67: -996702784131144205
+      Alat_Tulis_Isi_68: 2090190506517039583
+      Alat_Tulis_Isi_69: 8587519122227954857
+      Alat_Tulis_Isi_7: -1703566377461107122
+      Alat_Tulis_Isi_70: 8169348180873967928
+      Alat_Tulis_Isi_71: -1065040971797335417
+      Alat_Tulis_Isi_72: -8148026605707511004
+      Alat_Tulis_Isi_73: 3895234200443250671
+      Alat_Tulis_Isi_74: -7377507285421884343
+      Alat_Tulis_Isi_75: -8984849695181924541
+      Alat_Tulis_Isi_76: -7476193257663281979
+      Alat_Tulis_Isi_77: 6078894850304228826
+      Alat_Tulis_Isi_78: -2122402738988590813
+      Alat_Tulis_Isi_79: -7338073819118388899
+      Alat_Tulis_Isi_8: 2231809092595241943
+      Alat_Tulis_Isi_80: -925859120352830931
+      Alat_Tulis_Isi_81: -4147505281599348017
+      Alat_Tulis_Isi_82: 4583203435600971138
+      Alat_Tulis_Isi_83: -2576218030132100719
+      Alat_Tulis_Isi_84: 6747652920548914086
+      Alat_Tulis_Isi_85: -3685206645486970511
+      Alat_Tulis_Isi_86: -7391777319741536463
+      Alat_Tulis_Isi_87: 4938478599022068415
+      Alat_Tulis_Isi_88: 3324533282651123696
+      Alat_Tulis_Isi_89: -9002690706189425247
+      Alat_Tulis_Isi_9: 6883950500712531911
+      Alat_Tulis_Isi_90: -7285634364991833913
+      Alat_Tulis_Isi_91: 6769769214403934354
+      Alat_Tulis_Isi_92: 2526180223252628347
+      Alat_Tulis_Isi_93: -7309144657219840471
+      Alat_Tulis_Isi_94: 8824147940107597617
+      Alat_Tulis_Isi_95: -3063401817021585146
+      Alat_Tulis_Isi_96: 8402190523203382395
+      Alat_Tulis_Isi_97: 519295118928569041
+      Alat_Tulis_Isi_98: 695177143273485649
+      Alat_Tulis_Isi_99: -3022312551176065993
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1196 @@
+fileFormatVersion: 2
+guid: e871e3c4e5136e24cb4a37b87a0150d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4759394168775007744
+    second: Kaleng_Polos_TutupKuning_0
+  - first:
+      213: -2128210258727983211
+    second: Kaleng_Polos_TutupKuning_1
+  - first:
+      213: 5330596230513437128
+    second: Kaleng_Polos_TutupKuning_2
+  - first:
+      213: -6251620342576567689
+    second: Kaleng_Polos_TutupKuning_3
+  - first:
+      213: 7935580723309068558
+    second: Kaleng_Polos_TutupKuning_4
+  - first:
+      213: 5470639168199502384
+    second: Kaleng_Polos_TutupKuning_5
+  - first:
+      213: -5991867446697169757
+    second: Kaleng_Polos_TutupKuning_6
+  - first:
+      213: 7397547975762599364
+    second: Kaleng_Polos_TutupKuning_7
+  - first:
+      213: -599538106657309506
+    second: Kaleng_Polos_TutupKuning_8
+  - first:
+      213: 9192010964848877075
+    second: Kaleng_Polos_TutupKuning_9
+  - first:
+      213: 8736813050444033266
+    second: Kaleng_Polos_TutupKuning_10
+  - first:
+      213: 4726547625745701451
+    second: Kaleng_Polos_TutupKuning_11
+  - first:
+      213: -2520148176437713216
+    second: Kaleng_Polos_TutupKuning_12
+  - first:
+      213: 4251350337301273662
+    second: Kaleng_Polos_TutupKuning_13
+  - first:
+      213: 1971541166852535776
+    second: Kaleng_Polos_TutupKuning_14
+  - first:
+      213: -5116541475620321805
+    second: Kaleng_Polos_TutupKuning_15
+  - first:
+      213: 1698820122315198313
+    second: Kaleng_Polos_TutupKuning_16
+  - first:
+      213: 6482216160798569048
+    second: Kaleng_Polos_TutupKuning_17
+  - first:
+      213: 1702792638508091210
+    second: Kaleng_Polos_TutupKuning_18
+  - first:
+      213: 2619636950431950420
+    second: Kaleng_Polos_TutupKuning_19
+  - first:
+      213: -7735552149102314938
+    second: Kaleng_Polos_TutupKuning_20
+  - first:
+      213: 3290368382318662867
+    second: Kaleng_Polos_TutupKuning_21
+  - first:
+      213: 3344606172761625119
+    second: Kaleng_Polos_TutupKuning_22
+  - first:
+      213: -5260945805585842255
+    second: Kaleng_Polos_TutupKuning_23
+  - first:
+      213: -8207507281033195227
+    second: Kaleng_Polos_TutupKuning_24
+  - first:
+      213: -1485087751931827139
+    second: Kaleng_Polos_TutupKuning_25
+  - first:
+      213: 1096594996904982263
+    second: Kaleng_Polos_TutupKuning_26
+  - first:
+      213: -9108084867737890224
+    second: Kaleng_Polos_TutupKuning_27
+  - first:
+      213: 2928269827236298118
+    second: Kaleng_Polos_TutupKuning_28
+  - first:
+      213: 8691190994707831795
+    second: Kaleng_Polos_TutupKuning_29
+  - first:
+      213: 432383334829388007
+    second: Kaleng_Polos_TutupKuning_30
+  - first:
+      213: -4268889987831909566
+    second: Kaleng_Polos_TutupKuning_31
+  - first:
+      213: 5856151744640284392
+    second: Kaleng_Polos_TutupKuning_32
+  - first:
+      213: 6415020055017347659
+    second: Kaleng_Polos_TutupKuning_33
+  - first:
+      213: 7554174950696344910
+    second: Kaleng_Polos_TutupKuning_34
+  - first:
+      213: 3032893055971640822
+    second: Kaleng_Polos_TutupKuning_35
+  - first:
+      213: 1047963100371447726
+    second: Kaleng_Polos_TutupKuning_36
+  - first:
+      213: -1289188831548654541
+    second: Kaleng_Polos_TutupKuning_37
+  - first:
+      213: 1031562770361664411
+    second: Kaleng_Polos_TutupKuning_38
+  - first:
+      213: 6986147124364472396
+    second: Kaleng_Polos_TutupKuning_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1897
+        width: 215
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002a918483c33fdb0800000000000000
+      internalID: -4759394168775007744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_1
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 2001
+        width: 338
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5972d21ab041772e0800000000000000
+      internalID: -2128210258727983211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_2
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 1991
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c92ac867051af940800000000000000
+      internalID: 5330596230513437128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1847
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a2e12cb68cd39a0800000000000000
+      internalID: -6251620342576567689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1823
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0146439f98d02e60800000000000000
+      internalID: 7935580723309068558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_5
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1835
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03aaedab65d9beb40800000000000000
+      internalID: 5470639168199502384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_6
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1827
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac6362bd4c98dca0800000000000000
+      internalID: -5991867446697169757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_7
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1843
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd5d38a0be59a660800000000000000
+      internalID: 7397547975762599364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_8
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1743
+        width: 86
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc716bb4430ea7f0800000000000000
+      internalID: -599538106657309506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_9
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1836
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e105b6545909f70800000000000000
+      internalID: 9192010964848877075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_10
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1837
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fca6b40e256f3970800000000000000
+      internalID: 8736813050444033266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1794
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ad986f502189140800000000000000
+      internalID: 4726547625745701451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1743
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6e41af592a60dd0800000000000000
+      internalID: -2520148176437713216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1737
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c549e6b94dffa30800000000000000
+      internalID: 4251350337301273662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1640
+        width: 32
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5fd4ede325c5b10800000000000000
+      internalID: 1971541166852535776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_15
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1727
+        width: 37
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f50913f2a46ef8b0800000000000000
+      internalID: -5116541475620321805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_16
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1745
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f02e786eb639710800000000000000
+      internalID: 1698820122315198313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_17
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1708
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852f1b5014575f950800000000000000
+      internalID: 6482216160798569048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1093
+        width: 190
+        height: 612
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47cc6802e881a710800000000000000
+      internalID: 1702792638508091210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_19
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 313
+        width: 801
+        height: 1244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456ebfe4de1da5420800000000000000
+      internalID: 2619636950431950420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 162
+        width: 286
+        height: 871
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a3f3b1e4cc5a490800000000000000
+      internalID: -7735552149102314938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_21
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 0
+        width: 74
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4d7405c9cb9ad20800000000000000
+      internalID: 3290368382318662867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_22
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 140
+        width: 166
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f121909f79d6a6e20800000000000000
+      internalID: 3344606172761625119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_23
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 0
+        width: 184
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf797bd9ad5df6b0800000000000000
+      internalID: -5260945805585842255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_24
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 127
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5219596fc93191e80800000000000000
+      internalID: -8207507281033195227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_25
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 129
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ce1d5de88e36be0800000000000000
+      internalID: -1485087751931827139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_26
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 0
+        width: 130
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6fdf4f653e73f00800000000000000
+      internalID: 1096594996904982263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_27
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 108
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0525f5ac115999180800000000000000
+      internalID: -9108084867737890224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_28
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 86
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68df9eaa4ed43a820800000000000000
+      internalID: 2928269827236298118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_29
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 73
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb52aa69205d9870800000000000000
+      internalID: 8691190994707831795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_30
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 77
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0fd472a52200600800000000000000
+      internalID: 432383334829388007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_31
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 65
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243be027c2bd1c4c0800000000000000
+      internalID: -4268889987831909566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_32
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 40
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6711a0cfa354150800000000000000
+      internalID: 5856151744640284392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_33
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 18
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ad05670cab60950800000000000000
+      internalID: 6415020055017347659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_34
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 28
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4dd86b0812d5d860800000000000000
+      internalID: 7554174950696344910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_35
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 6
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f540fa5a20071a20800000000000000
+      internalID: 3032893055971640822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_36
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 13
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf6b5f23ec1b8e00800000000000000
+      internalID: 1047963100371447726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_37
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c342f8691eb1ee0800000000000000
+      internalID: -1289188831548654541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_38
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 0
+        width: 12
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93cceacfd8d05e00800000000000000
+      internalID: 1031562770361664411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Polos_TutupKuning_39
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c407c50abc7c3f060800000000000000
+      internalID: 6986147124364472396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Kaleng_Polos_TutupKuning_0: -4759394168775007744
+      Kaleng_Polos_TutupKuning_1: -2128210258727983211
+      Kaleng_Polos_TutupKuning_10: 8736813050444033266
+      Kaleng_Polos_TutupKuning_11: 4726547625745701451
+      Kaleng_Polos_TutupKuning_12: -2520148176437713216
+      Kaleng_Polos_TutupKuning_13: 4251350337301273662
+      Kaleng_Polos_TutupKuning_14: 1971541166852535776
+      Kaleng_Polos_TutupKuning_15: -5116541475620321805
+      Kaleng_Polos_TutupKuning_16: 1698820122315198313
+      Kaleng_Polos_TutupKuning_17: 6482216160798569048
+      Kaleng_Polos_TutupKuning_18: 1702792638508091210
+      Kaleng_Polos_TutupKuning_19: 2619636950431950420
+      Kaleng_Polos_TutupKuning_2: 5330596230513437128
+      Kaleng_Polos_TutupKuning_20: -7735552149102314938
+      Kaleng_Polos_TutupKuning_21: 3290368382318662867
+      Kaleng_Polos_TutupKuning_22: 3344606172761625119
+      Kaleng_Polos_TutupKuning_23: -5260945805585842255
+      Kaleng_Polos_TutupKuning_24: -8207507281033195227
+      Kaleng_Polos_TutupKuning_25: -1485087751931827139
+      Kaleng_Polos_TutupKuning_26: 1096594996904982263
+      Kaleng_Polos_TutupKuning_27: -9108084867737890224
+      Kaleng_Polos_TutupKuning_28: 2928269827236298118
+      Kaleng_Polos_TutupKuning_29: 8691190994707831795
+      Kaleng_Polos_TutupKuning_3: -6251620342576567689
+      Kaleng_Polos_TutupKuning_30: 432383334829388007
+      Kaleng_Polos_TutupKuning_31: -4268889987831909566
+      Kaleng_Polos_TutupKuning_32: 5856151744640284392
+      Kaleng_Polos_TutupKuning_33: 6415020055017347659
+      Kaleng_Polos_TutupKuning_34: 7554174950696344910
+      Kaleng_Polos_TutupKuning_35: 3032893055971640822
+      Kaleng_Polos_TutupKuning_36: 1047963100371447726
+      Kaleng_Polos_TutupKuning_37: -1289188831548654541
+      Kaleng_Polos_TutupKuning_38: 1031562770361664411
+      Kaleng_Polos_TutupKuning_39: 6986147124364472396
+      Kaleng_Polos_TutupKuning_4: 7935580723309068558
+      Kaleng_Polos_TutupKuning_5: 5470639168199502384
+      Kaleng_Polos_TutupKuning_6: -5991867446697169757
+      Kaleng_Polos_TutupKuning_7: 7397547975762599364
+      Kaleng_Polos_TutupKuning_8: -599538106657309506
+      Kaleng_Polos_TutupKuning_9: 9192010964848877075
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

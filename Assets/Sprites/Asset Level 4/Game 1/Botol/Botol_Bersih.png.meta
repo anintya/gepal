@@ -1,0 +1,4472 @@
+fileFormatVersion: 2
+guid: 158dc09d2e3e2a9419622ac291cd6eea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2709913836149794479
+    second: Botol_Bersih_0
+  - first:
+      213: 3105545332371693485
+    second: Botol_Bersih_1
+  - first:
+      213: -1907483613670826392
+    second: Botol_Bersih_2
+  - first:
+      213: 476807079579096420
+    second: Botol_Bersih_3
+  - first:
+      213: -5823668236198741558
+    second: Botol_Bersih_4
+  - first:
+      213: -2015233429348986012
+    second: Botol_Bersih_5
+  - first:
+      213: 3984126914551044839
+    second: Botol_Bersih_6
+  - first:
+      213: -3897800367121902878
+    second: Botol_Bersih_7
+  - first:
+      213: 7653477548492249023
+    second: Botol_Bersih_8
+  - first:
+      213: 1753775755022350265
+    second: Botol_Bersih_9
+  - first:
+      213: 8154743464112075387
+    second: Botol_Bersih_10
+  - first:
+      213: 1903997497111802530
+    second: Botol_Bersih_11
+  - first:
+      213: -7933368821929497985
+    second: Botol_Bersih_12
+  - first:
+      213: -5519529572396696446
+    second: Botol_Bersih_13
+  - first:
+      213: -5331646709374693583
+    second: Botol_Bersih_14
+  - first:
+      213: -3569694473047589841
+    second: Botol_Bersih_15
+  - first:
+      213: -2387388026073888669
+    second: Botol_Bersih_16
+  - first:
+      213: -4665949824891088517
+    second: Botol_Bersih_17
+  - first:
+      213: -5501425140155204537
+    second: Botol_Bersih_18
+  - first:
+      213: -8537444344389741907
+    second: Botol_Bersih_19
+  - first:
+      213: 717716331637597108
+    second: Botol_Bersih_20
+  - first:
+      213: 2401501878430337855
+    second: Botol_Bersih_21
+  - first:
+      213: -213761027087979677
+    second: Botol_Bersih_22
+  - first:
+      213: -8558394972741715037
+    second: Botol_Bersih_23
+  - first:
+      213: -7012661256457428210
+    second: Botol_Bersih_24
+  - first:
+      213: -7601497614623122662
+    second: Botol_Bersih_25
+  - first:
+      213: 2887985162796667292
+    second: Botol_Bersih_26
+  - first:
+      213: -6194820912605800897
+    second: Botol_Bersih_27
+  - first:
+      213: -8276477972478147268
+    second: Botol_Bersih_28
+  - first:
+      213: -194324782327702601
+    second: Botol_Bersih_29
+  - first:
+      213: 6804472513580605667
+    second: Botol_Bersih_30
+  - first:
+      213: 4115254099011266359
+    second: Botol_Bersih_31
+  - first:
+      213: -8164446010905458060
+    second: Botol_Bersih_32
+  - first:
+      213: 1395501716618930458
+    second: Botol_Bersih_33
+  - first:
+      213: 9143039404361724519
+    second: Botol_Bersih_34
+  - first:
+      213: -6275940778683806474
+    second: Botol_Bersih_35
+  - first:
+      213: -6354717583020815375
+    second: Botol_Bersih_36
+  - first:
+      213: 2400758456073627890
+    second: Botol_Bersih_37
+  - first:
+      213: 5067123126635053445
+    second: Botol_Bersih_38
+  - first:
+      213: 3925027863355889957
+    second: Botol_Bersih_39
+  - first:
+      213: -5838044642138887480
+    second: Botol_Bersih_40
+  - first:
+      213: -4773625797171983449
+    second: Botol_Bersih_41
+  - first:
+      213: 9120963511262817652
+    second: Botol_Bersih_42
+  - first:
+      213: -5298010677536512807
+    second: Botol_Bersih_43
+  - first:
+      213: 4256087585471587725
+    second: Botol_Bersih_44
+  - first:
+      213: -1078937790757379528
+    second: Botol_Bersih_45
+  - first:
+      213: -7646491770538911103
+    second: Botol_Bersih_46
+  - first:
+      213: -1495692306298258242
+    second: Botol_Bersih_47
+  - first:
+      213: 4065014943347996767
+    second: Botol_Bersih_48
+  - first:
+      213: 4041964550155668375
+    second: Botol_Bersih_49
+  - first:
+      213: 1622953115931599519
+    second: Botol_Bersih_50
+  - first:
+      213: 3391279199228554760
+    second: Botol_Bersih_51
+  - first:
+      213: 6645775662669397077
+    second: Botol_Bersih_52
+  - first:
+      213: 699256307869551507
+    second: Botol_Bersih_53
+  - first:
+      213: 6912531879722063206
+    second: Botol_Bersih_54
+  - first:
+      213: -1118931492582910956
+    second: Botol_Bersih_55
+  - first:
+      213: -7609360808090238226
+    second: Botol_Bersih_56
+  - first:
+      213: 6953231050415103692
+    second: Botol_Bersih_57
+  - first:
+      213: -113924920739964576
+    second: Botol_Bersih_58
+  - first:
+      213: 1086356839489393102
+    second: Botol_Bersih_59
+  - first:
+      213: -6205209026227343057
+    second: Botol_Bersih_60
+  - first:
+      213: -1956405848560423655
+    second: Botol_Bersih_61
+  - first:
+      213: 1742346583111653622
+    second: Botol_Bersih_62
+  - first:
+      213: 4686393898407217284
+    second: Botol_Bersih_63
+  - first:
+      213: 6256047540110603945
+    second: Botol_Bersih_64
+  - first:
+      213: 5195301135785498434
+    second: Botol_Bersih_65
+  - first:
+      213: -6270427863969092373
+    second: Botol_Bersih_66
+  - first:
+      213: 7775502793112354952
+    second: Botol_Bersih_67
+  - first:
+      213: 5904031589156824341
+    second: Botol_Bersih_68
+  - first:
+      213: -1966226663270035482
+    second: Botol_Bersih_69
+  - first:
+      213: 4678273346665709685
+    second: Botol_Bersih_70
+  - first:
+      213: 6535862690400176649
+    second: Botol_Bersih_71
+  - first:
+      213: 1852000692700931776
+    second: Botol_Bersih_72
+  - first:
+      213: 8031686014320533590
+    second: Botol_Bersih_73
+  - first:
+      213: 3208578587036667948
+    second: Botol_Bersih_74
+  - first:
+      213: -2977714016044545618
+    second: Botol_Bersih_75
+  - first:
+      213: 5316378792046433188
+    second: Botol_Bersih_76
+  - first:
+      213: -2063236618623923682
+    second: Botol_Bersih_77
+  - first:
+      213: -5648530380905224292
+    second: Botol_Bersih_78
+  - first:
+      213: 3992747302698195714
+    second: Botol_Bersih_79
+  - first:
+      213: -1487805260539912748
+    second: Botol_Bersih_80
+  - first:
+      213: -2910909076398744012
+    second: Botol_Bersih_81
+  - first:
+      213: -4207849600040337857
+    second: Botol_Bersih_82
+  - first:
+      213: -5472495902633067695
+    second: Botol_Bersih_83
+  - first:
+      213: 2365741056120829864
+    second: Botol_Bersih_84
+  - first:
+      213: -8786823266049303147
+    second: Botol_Bersih_85
+  - first:
+      213: 3917719290742874012
+    second: Botol_Bersih_86
+  - first:
+      213: -1018644856466784861
+    second: Botol_Bersih_87
+  - first:
+      213: 2604754084239042170
+    second: Botol_Bersih_88
+  - first:
+      213: 4335364327443342163
+    second: Botol_Bersih_89
+  - first:
+      213: -5684435924558078805
+    second: Botol_Bersih_90
+  - first:
+      213: -4576055470700112006
+    second: Botol_Bersih_91
+  - first:
+      213: -7190780017851242697
+    second: Botol_Bersih_92
+  - first:
+      213: -9063465995918342502
+    second: Botol_Bersih_93
+  - first:
+      213: 3433628833029200962
+    second: Botol_Bersih_94
+  - first:
+      213: 692367535539580913
+    second: Botol_Bersih_95
+  - first:
+      213: -1667924951160870092
+    second: Botol_Bersih_96
+  - first:
+      213: -4589635304855146211
+    second: Botol_Bersih_97
+  - first:
+      213: 7951706638274475978
+    second: Botol_Bersih_98
+  - first:
+      213: -3673183774758244382
+    second: Botol_Bersih_99
+  - first:
+      213: -8228934976742507349
+    second: Botol_Bersih_100
+  - first:
+      213: -1760581477730611261
+    second: Botol_Bersih_101
+  - first:
+      213: -9025945441887620038
+    second: Botol_Bersih_102
+  - first:
+      213: 7386974979297156201
+    second: Botol_Bersih_103
+  - first:
+      213: -3463299267083299795
+    second: Botol_Bersih_104
+  - first:
+      213: -6705386808384509359
+    second: Botol_Bersih_105
+  - first:
+      213: -2534220321768379297
+    second: Botol_Bersih_106
+  - first:
+      213: 5184502310637221021
+    second: Botol_Bersih_107
+  - first:
+      213: 7007278811574675020
+    second: Botol_Bersih_108
+  - first:
+      213: 6754463060160092984
+    second: Botol_Bersih_109
+  - first:
+      213: -5274855785450972749
+    second: Botol_Bersih_110
+  - first:
+      213: 3818998661088288229
+    second: Botol_Bersih_111
+  - first:
+      213: -6240201704033298929
+    second: Botol_Bersih_112
+  - first:
+      213: -6554065274813140159
+    second: Botol_Bersih_113
+  - first:
+      213: -4115020670620492264
+    second: Botol_Bersih_114
+  - first:
+      213: 7481689288723662857
+    second: Botol_Bersih_115
+  - first:
+      213: -8889576669346276784
+    second: Botol_Bersih_116
+  - first:
+      213: -3662854467463761648
+    second: Botol_Bersih_117
+  - first:
+      213: 7085818268240794720
+    second: Botol_Bersih_118
+  - first:
+      213: -8779054469928909169
+    second: Botol_Bersih_119
+  - first:
+      213: -3087526867679623349
+    second: Botol_Bersih_120
+  - first:
+      213: 7871177066480008743
+    second: Botol_Bersih_121
+  - first:
+      213: -4769485379754091943
+    second: Botol_Bersih_122
+  - first:
+      213: -3157675378529163105
+    second: Botol_Bersih_123
+  - first:
+      213: 1729398311381883620
+    second: Botol_Bersih_124
+  - first:
+      213: 6341836489691031842
+    second: Botol_Bersih_125
+  - first:
+      213: 5466752221346741170
+    second: Botol_Bersih_126
+  - first:
+      213: 113810297779539315
+    second: Botol_Bersih_127
+  - first:
+      213: -3193806995935248193
+    second: Botol_Bersih_128
+  - first:
+      213: 8732583584917951012
+    second: Botol_Bersih_129
+  - first:
+      213: 6882223000990891933
+    second: Botol_Bersih_130
+  - first:
+      213: 6125778002678448601
+    second: Botol_Bersih_131
+  - first:
+      213: -4557831240478726987
+    second: Botol_Bersih_132
+  - first:
+      213: 5259065277825592839
+    second: Botol_Bersih_133
+  - first:
+      213: -6959702650782602158
+    second: Botol_Bersih_134
+  - first:
+      213: 4934854424918086209
+    second: Botol_Bersih_135
+  - first:
+      213: -973338365848219815
+    second: Botol_Bersih_136
+  - first:
+      213: 2906996712395514702
+    second: Botol_Bersih_137
+  - first:
+      213: -6819644669724185783
+    second: Botol_Bersih_138
+  - first:
+      213: -3294860225912998696
+    second: Botol_Bersih_139
+  - first:
+      213: 7756356985328546847
+    second: Botol_Bersih_140
+  - first:
+      213: -2987079216841630650
+    second: Botol_Bersih_141
+  - first:
+      213: -4631539237335896929
+    second: Botol_Bersih_142
+  - first:
+      213: -5469736727074439789
+    second: Botol_Bersih_143
+  - first:
+      213: -41880529924698869
+    second: Botol_Bersih_144
+  - first:
+      213: 8949575499950495133
+    second: Botol_Bersih_145
+  - first:
+      213: 5805203735042262705
+    second: Botol_Bersih_146
+  - first:
+      213: 8751898543437146026
+    second: Botol_Bersih_147
+  - first:
+      213: 2149313542748458193
+    second: Botol_Bersih_148
+  - first:
+      213: 4244469714221506875
+    second: Botol_Bersih_149
+  - first:
+      213: 4752111850401020762
+    second: Botol_Bersih_150
+  - first:
+      213: -1525528572147085170
+    second: Botol_Bersih_151
+  - first:
+      213: -10755818923128118
+    second: Botol_Bersih_152
+  - first:
+      213: -4024131560833463027
+    second: Botol_Bersih_153
+  - first:
+      213: -707847531857868498
+    second: Botol_Bersih_154
+  - first:
+      213: 1162543273085564254
+    second: Botol_Bersih_155
+  - first:
+      213: 7698893075537743331
+    second: Botol_Bersih_156
+  - first:
+      213: -2632994885235498167
+    second: Botol_Bersih_157
+  - first:
+      213: 8017428057248842953
+    second: Botol_Bersih_158
+  - first:
+      213: -8157697881246480020
+    second: Botol_Bersih_159
+  - first:
+      213: 1527949997884840116
+    second: Botol_Bersih_160
+  - first:
+      213: 6620638923408107240
+    second: Botol_Bersih_161
+  - first:
+      213: -1550269002739272821
+    second: Botol_Bersih_162
+  - first:
+      213: 2062253590464264094
+    second: Botol_Bersih_163
+  - first:
+      213: -1659818079612787965
+    second: Botol_Bersih_164
+  - first:
+      213: 6172258379302188063
+    second: Botol_Bersih_165
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Botol_Bersih_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6ef97b64c8b9520800000000000000
+      internalID: 2709913836149794479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1613
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf13e1a60d191b20800000000000000
+      internalID: 3105545332371693485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1607
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e954872c14785e0800000000000000
+      internalID: -1907483613670826392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_3
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1609
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46514bc3385fd9600800000000000000
+      internalID: 476807079579096420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_4
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1614
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9f5a3289c2e2fa0800000000000000
+      internalID: -5823668236198741558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_5
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1609
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46359288fd37804e0800000000000000
+      internalID: -2015233429348986012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_6
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 1610
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea53e9e1567a4730800000000000000
+      internalID: 3984126914551044839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_7
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1600
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2df40b73b38e9c0800000000000000
+      internalID: -3897800367121902878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_8
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1601
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7de4ec74d963a60800000000000000
+      internalID: 7653477548492249023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_9
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 1600
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7bccdd1c9a65810800000000000000
+      internalID: 1753775755022350265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_10
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 1592
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72b6d499f77b2170800000000000000
+      internalID: 8154743464112075387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 976
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2f494c2ab5c6a10800000000000000
+      internalID: 1903997497111802530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 851
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7aabb8d61307e190800000000000000
+      internalID: -7933368821929497985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 783
+        width: 35
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28cf70ef811b663b0800000000000000
+      internalID: -5519529572396696446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_14
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 855
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f47dbe09f2206b0800000000000000
+      internalID: -5331646709374693583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_15
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 839
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2cb2513ac5e57ec0800000000000000
+      internalID: -3569694473047589841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_16
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 825
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36848dc3d3b4eded0800000000000000
+      internalID: -2387388026073888669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_17
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 823
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7112930b573f3fb0800000000000000
+      internalID: -4665949824891088517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_18
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 831
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c35aa9bf207a3b0800000000000000
+      internalID: -5501425140155204537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_19
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 820
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da25bf22a97e48980800000000000000
+      internalID: -8537444344389741907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_20
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 803
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b361c47337d5f900800000000000000
+      internalID: 717716331637597108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_21
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 797
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b06471c39d35120800000000000000
+      internalID: 2401501878430337855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_22
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 782
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b29997a71980df0800000000000000
+      internalID: -213761027087979677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_23
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 779
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abbd3add197a3980800000000000000
+      internalID: -8558394972741715037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_24
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 780
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03e5beedb50eae90800000000000000
+      internalID: -7012661256457428210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 773
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1bd867a13e028690800000000000000
+      internalID: -7601497614623122662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_26
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 767
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c911811543f241820800000000000000
+      internalID: 2887985162796667292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_27
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 768
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3658f89333970aa0800000000000000
+      internalID: -6194820912605800897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_28
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 487
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35481b722b042d80800000000000000
+      internalID: -8276477972478147268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_29
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 415
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb5d4ad3ae9d4df0800000000000000
+      internalID: -194324782327702601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_30
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 384
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0a1ef03b75e6e50800000000000000
+      internalID: 6804472513580605667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_31
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 334
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737690cacc15c1930800000000000000
+      internalID: 4115254099011266359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_32
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 338
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a00243c9f02be80800000000000000
+      internalID: -8164446010905458060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_33
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 319
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19e486ea61dd5310800000000000000
+      internalID: 1395501716618930458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_34
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 183
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762316875e992ee70800000000000000
+      internalID: 9143039404361724519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_35
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 177
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fcc927fc1167e8a0800000000000000
+      internalID: -6275940778683806474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_36
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 161
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb8d18e6028fc7a0800000000000000
+      internalID: -6354717583020815375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_37
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 160
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8a8c59815315120800000000000000
+      internalID: 2400758456073627890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_38
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 156
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581cf3c03a9025640800000000000000
+      internalID: 5067123126635053445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_39
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 163
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52996d8cb00887630800000000000000
+      internalID: 3925027863355889957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_40
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 159
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca607a44591bfea0800000000000000
+      internalID: -5838044642138887480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_41
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 159
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab4ce411aca0cdb0800000000000000
+      internalID: -4773625797171983449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_42
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 159
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47dae121dfb249e70800000000000000
+      internalID: 9120963511262817652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_43
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 164
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4a53ddb5fa976b0800000000000000
+      internalID: -5298010677536512807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_44
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 154
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85ebf8fb19a01b30800000000000000
+      internalID: 4256087585471587725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_45
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 124
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8326927bbc7d601f0800000000000000
+      internalID: -1078937790757379528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_46
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 135
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a941f5f3432e590800000000000000
+      internalID: -7646491770538911103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_47
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 118
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebcbecd95cb3e3be0800000000000000
+      internalID: -1495692306298258242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_48
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 115
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5879e8bd85d96830800000000000000
+      internalID: 4065014943347996767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_49
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 113
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b00c6d751f71830800000000000000
+      internalID: 4041964550155668375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_50
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 112
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92673a9243e58610800000000000000
+      internalID: 1622953115931599519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_51
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 110
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e6034c67e301f20800000000000000
+      internalID: 3391279199228554760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_52
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 120
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c785e11c98a3c50800000000000000
+      internalID: 6645775662669397077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_53
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 113
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b048d38e144b900800000000000000
+      internalID: 699256307869551507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_54
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 108
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6659565de1f3eef50800000000000000
+      internalID: 6912531879722063206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_55
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 110
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41419906cb1c870f0800000000000000
+      internalID: -1118931492582910956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_56
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 98
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2800249ae166690800000000000000
+      internalID: -7609360808090238226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_57
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 103
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce5531fcc6de7060800000000000000
+      internalID: 6953231050415103692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 90
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069da3063e14b6ef0800000000000000
+      internalID: -113924920739964576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_59
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 101
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1d41d2ac3831f00800000000000000
+      internalID: 1086356839489393102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_60
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 98
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21fbaa644ba2e9a0800000000000000
+      internalID: -6205209026227343057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_61
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 94
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d2f080f3379d4e0800000000000000
+      internalID: -1956405848560423655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_62
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 101
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f85cf96cfe0e2810800000000000000
+      internalID: 1742346583111653622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_63
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 96
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488ce18cb6a690140800000000000000
+      internalID: 4686393898407217284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_64
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 95
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6bf3e7712f1d650800000000000000
+      internalID: 6256047540110603945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_65
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 101
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2479dab6bda691840800000000000000
+      internalID: 5195301135785498434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_66
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 102
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec29627417faf8a0800000000000000
+      internalID: -6270427863969092373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_67
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880058d089228eb60800000000000000
+      internalID: 7775502793112354952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_68
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 88
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515a06e03755fe150800000000000000
+      internalID: 5904031589156824341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_69
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 84
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef43eb644f86b4e0800000000000000
+      internalID: -1966226663270035482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_70
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 80
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570003e72d09ce040800000000000000
+      internalID: 4678273346665709685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_71
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 64
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a080a0d7c04ba50800000000000000
+      internalID: 6535862690400176649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_72
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 85
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6673451d0a3b910800000000000000
+      internalID: 1852000692700931776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_73
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 65
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6506c0750e7467f60800000000000000
+      internalID: 8031686014320533590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_74
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 74
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20de32a939278c20800000000000000
+      internalID: 3208578587036667948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_75
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 76
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea986f601e80da6d0800000000000000
+      internalID: -2977714016044545618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_76
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 72
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3195f085297c940800000000000000
+      internalID: 5316378792046433188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 63
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ac7531a39ed53e0800000000000000
+      internalID: -2063236618623923682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_78
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 63
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c976427bb836c91b0800000000000000
+      internalID: -5648530380905224292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_79
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 68
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b993f6486196730800000000000000
+      internalID: 3992747302698195714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_80
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 59
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd9f8e8ff04a5be0800000000000000
+      internalID: -1487805260539912748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_81
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 65
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43edacf1e9f5a97d0800000000000000
+      internalID: -2910909076398744012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_82
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 51
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e73593517ba95c0800000000000000
+      internalID: -4207849600040337857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_83
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 51
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b76c898f9cd04b0800000000000000
+      internalID: -5472495902633067695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_84
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 50
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7b3a0d4fcc4d020800000000000000
+      internalID: 2365741056120829864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_85
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 54
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d5efa4bceee0680800000000000000
+      internalID: -8786823266049303147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_86
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 55
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f9c6e10f88e5630800000000000000
+      internalID: 3917719290742874012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_87
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 48
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3adb40a66eb0dd1f0800000000000000
+      internalID: -1018644856466784861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_88
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 57
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76e05ef902f52420800000000000000
+      internalID: 2604754084239042170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_89
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 49
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3532925d2ee4a2c30800000000000000
+      internalID: 4335364327443342163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_90
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 51
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac1f30e4a3dc11b0800000000000000
+      internalID: -5684435924558078805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_91
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 51
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77df6c5bc59e70c0800000000000000
+      internalID: -4576055470700112006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_92
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 46
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737eff11ca7353c90800000000000000
+      internalID: -7190780017851242697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_93
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 36
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96847f62b9183280800000000000000
+      internalID: -9063465995918342502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_94
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 47
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c9e334b33b6af20800000000000000
+      internalID: 3433628833029200962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_95
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 41
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff69d1fa98cb9900800000000000000
+      internalID: 692367535539580913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_96
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 48
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43bab0e08175ad8e0800000000000000
+      internalID: -1667924951160870092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_97
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 42
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d117485d1075e40c0800000000000000
+      internalID: -4589635304855146211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_98
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 39
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7377cbe032a5e60800000000000000
+      internalID: 7951706638274475978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_99
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 34
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef6ec671da360dc0800000000000000
+      internalID: -3673183774758244382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_100
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 30
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bacb977cc33fccd80800000000000000
+      internalID: -8228934976742507349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_101
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 28
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf0cb559782197e0800000000000000
+      internalID: -1760581477730611261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_102
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 28
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a347b3e21766db280800000000000000
+      internalID: -9025945441887620038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_103
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 30
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c94b51b9ec38660800000000000000
+      internalID: 7386974979297156201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_104
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 29
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2411aa7aa3efefc0800000000000000
+      internalID: -3463299267083299795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_105
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 31
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15aa6a4793ea1f2a0800000000000000
+      internalID: -6705386808384509359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_106
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c6b625b04a4dcd0800000000000000
+      internalID: -2534220321768379297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_107
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 27
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9439b2026d03f740800000000000000
+      internalID: 5184502310637221021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_108
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 26
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46a706f3fade3160800000000000000
+      internalID: 7007278811574675020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_109
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 14
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b1755dd5cacbd50800000000000000
+      internalID: 6754463060160092984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_110
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 24
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9d7ca4c92fbc6b0800000000000000
+      internalID: -5274855785450972749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_111
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 20
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed1cdf5c0fcff430800000000000000
+      internalID: 3818998661088288229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_112
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 31
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06de48bc995669a0800000000000000
+      internalID: -6240201704033298929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_113
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 27
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1433a048b584b05a0800000000000000
+      internalID: -6554065274813140159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_114
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 15
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e964c908284e6c0800000000000000
+      internalID: -4115020670620492264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_115
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 28
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9080836b4cc44d760800000000000000
+      internalID: 7481689288723662857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_116
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 21
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ad3044e11e1a480800000000000000
+      internalID: -8889576669346276784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_117
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 28
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011bedab44dea2dc0800000000000000
+      internalID: -3662854467463761648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_118
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 25
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06457753c22e55260800000000000000
+      internalID: 7085818268240794720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_119
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 21
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86051819788a2680800000000000000
+      internalID: -8779054469928909169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_120
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 30
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b474b791ca6e625d0800000000000000
+      internalID: -3087526867679623349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_121
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72efdb3b6d90c3d60800000000000000
+      internalID: 7871177066480008743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_122
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a965221526fcdb0800000000000000
+      internalID: -4769485379754091943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_123
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 18
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98a5ca29fead24d0800000000000000
+      internalID: -3157675378529163105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_124
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 21
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ead319f99e000810800000000000000
+      internalID: 1729398311381883620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_125
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 15
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229e4a7dfaab20850800000000000000
+      internalID: 6341836489691031842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_126
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 18
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb33746e2ecddb40800000000000000
+      internalID: 5466752221346741170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_127
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 21
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d4ee2ecd5549100800000000000000
+      internalID: 113810297779539315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_128
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 17
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb04f1e65715da3d0800000000000000
+      internalID: -3193806995935248193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_129
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 14
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4221176d08e503970800000000000000
+      internalID: 8732583584917951012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_130
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 15
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fb5171b51928f50800000000000000
+      internalID: 6882223000990891933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_131
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 18
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d10d8e33a2230550800000000000000
+      internalID: 6125778002678448601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_132
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4661d92a45fb0c0800000000000000
+      internalID: -4557831240478726987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_133
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 15
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ea267a104fbf840800000000000000
+      internalID: 5259065277825592839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_134
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 14
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c22cd205b2a6f90800000000000000
+      internalID: -6959702650782602158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_135
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 18
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142d18714ff1c7440800000000000000
+      internalID: 4934854424918086209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_136
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 16
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f8b59c9e10e72f0800000000000000
+      internalID: -973338365848219815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_137
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 21
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e432095ab1ab75820800000000000000
+      internalID: 2906996712395514702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_138
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 16
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b24be0e41cb51a0800000000000000
+      internalID: -6819644669724185783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_139
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 17
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d474e9d41e4642d0800000000000000
+      internalID: -3294860225912998696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_140
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 4
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14b0ad459d14ab60800000000000000
+      internalID: 7756356985328546847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_141
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 2
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cd33c4743cb86d0800000000000000
+      internalID: -2987079216841630650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_142
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 8
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c6f434a9779bfb0800000000000000
+      internalID: -4631539237335896929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_143
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 2
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39df1d73d679714b0800000000000000
+      internalID: -5469736727074439789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_144
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d45d241e53b6ff0800000000000000
+      internalID: -41880529924698869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_145
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 0
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9596151087433c70800000000000000
+      internalID: 8949575499950495133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_146
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 8
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b607fb2a0a309050800000000000000
+      internalID: 5805203735042262705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_147
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 8
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa764df0b5df47970800000000000000
+      internalID: 8751898543437146026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_148
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 4
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc45729745e3dd10800000000000000
+      internalID: 2149313542748458193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_149
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 2
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31a31887b267ea30800000000000000
+      internalID: 4244469714221506875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_150
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 0
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bb318dc84e2f140800000000000000
+      internalID: 4752111850401020762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_151
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 8
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80d672a8db34dae0800000000000000
+      internalID: -1525528572147085170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_152
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 6
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca81d1c3a9c9dff0800000000000000
+      internalID: -10755818923128118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_153
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 5
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d451b8aa96728c0800000000000000
+      internalID: -4024131560833463027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_154
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 2
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29897c8b683d26f0800000000000000
+      internalID: -707847531857868498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_155
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 3
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55f84c82fe222010800000000000000
+      internalID: 1162543273085564254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_156
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 7
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed44233676f7da60800000000000000
+      internalID: 7698893075537743331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_157
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 0
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9432e122a19b57bd0800000000000000
+      internalID: -2632994885235498167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_158
+      rect:
+        serializedVersion: 2
+        x: 2026
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c441940750a34f60800000000000000
+      internalID: 8017428057248842953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_159
+      rect:
+        serializedVersion: 2
+        x: 2028
+        y: 2
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69c8539ff80ace80800000000000000
+      internalID: -8157697881246480020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_160
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 0
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b81c7a7d6e543510800000000000000
+      internalID: 1527949997884840116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_161
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 0
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e66ddfe50c31eb50800000000000000
+      internalID: 6620638923408107240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_162
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 2
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b833d614e865c7ae0800000000000000
+      internalID: -1550269002739272821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_163
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 3
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e977568d6b89e9c10800000000000000
+      internalID: 2062253590464264094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_164
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 2
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303a8ec204427f8e0800000000000000
+      internalID: -1659818079612787965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bersih_165
+      rect:
+        serializedVersion: 2
+        x: 2005
+        y: 0
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f143c304b4448a550800000000000000
+      internalID: 6172258379302188063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Botol_Bersih_0: 2709913836149794479
+      Botol_Bersih_1: 3105545332371693485
+      Botol_Bersih_10: 8154743464112075387
+      Botol_Bersih_100: -8228934976742507349
+      Botol_Bersih_101: -1760581477730611261
+      Botol_Bersih_102: -9025945441887620038
+      Botol_Bersih_103: 7386974979297156201
+      Botol_Bersih_104: -3463299267083299795
+      Botol_Bersih_105: -6705386808384509359
+      Botol_Bersih_106: -2534220321768379297
+      Botol_Bersih_107: 5184502310637221021
+      Botol_Bersih_108: 7007278811574675020
+      Botol_Bersih_109: 6754463060160092984
+      Botol_Bersih_11: 1903997497111802530
+      Botol_Bersih_110: -5274855785450972749
+      Botol_Bersih_111: 3818998661088288229
+      Botol_Bersih_112: -6240201704033298929
+      Botol_Bersih_113: -6554065274813140159
+      Botol_Bersih_114: -4115020670620492264
+      Botol_Bersih_115: 7481689288723662857
+      Botol_Bersih_116: -8889576669346276784
+      Botol_Bersih_117: -3662854467463761648
+      Botol_Bersih_118: 7085818268240794720
+      Botol_Bersih_119: -8779054469928909169
+      Botol_Bersih_12: -7933368821929497985
+      Botol_Bersih_120: -3087526867679623349
+      Botol_Bersih_121: 7871177066480008743
+      Botol_Bersih_122: -4769485379754091943
+      Botol_Bersih_123: -3157675378529163105
+      Botol_Bersih_124: 1729398311381883620
+      Botol_Bersih_125: 6341836489691031842
+      Botol_Bersih_126: 5466752221346741170
+      Botol_Bersih_127: 113810297779539315
+      Botol_Bersih_128: -3193806995935248193
+      Botol_Bersih_129: 8732583584917951012
+      Botol_Bersih_13: -5519529572396696446
+      Botol_Bersih_130: 6882223000990891933
+      Botol_Bersih_131: 6125778002678448601
+      Botol_Bersih_132: -4557831240478726987
+      Botol_Bersih_133: 5259065277825592839
+      Botol_Bersih_134: -6959702650782602158
+      Botol_Bersih_135: 4934854424918086209
+      Botol_Bersih_136: -973338365848219815
+      Botol_Bersih_137: 2906996712395514702
+      Botol_Bersih_138: -6819644669724185783
+      Botol_Bersih_139: -3294860225912998696
+      Botol_Bersih_14: -5331646709374693583
+      Botol_Bersih_140: 7756356985328546847
+      Botol_Bersih_141: -2987079216841630650
+      Botol_Bersih_142: -4631539237335896929
+      Botol_Bersih_143: -5469736727074439789
+      Botol_Bersih_144: -41880529924698869
+      Botol_Bersih_145: 8949575499950495133
+      Botol_Bersih_146: 5805203735042262705
+      Botol_Bersih_147: 8751898543437146026
+      Botol_Bersih_148: 2149313542748458193
+      Botol_Bersih_149: 4244469714221506875
+      Botol_Bersih_15: -3569694473047589841
+      Botol_Bersih_150: 4752111850401020762
+      Botol_Bersih_151: -1525528572147085170
+      Botol_Bersih_152: -10755818923128118
+      Botol_Bersih_153: -4024131560833463027
+      Botol_Bersih_154: -707847531857868498
+      Botol_Bersih_155: 1162543273085564254
+      Botol_Bersih_156: 7698893075537743331
+      Botol_Bersih_157: -2632994885235498167
+      Botol_Bersih_158: 8017428057248842953
+      Botol_Bersih_159: -8157697881246480020
+      Botol_Bersih_16: -2387388026073888669
+      Botol_Bersih_160: 1527949997884840116
+      Botol_Bersih_161: 6620638923408107240
+      Botol_Bersih_162: -1550269002739272821
+      Botol_Bersih_163: 2062253590464264094
+      Botol_Bersih_164: -1659818079612787965
+      Botol_Bersih_165: 6172258379302188063
+      Botol_Bersih_17: -4665949824891088517
+      Botol_Bersih_18: -5501425140155204537
+      Botol_Bersih_19: -8537444344389741907
+      Botol_Bersih_2: -1907483613670826392
+      Botol_Bersih_20: 717716331637597108
+      Botol_Bersih_21: 2401501878430337855
+      Botol_Bersih_22: -213761027087979677
+      Botol_Bersih_23: -8558394972741715037
+      Botol_Bersih_24: -7012661256457428210
+      Botol_Bersih_25: -7601497614623122662
+      Botol_Bersih_26: 2887985162796667292
+      Botol_Bersih_27: -6194820912605800897
+      Botol_Bersih_28: -8276477972478147268
+      Botol_Bersih_29: -194324782327702601
+      Botol_Bersih_3: 476807079579096420
+      Botol_Bersih_30: 6804472513580605667
+      Botol_Bersih_31: 4115254099011266359
+      Botol_Bersih_32: -8164446010905458060
+      Botol_Bersih_33: 1395501716618930458
+      Botol_Bersih_34: 9143039404361724519
+      Botol_Bersih_35: -6275940778683806474
+      Botol_Bersih_36: -6354717583020815375
+      Botol_Bersih_37: 2400758456073627890
+      Botol_Bersih_38: 5067123126635053445
+      Botol_Bersih_39: 3925027863355889957
+      Botol_Bersih_4: -5823668236198741558
+      Botol_Bersih_40: -5838044642138887480
+      Botol_Bersih_41: -4773625797171983449
+      Botol_Bersih_42: 9120963511262817652
+      Botol_Bersih_43: -5298010677536512807
+      Botol_Bersih_44: 4256087585471587725
+      Botol_Bersih_45: -1078937790757379528
+      Botol_Bersih_46: -7646491770538911103
+      Botol_Bersih_47: -1495692306298258242
+      Botol_Bersih_48: 4065014943347996767
+      Botol_Bersih_49: 4041964550155668375
+      Botol_Bersih_5: -2015233429348986012
+      Botol_Bersih_50: 1622953115931599519
+      Botol_Bersih_51: 3391279199228554760
+      Botol_Bersih_52: 6645775662669397077
+      Botol_Bersih_53: 699256307869551507
+      Botol_Bersih_54: 6912531879722063206
+      Botol_Bersih_55: -1118931492582910956
+      Botol_Bersih_56: -7609360808090238226
+      Botol_Bersih_57: 6953231050415103692
+      Botol_Bersih_58: -113924920739964576
+      Botol_Bersih_59: 1086356839489393102
+      Botol_Bersih_6: 3984126914551044839
+      Botol_Bersih_60: -6205209026227343057
+      Botol_Bersih_61: -1956405848560423655
+      Botol_Bersih_62: 1742346583111653622
+      Botol_Bersih_63: 4686393898407217284
+      Botol_Bersih_64: 6256047540110603945
+      Botol_Bersih_65: 5195301135785498434
+      Botol_Bersih_66: -6270427863969092373
+      Botol_Bersih_67: 7775502793112354952
+      Botol_Bersih_68: 5904031589156824341
+      Botol_Bersih_69: -1966226663270035482
+      Botol_Bersih_7: -3897800367121902878
+      Botol_Bersih_70: 4678273346665709685
+      Botol_Bersih_71: 6535862690400176649
+      Botol_Bersih_72: 1852000692700931776
+      Botol_Bersih_73: 8031686014320533590
+      Botol_Bersih_74: 3208578587036667948
+      Botol_Bersih_75: -2977714016044545618
+      Botol_Bersih_76: 5316378792046433188
+      Botol_Bersih_77: -2063236618623923682
+      Botol_Bersih_78: -5648530380905224292
+      Botol_Bersih_79: 3992747302698195714
+      Botol_Bersih_8: 7653477548492249023
+      Botol_Bersih_80: -1487805260539912748
+      Botol_Bersih_81: -2910909076398744012
+      Botol_Bersih_82: -4207849600040337857
+      Botol_Bersih_83: -5472495902633067695
+      Botol_Bersih_84: 2365741056120829864
+      Botol_Bersih_85: -8786823266049303147
+      Botol_Bersih_86: 3917719290742874012
+      Botol_Bersih_87: -1018644856466784861
+      Botol_Bersih_88: 2604754084239042170
+      Botol_Bersih_89: 4335364327443342163
+      Botol_Bersih_9: 1753775755022350265
+      Botol_Bersih_90: -5684435924558078805
+      Botol_Bersih_91: -4576055470700112006
+      Botol_Bersih_92: -7190780017851242697
+      Botol_Bersih_93: -9063465995918342502
+      Botol_Bersih_94: 3433628833029200962
+      Botol_Bersih_95: 692367535539580913
+      Botol_Bersih_96: -1667924951160870092
+      Botol_Bersih_97: -4589635304855146211
+      Botol_Bersih_98: 7951706638274475978
+      Botol_Bersih_99: -3673183774758244382
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: e7b9267818bd8a143b14cb0e2592aaa7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6523692719992685168
+    second: Hiasan_Kelinci_0
+  - first:
+      213: 2925516717815176458
+    second: Hiasan_Kelinci_1
+  - first:
+      213: 487042761075197070
+    second: Hiasan_Kelinci_2
+  - first:
+      213: -2104499126174896891
+    second: Hiasan_Kelinci_3
+  - first:
+      213: -7237835796947920236
+    second: Hiasan_Kelinci_4
+  - first:
+      213: 5656283950787812349
+    second: Hiasan_Kelinci_5
+  - first:
+      213: 8160167763573802256
+    second: Hiasan_Kelinci_6
+  - first:
+      213: 8370421971197754919
+    second: Hiasan_Kelinci_7
+  - first:
+      213: 5307067332594552901
+    second: Hiasan_Kelinci_8
+  - first:
+      213: 7956928567310684438
+    second: Hiasan_Kelinci_9
+  - first:
+      213: 6969769845197733196
+    second: Hiasan_Kelinci_10
+  - first:
+      213: -2866981675414076775
+    second: Hiasan_Kelinci_11
+  - first:
+      213: 657692104148263512
+    second: Hiasan_Kelinci_12
+  - first:
+      213: -5280112446023352574
+    second: Hiasan_Kelinci_13
+  - first:
+      213: -1356523685606793497
+    second: Hiasan_Kelinci_14
+  - first:
+      213: 4331835577428123697
+    second: Hiasan_Kelinci_15
+  - first:
+      213: 8168546892752333257
+    second: Hiasan_Kelinci_16
+  - first:
+      213: -6755949226371048860
+    second: Hiasan_Kelinci_17
+  - first:
+      213: 3182960890607646535
+    second: Hiasan_Kelinci_18
+  - first:
+      213: 258727097672095571
+    second: Hiasan_Kelinci_19
+  - first:
+      213: -6996929717157296809
+    second: Hiasan_Kelinci_20
+  - first:
+      213: 1494257750642084492
+    second: Hiasan_Kelinci_21
+  - first:
+      213: 2998661004019658091
+    second: Hiasan_Kelinci_22
+  - first:
+      213: 7541768245519006601
+    second: Hiasan_Kelinci_23
+  - first:
+      213: -1784078707215331522
+    second: Hiasan_Kelinci_24
+  - first:
+      213: 4518209504579135108
+    second: Hiasan_Kelinci_25
+  - first:
+      213: -482244948479180484
+    second: Hiasan_Kelinci_26
+  - first:
+      213: -8658974345822272724
+    second: Hiasan_Kelinci_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_0
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 1931
+        width: 350
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07247fef6ffc88a50800000000000000
+      internalID: 6523692719992685168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_1
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1232
+        width: 353
+        height: 618
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d17dd64f5899820800000000000000
+      internalID: 2925516717815176458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_2
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 1230
+        width: 352
+        height: 621
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84005c8fc252c600800000000000000
+      internalID: 487042761075197070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_3
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 1148
+        width: 221
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50da932e1315bc2e0800000000000000
+      internalID: -2104499126174896891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_4
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 483
+        width: 1191
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a105cb0ba0e8b90800000000000000
+      internalID: -7237835796947920236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_5
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 988
+        width: 182
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb5373f8482f7e40800000000000000
+      internalID: 5656283950787812349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_6
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 746
+        width: 44
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0150967b85dbe3170800000000000000
+      internalID: 8160167763573802256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_7
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 771
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72efd553f66b92470800000000000000
+      internalID: 8370421971197754919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_8
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 712
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540d066fe9d76a940800000000000000
+      internalID: 5307067332594552901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_9
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 691
+        width: 10
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61116b5df50bc6e60800000000000000
+      internalID: 7956928567310684438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_10
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 671
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d7d3d2fb899b060800000000000000
+      internalID: 6969769845197733196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_11
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 682
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992c36b2b5f6638d0800000000000000
+      internalID: -2866981675414076775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_12
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 665
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852265feb77902900800000000000000
+      internalID: 657692104148263512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_13
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 659
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fb8a0a4b549b6b0800000000000000
+      internalID: -5280112446023352574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_14
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 650
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eed00625e8ac2de0800000000000000
+      internalID: -1356523685606793497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_15
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 643
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130a002b185cd1c30800000000000000
+      internalID: 4331835577428123697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_16
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 541
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9af91ce128c5170800000000000000
+      internalID: 8168546892752333257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_17
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 537
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a149129fb0e32a0800000000000000
+      internalID: -6755949226371048860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_18
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 429
+        width: 136
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74731a2e0162c2c20800000000000000
+      internalID: 3182960890607646535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_19
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 525
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357538eacee279300800000000000000
+      internalID: 258727097672095571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_20
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 531
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755077a5e79e5ee90800000000000000
+      internalID: -6996929717157296809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_21
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 518
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a45edd18bacb410800000000000000
+      internalID: 1494257750642084492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_22
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 517
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d686aab426d9920800000000000000
+      internalID: 2998661004019658091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_23
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 512
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b3b74e24eb9a860800000000000000
+      internalID: 7541768245519006601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_24
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 510
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f87154eddad37e0800000000000000
+      internalID: -1784078707215331522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_25
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 0
+        width: 1256
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486ab3d1b97e3be30800000000000000
+      internalID: 4518209504579135108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_26
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 477
+        width: 54
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c310c2f36c8be49f0800000000000000
+      internalID: -482244948479180484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hiasan_Kelinci_27
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 484
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c230b0ea5b425d780800000000000000
+      internalID: -8658974345822272724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hiasan_Kelinci_0: 6523692719992685168
+      Hiasan_Kelinci_1: 2925516717815176458
+      Hiasan_Kelinci_10: 6969769845197733196
+      Hiasan_Kelinci_11: -2866981675414076775
+      Hiasan_Kelinci_12: 657692104148263512
+      Hiasan_Kelinci_13: -5280112446023352574
+      Hiasan_Kelinci_14: -1356523685606793497
+      Hiasan_Kelinci_15: 4331835577428123697
+      Hiasan_Kelinci_16: 8168546892752333257
+      Hiasan_Kelinci_17: -6755949226371048860
+      Hiasan_Kelinci_18: 3182960890607646535
+      Hiasan_Kelinci_19: 258727097672095571
+      Hiasan_Kelinci_2: 487042761075197070
+      Hiasan_Kelinci_20: -6996929717157296809
+      Hiasan_Kelinci_21: 1494257750642084492
+      Hiasan_Kelinci_22: 2998661004019658091
+      Hiasan_Kelinci_23: 7541768245519006601
+      Hiasan_Kelinci_24: -1784078707215331522
+      Hiasan_Kelinci_25: 4518209504579135108
+      Hiasan_Kelinci_26: -482244948479180484
+      Hiasan_Kelinci_27: -8658974345822272724
+      Hiasan_Kelinci_3: -2104499126174896891
+      Hiasan_Kelinci_4: -7237835796947920236
+      Hiasan_Kelinci_5: 5656283950787812349
+      Hiasan_Kelinci_6: 8160167763573802256
+      Hiasan_Kelinci_7: 8370421971197754919
+      Hiasan_Kelinci_8: 5307067332594552901
+      Hiasan_Kelinci_9: 7956928567310684438
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

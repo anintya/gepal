@@ -5,6 +5,30 @@ TextureImporter:
   - first:
       213: -1061364478349901523
     second: Papan Skor_0
+  - first:
+      213: -7562596735990774005
+    second: Papan Skor_1
+  - first:
+      213: -2887929678920574219
+    second: Papan Skor_2
+  - first:
+      213: -1025141718605661492
+    second: Papan Skor_3
+  - first:
+      213: -5740552853479033897
+    second: Papan Skor_4
+  - first:
+      213: 3475447299851553301
+    second: Papan Skor_5
+  - first:
+      213: 2361552314039098699
+    second: Papan Skor_6
+  - first:
+      213: -8316376557606423325
+    second: Papan Skor_7
+  - first:
+      213: -2208019650854846760
+    second: Papan Skor_8
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +70,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -109,6 +133,32 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -116,10 +166,10 @@ TextureImporter:
       name: Papan Skor_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 2300
-        height: 836
+        x: 78
+        y: 332
+        width: 2530
+        height: 1180
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -134,11 +184,187 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Papan Skor_1
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 1497
+        width: 74
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07cdb346524c0790800000000000000
+      internalID: -7562596735990774005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papan Skor_2
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 1500
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa91a702430ce7d0800000000000000
+      internalID: -2887929678920574219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papan Skor_3
+      rect:
+        serializedVersion: 2
+        x: 1909
+        y: 1481
+        width: 11
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca7312d907f5c1f0800000000000000
+      internalID: -1025141718605661492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papan Skor_4
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 1497
+        width: 33
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3f60238957550b0800000000000000
+      internalID: -5740552853479033897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papan Skor_5
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 1477
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a0e3fc7e44b3030800000000000000
+      internalID: 3475447299851553301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papan Skor_6
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 1416
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d5dcc415be5c020800000000000000
+      internalID: 2361552314039098699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papan Skor_7
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 1362
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4bb79359b469c80800000000000000
+      internalID: -8316376557606423325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papan Skor_8
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 0
+        width: 702
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8def6bd73d98b51e0800000000000000
+      internalID: -2208019650854846760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -149,6 +375,14 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       Papan Skor_0: -1061364478349901523
+      Papan Skor_1: -7562596735990774005
+      Papan Skor_2: -2887929678920574219
+      Papan Skor_3: -1025141718605661492
+      Papan Skor_4: -5740552853479033897
+      Papan Skor_5: 3475447299851553301
+      Papan Skor_6: 2361552314039098699
+      Papan Skor_7: -8316376557606423325
+      Papan Skor_8: -2208019650854846760
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

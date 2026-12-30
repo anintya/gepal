@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 63e1416976a144a4aa16e46eddae81ca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2951713433067761242
+    second: Kaleng_Cat_Putih_0
+  - first:
+      213: 6012332228884746381
+    second: Kaleng_Cat_Putih_1
+  - first:
+      213: 9004639069018723553
+    second: Kaleng_Cat_Putih_2
+  - first:
+      213: -1875453634653239359
+    second: Kaleng_Cat_Putih_3
+  - first:
+      213: -5806623727269981013
+    second: Kaleng_Cat_Putih_4
+  - first:
+      213: -6330673642595741467
+    second: Kaleng_Cat_Putih_5
+  - first:
+      213: 3995783287240794972
+    second: Kaleng_Cat_Putih_6
+  - first:
+      213: -726294473748245908
+    second: Kaleng_Cat_Putih_7
+  - first:
+      213: 8923154326825176915
+    second: Kaleng_Cat_Putih_8
+  - first:
+      213: -3366750400752748196
+    second: Kaleng_Cat_Putih_9
+  - first:
+      213: -4479196887680569432
+    second: Kaleng_Cat_Putih_10
+  - first:
+      213: -2423156613409638623
+    second: Kaleng_Cat_Putih_11
+  - first:
+      213: -4280095068885521570
+    second: Kaleng_Cat_Putih_12
+  - first:
+      213: 6596381482936585600
+    second: Kaleng_Cat_Putih_13
+  - first:
+      213: 1712057893422325005
+    second: Kaleng_Cat_Putih_14
+  - first:
+      213: 6873489365237220486
+    second: Kaleng_Cat_Putih_15
+  - first:
+      213: -678768633046084795
+    second: Kaleng_Cat_Putih_16
+  - first:
+      213: -219893008179223314
+    second: Kaleng_Cat_Putih_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1933
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a15f3f75486907d0800000000000000
+      internalID: -2951713433067761242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_1
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 1793
+        width: 276
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80de46be48107350800000000000000
+      internalID: 6012332228884746381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_2
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 1864
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4177f4687e6fc70800000000000000
+      internalID: 9004639069018723553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_3
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 1883
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c747c91bdc09f5e0800000000000000
+      internalID: -1875453634653239359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_4
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 1889
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4d7bf1c7aba6fa0800000000000000
+      internalID: -5806623727269981013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_5
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 1907
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e017280ddde428a0800000000000000
+      internalID: -6330673642595741467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_6
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 1857
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c532e6baabfd37730800000000000000
+      internalID: 3995783287240794972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_7
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 1857
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6218e1360fabe5f0800000000000000
+      internalID: -726294473748245908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_8
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 209
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f8766559965db70800000000000000
+      internalID: 8923154326825176915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_9
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 140
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c597abb2956e641d0800000000000000
+      internalID: -3366750400752748196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_10
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 130
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afa3c69922b6d1c0800000000000000
+      internalID: -4479196887680569432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_11
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 130
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127749606e73f5ed0800000000000000
+      internalID: -2423156613409638623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 81
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b6d26363c0a94c0800000000000000
+      internalID: -4280095068885521570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_13
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 60
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d4665720e0b8b50800000000000000
+      internalID: 6596381482936585600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_14
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d575c459372c710800000000000000
+      internalID: 1712057893422325005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_15
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 17
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684c36e092a836f50800000000000000
+      internalID: 6873489365237220486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_16
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5435c9646878496f0800000000000000
+      internalID: -678768633046084795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Cat_Putih_17
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4a2ee5978c2fcf0800000000000000
+      internalID: -219893008179223314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Kaleng_Cat_Putih_0: -2951713433067761242
+      Kaleng_Cat_Putih_1: 6012332228884746381
+      Kaleng_Cat_Putih_10: -4479196887680569432
+      Kaleng_Cat_Putih_11: -2423156613409638623
+      Kaleng_Cat_Putih_12: -4280095068885521570
+      Kaleng_Cat_Putih_13: 6596381482936585600
+      Kaleng_Cat_Putih_14: 1712057893422325005
+      Kaleng_Cat_Putih_15: 6873489365237220486
+      Kaleng_Cat_Putih_16: -678768633046084795
+      Kaleng_Cat_Putih_17: -219893008179223314
+      Kaleng_Cat_Putih_2: 9004639069018723553
+      Kaleng_Cat_Putih_3: -1875453634653239359
+      Kaleng_Cat_Putih_4: -5806623727269981013
+      Kaleng_Cat_Putih_5: -6330673642595741467
+      Kaleng_Cat_Putih_6: 3995783287240794972
+      Kaleng_Cat_Putih_7: -726294473748245908
+      Kaleng_Cat_Putih_8: 8923154326825176915
+      Kaleng_Cat_Putih_9: -3366750400752748196
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

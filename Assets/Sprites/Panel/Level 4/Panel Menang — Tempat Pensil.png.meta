@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 3938fb8f25c6ff54a846385e9a8ef156
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1725097732338228719
+    second: "Panel Menang \u2014 Tempat Pensil_0"
+  - first:
+      213: 736055987721092745
+    second: "Panel Menang \u2014 Tempat Pensil_1"
+  - first:
+      213: 7716650209377285677
+    second: "Panel Menang \u2014 Tempat Pensil_2"
+  - first:
+      213: 2012690038704234628
+    second: "Panel Menang \u2014 Tempat Pensil_3"
+  - first:
+      213: 4940852881156512636
+    second: "Panel Menang \u2014 Tempat Pensil_4"
+  - first:
+      213: 2419295197720117611
+    second: "Panel Menang \u2014 Tempat Pensil_5"
+  - first:
+      213: 2339602105844240356
+    second: "Panel Menang \u2014 Tempat Pensil_6"
+  - first:
+      213: 3496362892554157876
+    second: "Panel Menang \u2014 Tempat Pensil_7"
+  - first:
+      213: 8002299224172910047
+    second: "Panel Menang \u2014 Tempat Pensil_8"
+  - first:
+      213: -3810080921043087610
+    second: "Panel Menang \u2014 Tempat Pensil_9"
+  - first:
+      213: -5193662840447109979
+    second: "Panel Menang \u2014 Tempat Pensil_10"
+  - first:
+      213: 3166482529661830565
+    second: "Panel Menang \u2014 Tempat Pensil_11"
+  - first:
+      213: -7607092405228119161
+    second: "Panel Menang \u2014 Tempat Pensil_12"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Panel Menang \u2014 Tempat Pensil_0"
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 0
+        width: 2190
+        height: 1598
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112e52d90c83f08e0800000000000000
+      internalID: -1725097732338228719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Menang \u2014 Tempat Pensil_1"
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 5
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e3ae2650ff63a00800000000000000
+      internalID: 736055987721092745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Menang \u2014 Tempat Pensil_2"
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 3
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2670e91b7c071b60800000000000000
+      internalID: 7716650209377285677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Menang \u2014 Tempat Pensil_3"
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480eeef2de28eeb10800000000000000
+      internalID: 2012690038704234628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Menang \u2014 Tempat Pensil_4"
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b9cc4848f619440800000000000000
+      internalID: 4940852881156512636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Menang \u2014 Tempat Pensil_5"
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 1
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b618ae21a20139120800000000000000
+      internalID: 2419295197720117611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Menang \u2014 Tempat Pensil_6"
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef0a9238bfe77020800000000000000
+      internalID: 2339602105844240356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Menang \u2014 Tempat Pensil_7"
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 5
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f3c88b683958030800000000000000
+      internalID: 3496362892554157876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Menang \u2014 Tempat Pensil_8"
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 0
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5d5331fb0ed0f60800000000000000
+      internalID: 8002299224172910047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Menang \u2014 Tempat Pensil_9"
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 0
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fcbb7c69fdf1bc0800000000000000
+      internalID: -3810080921043087610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Menang \u2014 Tempat Pensil_10"
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 5
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4f000f9276ce7b0800000000000000
+      internalID: -5193662840447109979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Menang \u2014 Tempat Pensil_11"
+      rect:
+        serializedVersion: 2
+        x: 2127
+        y: 3
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a549ff751b91fb20800000000000000
+      internalID: 3166482529661830565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Menang \u2014 Tempat Pensil_12"
+      rect:
+        serializedVersion: 2
+        x: 2212
+        y: 5
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b5ec4f2cd2e6690800000000000000
+      internalID: -7607092405228119161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Panel Menang \u2014 Tempat Pensil_0": -1725097732338228719
+      "Panel Menang \u2014 Tempat Pensil_1": 736055987721092745
+      "Panel Menang \u2014 Tempat Pensil_10": -5193662840447109979
+      "Panel Menang \u2014 Tempat Pensil_11": 3166482529661830565
+      "Panel Menang \u2014 Tempat Pensil_12": -7607092405228119161
+      "Panel Menang \u2014 Tempat Pensil_2": 7716650209377285677
+      "Panel Menang \u2014 Tempat Pensil_3": 2012690038704234628
+      "Panel Menang \u2014 Tempat Pensil_4": 4940852881156512636
+      "Panel Menang \u2014 Tempat Pensil_5": 2419295197720117611
+      "Panel Menang \u2014 Tempat Pensil_6": 2339602105844240356
+      "Panel Menang \u2014 Tempat Pensil_7": 3496362892554157876
+      "Panel Menang \u2014 Tempat Pensil_8": 8002299224172910047
+      "Panel Menang \u2014 Tempat Pensil_9": -3810080921043087610
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

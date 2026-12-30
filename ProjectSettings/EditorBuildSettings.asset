@@ -59,6 +59,21 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level3/Level3_Kuis.unity
     guid: 5450f72039ecab54f8004bf7d53a2ebc
+  - enabled: 1
+    path: Assets/Scenes/Level4/Level4_Cutscene.unity
+    guid: 469e0cc2b51ec0848bd0b9a3bb74b9b5
+  - enabled: 1
+    path: Assets/Scenes/Level4/Level4_Materi.unity
+    guid: 172d38240068e974b96088defd6e298b
+  - enabled: 1
+    path: Assets/Scenes/Level4/Level4_Game1_TempatPensil.unity
+    guid: 542801336e6aaf14eb2245bd5cb6e31f
+  - enabled: 1
+    path: Assets/Scenes/Level4/Level4_Game2_Celengan.unity
+    guid: cbb772a417967484ea78a555cfd1d291
+  - enabled: 1
+    path: Assets/Scenes/Level4/Level4_Kuis.unity
+    guid: 9cc36e911b5495e4fab6e7eed90a8f5b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

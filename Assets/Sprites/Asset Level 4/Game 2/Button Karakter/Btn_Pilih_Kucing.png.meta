@@ -1,0 +1,1300 @@
+fileFormatVersion: 2
+guid: 61062e9be9326d74d85aba320b80541d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2169097568538135351
+    second: Btn_Pilih_Kucing_0
+  - first:
+      213: -6817141817393149388
+    second: Btn_Pilih_Kucing_1
+  - first:
+      213: -6537111389836283113
+    second: Btn_Pilih_Kucing_2
+  - first:
+      213: -6050828486408918317
+    second: Btn_Pilih_Kucing_3
+  - first:
+      213: -5683732588735218696
+    second: Btn_Pilih_Kucing_4
+  - first:
+      213: 3031130417334328952
+    second: Btn_Pilih_Kucing_5
+  - first:
+      213: -8425725003408169694
+    second: Btn_Pilih_Kucing_6
+  - first:
+      213: -1304926899169234956
+    second: Btn_Pilih_Kucing_7
+  - first:
+      213: -3900537209070576500
+    second: Btn_Pilih_Kucing_8
+  - first:
+      213: -7325851074130237371
+    second: Btn_Pilih_Kucing_9
+  - first:
+      213: 3906550168756976896
+    second: Btn_Pilih_Kucing_10
+  - first:
+      213: -3053053202849900036
+    second: Btn_Pilih_Kucing_11
+  - first:
+      213: 7416757719280649651
+    second: Btn_Pilih_Kucing_12
+  - first:
+      213: -4737087513389264228
+    second: Btn_Pilih_Kucing_13
+  - first:
+      213: 2908248902991988853
+    second: Btn_Pilih_Kucing_14
+  - first:
+      213: 7131587124407651542
+    second: Btn_Pilih_Kucing_15
+  - first:
+      213: -6274151699945633318
+    second: Btn_Pilih_Kucing_16
+  - first:
+      213: -2241713689151857201
+    second: Btn_Pilih_Kucing_17
+  - first:
+      213: -4235314449206673865
+    second: Btn_Pilih_Kucing_18
+  - first:
+      213: 7764258231838605522
+    second: Btn_Pilih_Kucing_19
+  - first:
+      213: -1877739968361743946
+    second: Btn_Pilih_Kucing_20
+  - first:
+      213: -333781111944924889
+    second: Btn_Pilih_Kucing_21
+  - first:
+      213: 391147412030419045
+    second: Btn_Pilih_Kucing_22
+  - first:
+      213: 7315775583405454086
+    second: Btn_Pilih_Kucing_23
+  - first:
+      213: 1749853016318323339
+    second: Btn_Pilih_Kucing_24
+  - first:
+      213: -8837100101746771820
+    second: Btn_Pilih_Kucing_25
+  - first:
+      213: -5617405276713165356
+    second: Btn_Pilih_Kucing_26
+  - first:
+      213: 8899276868330721519
+    second: Btn_Pilih_Kucing_27
+  - first:
+      213: 4049898592142125072
+    second: Btn_Pilih_Kucing_28
+  - first:
+      213: 1473637387061794903
+    second: Btn_Pilih_Kucing_29
+  - first:
+      213: -1928971589087677923
+    second: Btn_Pilih_Kucing_30
+  - first:
+      213: -7849536558221655834
+    second: Btn_Pilih_Kucing_31
+  - first:
+      213: 6146092094464501364
+    second: Btn_Pilih_Kucing_32
+  - first:
+      213: -1139643240425168632
+    second: Btn_Pilih_Kucing_33
+  - first:
+      213: 6878106300320086711
+    second: Btn_Pilih_Kucing_34
+  - first:
+      213: -2266052801299821556
+    second: Btn_Pilih_Kucing_35
+  - first:
+      213: -521623381828027350
+    second: Btn_Pilih_Kucing_36
+  - first:
+      213: -7451125790062243224
+    second: Btn_Pilih_Kucing_37
+  - first:
+      213: -2151442523939340559
+    second: Btn_Pilih_Kucing_38
+  - first:
+      213: 6826568922646554475
+    second: Btn_Pilih_Kucing_39
+  - first:
+      213: -6588931333084391325
+    second: Btn_Pilih_Kucing_40
+  - first:
+      213: 1775800142837390157
+    second: Btn_Pilih_Kucing_41
+  - first:
+      213: -780156790141156131
+    second: Btn_Pilih_Kucing_42
+  - first:
+      213: 743275625908534424
+    second: Btn_Pilih_Kucing_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1023
+        height: 1023
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4fe18f041d5e1e0800000000000000
+      internalID: -2169097568538135351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_1
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 78
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a02d6c2a5a461a0800000000000000
+      internalID: -6817141817393149388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_2
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 3
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713f5a773d38745a0800000000000000
+      internalID: -6537111389836283113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_3
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 3
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da28cedc83270ca0800000000000000
+      internalID: -6050828486408918317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_4
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 32
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb302203535f11b0800000000000000
+      internalID: -5683732588735218696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_5
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 46
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e18111e0db01a20800000000000000
+      internalID: 3031130417334328952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_6
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 6
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225aab430cfc11b80800000000000000
+      internalID: -8425725003408169694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_7
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 8
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff6a2526e7f3ede0800000000000000
+      internalID: -1304926899169234956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_8
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 59
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c972403128ed9c0800000000000000
+      internalID: -3900537209070576500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_9
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 38
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548ad091349555a90800000000000000
+      internalID: -7325851074130237371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_10
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 22
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d70024eaad63630800000000000000
+      internalID: 3906550168756976896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_11
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 43
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf953cba94061a5d0800000000000000
+      internalID: -3053053202849900036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_12
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 21
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b50cda99dd9de660800000000000000
+      internalID: 7416757719280649651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_13
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 53
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c929e76310c724eb0800000000000000
+      internalID: -4737087513389264228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_14
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 38
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578c14df7fc2c5820800000000000000
+      internalID: 2908248902991988853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_15
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 26
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc411374bc78f260800000000000000
+      internalID: 7131587124407651542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_16
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 31
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9c3d1554cbde8a0800000000000000
+      internalID: -6274151699945633318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_17
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 48
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd19fdd645d3e0e0800000000000000
+      internalID: -2241713689151857201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_18
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 4
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ef4f6b2f32935c0800000000000000
+      internalID: -4235314449206673865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_19
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 46
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0842d99bf20cb60800000000000000
+      internalID: 7764258231838605522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_20
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 23
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9be3d827de0f5e0800000000000000
+      internalID: -1877739968361743946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_21
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 55
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721b9cdd8db2e5bf0800000000000000
+      internalID: -333781111944924889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_22
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 65
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560f2e4bf72ad6500800000000000000
+      internalID: 391147412030419045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_23
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 66
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603bb59e12bd68560800000000000000
+      internalID: 7315775583405454086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_24
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 34
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8aacc61c0ab84810800000000000000
+      internalID: 1749853016318323339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_25
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 48
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498b0d647405c5580800000000000000
+      internalID: -8837100101746771820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_26
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 2
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd5b12c9a7fa02b0800000000000000
+      internalID: -5617405276713165356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_27
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 70
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe014be4925908b70800000000000000
+      internalID: 8899276868330721519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_28
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 48
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0186cf0ff41243830800000000000000
+      internalID: 4049898592142125072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_29
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 53
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7589d875569637410800000000000000
+      internalID: 1473637387061794903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_30
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 70
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12bb925f8aea35e0800000000000000
+      internalID: -1928971589087677923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_31
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 60
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e081c3c618d01390800000000000000
+      internalID: -7849536558221655834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_32
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 26
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476a46f423e4b4550800000000000000
+      internalID: 6146092094464501364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_33
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 7
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80168cbc28c2f20f0800000000000000
+      internalID: -1139643240425168632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_34
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 21
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba74f50d31f37f50800000000000000
+      internalID: 6878106300320086711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_35
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 4
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cce38bbfc5d80e0800000000000000
+      internalID: -2266052801299821556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_36
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 12
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c3a934c42d2c8f0800000000000000
+      internalID: -521623381828027350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_37
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 37
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862969a5298489890800000000000000
+      internalID: -7451125790062243224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_38
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 25
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fefced5c6a8422e0800000000000000
+      internalID: -2151442523939340559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_39
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 30
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67a1153448dcbe50800000000000000
+      internalID: 6826568922646554475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_40
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 55
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368501abcd96f84a0800000000000000
+      internalID: -6588931333084391325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_41
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b19e142d8e4a810800000000000000
+      internalID: 1775800142837390157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_42
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 36
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4078668835c25f0800000000000000
+      internalID: -780156790141156131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Pilih_Kucing_43
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 5
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cfb746e35a05a00800000000000000
+      internalID: 743275625908534424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Btn_Pilih_Kucing_0: -2169097568538135351
+      Btn_Pilih_Kucing_1: -6817141817393149388
+      Btn_Pilih_Kucing_10: 3906550168756976896
+      Btn_Pilih_Kucing_11: -3053053202849900036
+      Btn_Pilih_Kucing_12: 7416757719280649651
+      Btn_Pilih_Kucing_13: -4737087513389264228
+      Btn_Pilih_Kucing_14: 2908248902991988853
+      Btn_Pilih_Kucing_15: 7131587124407651542
+      Btn_Pilih_Kucing_16: -6274151699945633318
+      Btn_Pilih_Kucing_17: -2241713689151857201
+      Btn_Pilih_Kucing_18: -4235314449206673865
+      Btn_Pilih_Kucing_19: 7764258231838605522
+      Btn_Pilih_Kucing_2: -6537111389836283113
+      Btn_Pilih_Kucing_20: -1877739968361743946
+      Btn_Pilih_Kucing_21: -333781111944924889
+      Btn_Pilih_Kucing_22: 391147412030419045
+      Btn_Pilih_Kucing_23: 7315775583405454086
+      Btn_Pilih_Kucing_24: 1749853016318323339
+      Btn_Pilih_Kucing_25: -8837100101746771820
+      Btn_Pilih_Kucing_26: -5617405276713165356
+      Btn_Pilih_Kucing_27: 8899276868330721519
+      Btn_Pilih_Kucing_28: 4049898592142125072
+      Btn_Pilih_Kucing_29: 1473637387061794903
+      Btn_Pilih_Kucing_3: -6050828486408918317
+      Btn_Pilih_Kucing_30: -1928971589087677923
+      Btn_Pilih_Kucing_31: -7849536558221655834
+      Btn_Pilih_Kucing_32: 6146092094464501364
+      Btn_Pilih_Kucing_33: -1139643240425168632
+      Btn_Pilih_Kucing_34: 6878106300320086711
+      Btn_Pilih_Kucing_35: -2266052801299821556
+      Btn_Pilih_Kucing_36: -521623381828027350
+      Btn_Pilih_Kucing_37: -7451125790062243224
+      Btn_Pilih_Kucing_38: -2151442523939340559
+      Btn_Pilih_Kucing_39: 6826568922646554475
+      Btn_Pilih_Kucing_4: -5683732588735218696
+      Btn_Pilih_Kucing_40: -6588931333084391325
+      Btn_Pilih_Kucing_41: 1775800142837390157
+      Btn_Pilih_Kucing_42: -780156790141156131
+      Btn_Pilih_Kucing_43: 743275625908534424
+      Btn_Pilih_Kucing_5: 3031130417334328952
+      Btn_Pilih_Kucing_6: -8425725003408169694
+      Btn_Pilih_Kucing_7: -1304926899169234956
+      Btn_Pilih_Kucing_8: -3900537209070576500
+      Btn_Pilih_Kucing_9: -7325851074130237371
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

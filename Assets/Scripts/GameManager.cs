@@ -784,8 +784,7 @@ public class GameManager : MonoBehaviour
     public void KurangiSkor(int jumlah)
     {
         if (gameSelesai) return;
-        skor -= jumlah;
-        if (skor < 0) skor = 0;
+        skor = Mathf.Max(0, skor - jumlah);
         UpdateUI();
     }
 
@@ -838,7 +837,28 @@ public class GameManager : MonoBehaviour
 
     public int HitungJumlahBintang(int nilaiSkor)
     {
-        int nomorLevelAktif = LevelSelectController.DeteksiNomorLevelDariNamaScene(SceneManager.GetActiveScene().name);
+        string namaSceneAktif = SceneManager.GetActiveScene().name;
+        if (namaSceneAktif.IndexOf("Level4_Game1", System.StringComparison.OrdinalIgnoreCase) >= 0)
+        {
+            // Khusus Level 4 Gameplay 1 (Tempat Pensil, skor maksimal 100):
+            // Skor >= 80 -> 3 Bintang
+            // Skor >= 50 -> 2 Bintang
+            // Skor <  50 -> 1 Bintang
+            if (nilaiSkor >= 80)
+            {
+                return 3;
+            }
+            else if (nilaiSkor >= 50)
+            {
+                return 2;
+            }
+            else
+            {
+                return 1;
+            }
+        }
+
+        int nomorLevelAktif = LevelSelectController.DeteksiNomorLevelDariNamaScene(namaSceneAktif);
         if (nomorLevelAktif == 3)
         {
             // Khusus Level 3:

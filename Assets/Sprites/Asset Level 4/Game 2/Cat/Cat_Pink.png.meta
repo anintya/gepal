@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: de9ec202d0e5b224c990ebd6dc6e7868
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6989387501844173441
+    second: Cat_Pink_0
+  - first:
+      213: -2626615363114568644
+    second: Cat_Pink_1
+  - first:
+      213: 8736098153805686112
+    second: Cat_Pink_2
+  - first:
+      213: -8292391766477907062
+    second: Cat_Pink_3
+  - first:
+      213: 7744963096892579885
+    second: Cat_Pink_4
+  - first:
+      213: -8726457634928397075
+    second: Cat_Pink_5
+  - first:
+      213: -3117549364498273982
+    second: Cat_Pink_6
+  - first:
+      213: -7416943888838428267
+    second: Cat_Pink_7
+  - first:
+      213: 6902589692818611018
+    second: Cat_Pink_8
+  - first:
+      213: -368293441213414597
+    second: Cat_Pink_9
+  - first:
+      213: -52848112335226845
+    second: Cat_Pink_10
+  - first:
+      213: 6896705286623075283
+    second: Cat_Pink_11
+  - first:
+      213: -6120905573579459075
+    second: Cat_Pink_12
+  - first:
+      213: 8938100837206801590
+    second: Cat_Pink_13
+  - first:
+      213: -3971967700297627172
+    second: Cat_Pink_14
+  - first:
+      213: 1002497795772061539
+    second: Cat_Pink_15
+  - first:
+      213: 3214263798137601265
+    second: Cat_Pink_16
+  - first:
+      213: -5563024757188719507
+    second: Cat_Pink_17
+  - first:
+      213: -9007127609096036582
+    second: Cat_Pink_18
+  - first:
+      213: 1630014636528996818
+    second: Cat_Pink_19
+  - first:
+      213: 2628993606097085101
+    second: Cat_Pink_20
+  - first:
+      213: 8788606815265368484
+    second: Cat_Pink_21
+  - first:
+      213: 6857240011172458424
+    second: Cat_Pink_22
+  - first:
+      213: 2952256102739670838
+    second: Cat_Pink_23
+  - first:
+      213: 215028298206420482
+    second: Cat_Pink_24
+  - first:
+      213: 1344866038860363147
+    second: Cat_Pink_25
+  - first:
+      213: 1192661563770380183
+    second: Cat_Pink_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cat_Pink_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1585
+        width: 1032
+        height: 463
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7de5033915b00f90800000000000000
+      internalID: -6989387501844173441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_1
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 1937
+        width: 174
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34f8ff5e336c8bd0800000000000000
+      internalID: -2626615363114568644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1677
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065a88c2cfadc3970800000000000000
+      internalID: 8736098153805686112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_3
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1649
+        width: 25
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bd5b49f918bec80800000000000000
+      internalID: -8292391766477907062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_4
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 1649
+        width: 31
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20aacce6e2ab7b60800000000000000
+      internalID: 7744963096892579885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1998
+        height: 1648
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4f89a040565e680800000000000000
+      internalID: -8726457634928397075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1615
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249e557de5d3cb4d0800000000000000
+      internalID: -3117549364498273982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_7
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1615
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599f7ca64d8b11990800000000000000
+      internalID: -7416943888838428267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_8
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1607
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4bd9be01cceacf50800000000000000
+      internalID: 6902589692818611018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_9
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1603
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b334e57011f83eaf0800000000000000
+      internalID: -368293441213414597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_10
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1596
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328753dfbee344ff0800000000000000
+      internalID: -52848112335226845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_11
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1597
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db1ab9fae406bf50800000000000000
+      internalID: 6896705286623075283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1580
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5761f8fcc2e0ba0800000000000000
+      internalID: -6120905573579459075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_13
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1573
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc3558fa538a0c70800000000000000
+      internalID: 8938100837206801590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_14
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1586
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd94f64cb6cb0e8c0800000000000000
+      internalID: -3971967700297627172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1577
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3671b1d0f6699ed00800000000000000
+      internalID: 1002497795772061539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1544
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fcb36ef4eb5b9c20800000000000000
+      internalID: 3214263798137601265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_17
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1565
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c001f157a2cc2b0800000000000000
+      internalID: -5563024757188719507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1514
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f973d4921400380800000000000000
+      internalID: -9007127609096036582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1481
+        width: 52
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d19ffcfca9fe9610800000000000000
+      internalID: 1630014636528996818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_20
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1514
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2a03871cf0c7420800000000000000
+      internalID: 2628993606097085101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_21
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 482
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9287e955767f970800000000000000
+      internalID: 8788606815265368484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_22
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 389
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bfa78d757fc92f50800000000000000
+      internalID: 6857240011172458424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_23
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 391
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637f6c1a84588f820800000000000000
+      internalID: 2952256102739670838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_24
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 392
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e1043191febf200800000000000000
+      internalID: 215028298206420482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_25
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 393
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8532c4798ce9a210800000000000000
+      internalID: 1344866038860363147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_Pink_26
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 310
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f9bcd8f5f2d8010800000000000000
+      internalID: 1192661563770380183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cat_Pink_0: -6989387501844173441
+      Cat_Pink_1: -2626615363114568644
+      Cat_Pink_10: -52848112335226845
+      Cat_Pink_11: 6896705286623075283
+      Cat_Pink_12: -6120905573579459075
+      Cat_Pink_13: 8938100837206801590
+      Cat_Pink_14: -3971967700297627172
+      Cat_Pink_15: 1002497795772061539
+      Cat_Pink_16: 3214263798137601265
+      Cat_Pink_17: -5563024757188719507
+      Cat_Pink_18: -9007127609096036582
+      Cat_Pink_19: 1630014636528996818
+      Cat_Pink_2: 8736098153805686112
+      Cat_Pink_20: 2628993606097085101
+      Cat_Pink_21: 8788606815265368484
+      Cat_Pink_22: 6857240011172458424
+      Cat_Pink_23: 2952256102739670838
+      Cat_Pink_24: 215028298206420482
+      Cat_Pink_25: 1344866038860363147
+      Cat_Pink_26: 1192661563770380183
+      Cat_Pink_3: -8292391766477907062
+      Cat_Pink_4: 7744963096892579885
+      Cat_Pink_5: -8726457634928397075
+      Cat_Pink_6: -3117549364498273982
+      Cat_Pink_7: -7416943888838428267
+      Cat_Pink_8: 6902589692818611018
+      Cat_Pink_9: -368293441213414597
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

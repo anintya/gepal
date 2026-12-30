@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: 290aaf1bee0e2274d8f49453e7962756
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6691497787158205122
+    second: Tutup_Atas_Polos_0
+  - first:
+      213: -6042390253815092171
+    second: Tutup_Atas_Polos_1
+  - first:
+      213: -3653910544422298625
+    second: Tutup_Atas_Polos_2
+  - first:
+      213: -7449847184973072183
+    second: Tutup_Atas_Polos_3
+  - first:
+      213: 8762788072217808452
+    second: Tutup_Atas_Polos_4
+  - first:
+      213: -8556987474769676085
+    second: Tutup_Atas_Polos_5
+  - first:
+      213: 4424900194515520509
+    second: Tutup_Atas_Polos_6
+  - first:
+      213: -6543600658842455339
+    second: Tutup_Atas_Polos_7
+  - first:
+      213: -1635170878756683260
+    second: Tutup_Atas_Polos_8
+  - first:
+      213: -2660873209234343807
+    second: Tutup_Atas_Polos_9
+  - first:
+      213: 6660205379460371559
+    second: Tutup_Atas_Polos_10
+  - first:
+      213: 868414180584439535
+    second: Tutup_Atas_Polos_11
+  - first:
+      213: -4868500205993989650
+    second: Tutup_Atas_Polos_12
+  - first:
+      213: 3414244795679435037
+    second: Tutup_Atas_Polos_13
+  - first:
+      213: -2750950252308925157
+    second: Tutup_Atas_Polos_14
+  - first:
+      213: -5843594664818120630
+    second: Tutup_Atas_Polos_15
+  - first:
+      213: -8141120142821980297
+    second: Tutup_Atas_Polos_16
+  - first:
+      213: -2222174560400076852
+    second: Tutup_Atas_Polos_17
+  - first:
+      213: -8798538164305097109
+    second: Tutup_Atas_Polos_18
+  - first:
+      213: 4541472757920324124
+    second: Tutup_Atas_Polos_19
+  - first:
+      213: -9022491054585951365
+    second: Tutup_Atas_Polos_20
+  - first:
+      213: 6646819983206448953
+    second: Tutup_Atas_Polos_21
+  - first:
+      213: 4601759672851946700
+    second: Tutup_Atas_Polos_22
+  - first:
+      213: -4450282960347033345
+    second: Tutup_Atas_Polos_23
+  - first:
+      213: 8592647434549854604
+    second: Tutup_Atas_Polos_24
+  - first:
+      213: -1820092175032181975
+    second: Tutup_Atas_Polos_25
+  - first:
+      213: 272680593786216640
+    second: Tutup_Atas_Polos_26
+  - first:
+      213: 6199271919966396966
+    second: Tutup_Atas_Polos_27
+  - first:
+      213: 1655955308413415690
+    second: Tutup_Atas_Polos_28
+  - first:
+      213: -6392256113180521301
+    second: Tutup_Atas_Polos_29
+  - first:
+      213: -9065309455049739474
+    second: Tutup_Atas_Polos_30
+  - first:
+      213: 3504219115238817561
+    second: Tutup_Atas_Polos_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 610
+        width: 320
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d6f1537360323a0800000000000000
+      internalID: -6691497787158205122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_1
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 997
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ca11ff31e152ca0800000000000000
+      internalID: -6042390253815092171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_2
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 0
+        width: 838
+        height: 1015
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb97a618b3ba4dc0800000000000000
+      internalID: -3653910544422298625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 975
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c87cbcc473dc9890800000000000000
+      internalID: -7449847184973072183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_4
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 982
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e829e035dab9970800000000000000
+      internalID: 8762788072217808452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_5
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 981
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8f2e28a397f3980800000000000000
+      internalID: -8556987474769676085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 959
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb87a46847686d30800000000000000
+      internalID: 4424900194515520509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_7
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 971
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2fea9ced57035a0800000000000000
+      internalID: -6543600658842455339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_8
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 975
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40205a0dfb4be49e0800000000000000
+      internalID: -1635170878756683260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_9
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 964
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188bb330aeda21bd0800000000000000
+      internalID: -2660873209234343807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_10
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 964
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76491ed518dcd6c50800000000000000
+      internalID: 6660205379460371559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_11
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 932
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feeb5af981a3d0c00800000000000000
+      internalID: 868414180584439535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 186
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9efc86bdc9f6cb0800000000000000
+      internalID: -4868500205993989650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 318
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19e2be5d85d16f20800000000000000
+      internalID: 3414244795679435037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 63
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15fa581259a2d9d0800000000000000
+      internalID: -2750950252308925157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 35
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48e520fc9167eea0800000000000000
+      internalID: -5843594664818120630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 41
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77781551d5ee40f80800000000000000
+      internalID: -8141120142821980297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_17
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 63
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf817ac2004921e0800000000000000
+      internalID: -2222174560400076852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_18
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 49
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e80edf72055e580800000000000000
+      internalID: -8798538164305097109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_19
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 69
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a54fc596d860f30800000000000000
+      internalID: 4541472757920324124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_20
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 37
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bc346603ca9c280800000000000000
+      internalID: -9022491054585951365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_21
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 37
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ffcf0fe8f3e3c50800000000000000
+      internalID: 6646819983206448953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_22
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 62
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccde029a0cbcdf30800000000000000
+      internalID: 4601759672851946700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_23
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 95
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff09a86e93b6d32c0800000000000000
+      internalID: -4450282960347033345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_24
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 68
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c810480e0573f3770800000000000000
+      internalID: 8592647434549854604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_25
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 50
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b1db06fcbbdb6e0800000000000000
+      internalID: -1820092175032181975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_26
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 9
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c025c92e81c8c300800000000000000
+      internalID: 272680593786216640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_27
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 3
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622a6af47fc380650800000000000000
+      internalID: 6199271919966396966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_28
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 52
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0177e154922bf610800000000000000
+      internalID: 1655955308413415690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_29
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 46
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac4e84cee42a47a0800000000000000
+      internalID: -6392256113180521301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_30
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 30
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2335c8a41d813280800000000000000
+      internalID: -9065309455049739474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tutup_Atas_Polos_31
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f71fa18bc71a030800000000000000
+      internalID: 3504219115238817561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tutup_Atas_Polos_0: -6691497787158205122
+      Tutup_Atas_Polos_1: -6042390253815092171
+      Tutup_Atas_Polos_10: 6660205379460371559
+      Tutup_Atas_Polos_11: 868414180584439535
+      Tutup_Atas_Polos_12: -4868500205993989650
+      Tutup_Atas_Polos_13: 3414244795679435037
+      Tutup_Atas_Polos_14: -2750950252308925157
+      Tutup_Atas_Polos_15: -5843594664818120630
+      Tutup_Atas_Polos_16: -8141120142821980297
+      Tutup_Atas_Polos_17: -2222174560400076852
+      Tutup_Atas_Polos_18: -8798538164305097109
+      Tutup_Atas_Polos_19: 4541472757920324124
+      Tutup_Atas_Polos_2: -3653910544422298625
+      Tutup_Atas_Polos_20: -9022491054585951365
+      Tutup_Atas_Polos_21: 6646819983206448953
+      Tutup_Atas_Polos_22: 4601759672851946700
+      Tutup_Atas_Polos_23: -4450282960347033345
+      Tutup_Atas_Polos_24: 8592647434549854604
+      Tutup_Atas_Polos_25: -1820092175032181975
+      Tutup_Atas_Polos_26: 272680593786216640
+      Tutup_Atas_Polos_27: 6199271919966396966
+      Tutup_Atas_Polos_28: 1655955308413415690
+      Tutup_Atas_Polos_29: -6392256113180521301
+      Tutup_Atas_Polos_3: -7449847184973072183
+      Tutup_Atas_Polos_30: -9065309455049739474
+      Tutup_Atas_Polos_31: 3504219115238817561
+      Tutup_Atas_Polos_4: 8762788072217808452
+      Tutup_Atas_Polos_5: -8556987474769676085
+      Tutup_Atas_Polos_6: 4424900194515520509
+      Tutup_Atas_Polos_7: -6543600658842455339
+      Tutup_Atas_Polos_8: -1635170878756683260
+      Tutup_Atas_Polos_9: -2660873209234343807
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

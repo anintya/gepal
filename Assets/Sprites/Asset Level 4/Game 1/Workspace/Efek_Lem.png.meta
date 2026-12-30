@@ -1,0 +1,1118 @@
+fileFormatVersion: 2
+guid: dd1eab4e424ab114494446d5f0a62369
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7783341498205596150
+    second: Efek_Lem_0
+  - first:
+      213: -2569641438176028222
+    second: Efek_Lem_1
+  - first:
+      213: -3915811048633073308
+    second: Efek_Lem_2
+  - first:
+      213: -9169440153966538920
+    second: Efek_Lem_3
+  - first:
+      213: -73585698596661917
+    second: Efek_Lem_4
+  - first:
+      213: -6414909093644886647
+    second: Efek_Lem_5
+  - first:
+      213: 4857454386420776778
+    second: Efek_Lem_6
+  - first:
+      213: 6865594507099648902
+    second: Efek_Lem_7
+  - first:
+      213: 3827531728944143464
+    second: Efek_Lem_8
+  - first:
+      213: -6589021499838558836
+    second: Efek_Lem_9
+  - first:
+      213: 2752967834185296893
+    second: Efek_Lem_10
+  - first:
+      213: 498771061464030318
+    second: Efek_Lem_11
+  - first:
+      213: -6425446646534121759
+    second: Efek_Lem_12
+  - first:
+      213: 2735345704537506160
+    second: Efek_Lem_13
+  - first:
+      213: -1733154357899654767
+    second: Efek_Lem_14
+  - first:
+      213: -8994979861242926878
+    second: Efek_Lem_15
+  - first:
+      213: 6657167306584648667
+    second: Efek_Lem_16
+  - first:
+      213: 8690408534397805102
+    second: Efek_Lem_17
+  - first:
+      213: -4308392028682827657
+    second: Efek_Lem_18
+  - first:
+      213: -898043654715700810
+    second: Efek_Lem_19
+  - first:
+      213: -9196286148675092041
+    second: Efek_Lem_20
+  - first:
+      213: 3978784004626977359
+    second: Efek_Lem_21
+  - first:
+      213: 5121987618660534672
+    second: Efek_Lem_22
+  - first:
+      213: 1013598030273831905
+    second: Efek_Lem_23
+  - first:
+      213: -3743212417199282854
+    second: Efek_Lem_24
+  - first:
+      213: -101719161492641052
+    second: Efek_Lem_25
+  - first:
+      213: 4325241109676640376
+    second: Efek_Lem_26
+  - first:
+      213: 8029120261078767884
+    second: Efek_Lem_27
+  - first:
+      213: 606464516409314200
+    second: Efek_Lem_28
+  - first:
+      213: -5697486296879709967
+    second: Efek_Lem_29
+  - first:
+      213: 6244052729093511423
+    second: Efek_Lem_30
+  - first:
+      213: -4373674938782189810
+    second: Efek_Lem_31
+  - first:
+      213: 6116011158055765101
+    second: Efek_Lem_32
+  - first:
+      213: -8364804566264770702
+    second: Efek_Lem_33
+  - first:
+      213: -6885922526403970007
+    second: Efek_Lem_34
+  - first:
+      213: 8127172732076483841
+    second: Efek_Lem_35
+  - first:
+      213: 8172294010825721004
+    second: Efek_Lem_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Efek_Lem_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2253
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9e91ecadbf30c60800000000000000
+      internalID: 7783341498205596150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_1
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2259
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9d46df9bcc65cd0800000000000000
+      internalID: -2569641438176028222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_2
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2252
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4610dae199e38a9c0800000000000000
+      internalID: -3915811048633073308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_3
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 2190
+        width: 181
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f0f9103ca9fb080800000000000000
+      internalID: -9169440153966538920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_4
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 2258
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365d89e62329afef0800000000000000
+      internalID: -73585698596661917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_5
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 0
+        width: 1284
+        height: 2304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d9fdeba2aa9f6a0800000000000000
+      internalID: -6414909093644886647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2241
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ff54f4705296340800000000000000
+      internalID: 4857454386420776778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_7
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2228
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6833c8724dd774f50800000000000000
+      internalID: 6865594507099648902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2231
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c904e04df1e1530800000000000000
+      internalID: 3827531728944143464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_9
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 2235
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d06b42bd71f84a0800000000000000
+      internalID: -6589021499838558836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2211
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbe0bac8a1843620800000000000000
+      internalID: 2752967834185296893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2197
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cdec643adfbe600800000000000000
+      internalID: 498771061464030318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2210
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6db16815a34d6a0800000000000000
+      internalID: -6425446646534121759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_13
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 2191
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07149d00d66e5f520800000000000000
+      internalID: 2735345704537506160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_14
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2190
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199887c4b4992f7e0800000000000000
+      internalID: -1733154357899654767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2068
+        width: 32
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8a2d049796b2380800000000000000
+      internalID: -8994979861242926878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_16
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 2179
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb6257e462036c50800000000000000
+      internalID: 6657167306584648667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_17
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1318
+        width: 723
+        height: 688
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22edcda4888a9870800000000000000
+      internalID: 8690408534397805102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_18
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 1966
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7784c39d6448534c0800000000000000
+      internalID: -4308392028682827657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_19
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1719
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b980e7dd028983f0800000000000000
+      internalID: -898043654715700810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1353
+        width: 105
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b14067c87a306080800000000000000
+      internalID: -9196286148675092041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_21
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1424
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f421cc1c8fa773730800000000000000
+      internalID: 3978784004626977359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_22
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1414
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099c53a0a94f41740800000000000000
+      internalID: 5121987618660534672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_23
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1410
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3e18bc906011e00800000000000000
+      internalID: 1013598030273831905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_24
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1416
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55610293207d0cc0800000000000000
+      internalID: -3743212417199282854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1406
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea616826fe969ef0800000000000000
+      internalID: -101719161492641052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_26
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1403
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87841368fd7560c30800000000000000
+      internalID: 4325241109676640376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_27
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1311
+        width: 59
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09dd7c565a2d6f60800000000000000
+      internalID: 8029120261078767884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_28
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1244
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89bc475b3489a6800800000000000000
+      internalID: 606464516409314200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 983
+        height: 1211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f044d946667ee0b0800000000000000
+      internalID: -5697486296879709967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_30
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 994
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff85d6cefd457a650800000000000000
+      internalID: 6244052729093511423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_31
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 263
+        width: 91
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07fbded0d59d43c0800000000000000
+      internalID: -4373674938782189810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_32
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 182
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d644d368ebf60e450800000000000000
+      internalID: 6116011158055765101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_33
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 105
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f093cc09e3aeb80800000000000000
+      internalID: -8364804566264770702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_34
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 65
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cb4d602f94070a0800000000000000
+      internalID: -6885922526403970007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_35
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105e8ab4a8489c070800000000000000
+      internalID: 8127172732076483841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Efek_Lem_36
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 0
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4c15baa12d96170800000000000000
+      internalID: 8172294010825721004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Efek_Lem_0: 7783341498205596150
+      Efek_Lem_1: -2569641438176028222
+      Efek_Lem_10: 2752967834185296893
+      Efek_Lem_11: 498771061464030318
+      Efek_Lem_12: -6425446646534121759
+      Efek_Lem_13: 2735345704537506160
+      Efek_Lem_14: -1733154357899654767
+      Efek_Lem_15: -8994979861242926878
+      Efek_Lem_16: 6657167306584648667
+      Efek_Lem_17: 8690408534397805102
+      Efek_Lem_18: -4308392028682827657
+      Efek_Lem_19: -898043654715700810
+      Efek_Lem_2: -3915811048633073308
+      Efek_Lem_20: -9196286148675092041
+      Efek_Lem_21: 3978784004626977359
+      Efek_Lem_22: 5121987618660534672
+      Efek_Lem_23: 1013598030273831905
+      Efek_Lem_24: -3743212417199282854
+      Efek_Lem_25: -101719161492641052
+      Efek_Lem_26: 4325241109676640376
+      Efek_Lem_27: 8029120261078767884
+      Efek_Lem_28: 606464516409314200
+      Efek_Lem_29: -5697486296879709967
+      Efek_Lem_3: -9169440153966538920
+      Efek_Lem_30: 6244052729093511423
+      Efek_Lem_31: -4373674938782189810
+      Efek_Lem_32: 6116011158055765101
+      Efek_Lem_33: -8364804566264770702
+      Efek_Lem_34: -6885922526403970007
+      Efek_Lem_35: 8127172732076483841
+      Efek_Lem_36: 8172294010825721004
+      Efek_Lem_4: -73585698596661917
+      Efek_Lem_5: -6414909093644886647
+      Efek_Lem_6: 4857454386420776778
+      Efek_Lem_7: 6865594507099648902
+      Efek_Lem_8: 3827531728944143464
+      Efek_Lem_9: -6589021499838558836
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

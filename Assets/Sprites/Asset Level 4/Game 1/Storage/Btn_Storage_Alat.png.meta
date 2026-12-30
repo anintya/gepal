@@ -1,0 +1,4966 @@
+fileFormatVersion: 2
+guid: f049321990db9d54899695812e779377
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6301849626721742634
+    second: Btn_Storage_Alat_0
+  - first:
+      213: -7776360447259233312
+    second: Btn_Storage_Alat_1
+  - first:
+      213: -3183308168125167241
+    second: Btn_Storage_Alat_2
+  - first:
+      213: 9142847892975225533
+    second: Btn_Storage_Alat_3
+  - first:
+      213: -1951512475471847550
+    second: Btn_Storage_Alat_4
+  - first:
+      213: 657978105935453579
+    second: Btn_Storage_Alat_5
+  - first:
+      213: 1848211675122291534
+    second: Btn_Storage_Alat_6
+  - first:
+      213: 8497174758331453350
+    second: Btn_Storage_Alat_7
+  - first:
+      213: -9079829367334951865
+    second: Btn_Storage_Alat_8
+  - first:
+      213: 8382954456005313024
+    second: Btn_Storage_Alat_9
+  - first:
+      213: 8771032975252985366
+    second: Btn_Storage_Alat_10
+  - first:
+      213: 5689712224129354884
+    second: Btn_Storage_Alat_11
+  - first:
+      213: 8799330546384403461
+    second: Btn_Storage_Alat_12
+  - first:
+      213: -2959731273917748245
+    second: Btn_Storage_Alat_13
+  - first:
+      213: 8224663961758286496
+    second: Btn_Storage_Alat_14
+  - first:
+      213: -8655328665720898363
+    second: Btn_Storage_Alat_15
+  - first:
+      213: 7451410375826665976
+    second: Btn_Storage_Alat_16
+  - first:
+      213: -5100210772349415039
+    second: Btn_Storage_Alat_17
+  - first:
+      213: 6028894081247830935
+    second: Btn_Storage_Alat_18
+  - first:
+      213: -6731886695597382617
+    second: Btn_Storage_Alat_19
+  - first:
+      213: 2460983560990645625
+    second: Btn_Storage_Alat_20
+  - first:
+      213: -8116403004420186764
+    second: Btn_Storage_Alat_21
+  - first:
+      213: 1429958641389523538
+    second: Btn_Storage_Alat_22
+  - first:
+      213: -2648609648528631988
+    second: Btn_Storage_Alat_23
+  - first:
+      213: -946626690797102794
+    second: Btn_Storage_Alat_24
+  - first:
+      213: -8567337897392041030
+    second: Btn_Storage_Alat_25
+  - first:
+      213: -2897013732357925839
+    second: Btn_Storage_Alat_26
+  - first:
+      213: 8446248574504537555
+    second: Btn_Storage_Alat_27
+  - first:
+      213: 7689336180587698206
+    second: Btn_Storage_Alat_28
+  - first:
+      213: -872919552151050770
+    second: Btn_Storage_Alat_29
+  - first:
+      213: -8222305388746764893
+    second: Btn_Storage_Alat_30
+  - first:
+      213: 541602361761114074
+    second: Btn_Storage_Alat_31
+  - first:
+      213: -3713841064214546259
+    second: Btn_Storage_Alat_32
+  - first:
+      213: 3288172081151835376
+    second: Btn_Storage_Alat_33
+  - first:
+      213: 2633531897904637355
+    second: Btn_Storage_Alat_34
+  - first:
+      213: 3860254456119761939
+    second: Btn_Storage_Alat_35
+  - first:
+      213: -8105756478777598586
+    second: Btn_Storage_Alat_36
+  - first:
+      213: -8705339371982743806
+    second: Btn_Storage_Alat_37
+  - first:
+      213: 4592675540793922599
+    second: Btn_Storage_Alat_38
+  - first:
+      213: -4273595062935091010
+    second: Btn_Storage_Alat_39
+  - first:
+      213: 8506728581297994050
+    second: Btn_Storage_Alat_40
+  - first:
+      213: -6823483322917579335
+    second: Btn_Storage_Alat_41
+  - first:
+      213: -3562843528097944095
+    second: Btn_Storage_Alat_42
+  - first:
+      213: -7256863400771666993
+    second: Btn_Storage_Alat_43
+  - first:
+      213: 4011690447806181934
+    second: Btn_Storage_Alat_44
+  - first:
+      213: -746664516232908041
+    second: Btn_Storage_Alat_45
+  - first:
+      213: -5067495900344690730
+    second: Btn_Storage_Alat_46
+  - first:
+      213: 1622605822771561782
+    second: Btn_Storage_Alat_47
+  - first:
+      213: -9014003401642289870
+    second: Btn_Storage_Alat_48
+  - first:
+      213: -4886282459627051156
+    second: Btn_Storage_Alat_49
+  - first:
+      213: 6946225569228938952
+    second: Btn_Storage_Alat_50
+  - first:
+      213: -2185988636033574174
+    second: Btn_Storage_Alat_51
+  - first:
+      213: 2738254759991293803
+    second: Btn_Storage_Alat_52
+  - first:
+      213: -6632340716844832352
+    second: Btn_Storage_Alat_53
+  - first:
+      213: 5071961364751574202
+    second: Btn_Storage_Alat_54
+  - first:
+      213: -8960440085364763436
+    second: Btn_Storage_Alat_55
+  - first:
+      213: -2472492779476922047
+    second: Btn_Storage_Alat_56
+  - first:
+      213: 2851631250974178112
+    second: Btn_Storage_Alat_57
+  - first:
+      213: -3280359729748469833
+    second: Btn_Storage_Alat_58
+  - first:
+      213: -4405731244968879615
+    second: Btn_Storage_Alat_59
+  - first:
+      213: -8063632039558671551
+    second: Btn_Storage_Alat_60
+  - first:
+      213: 1172980572795964212
+    second: Btn_Storage_Alat_61
+  - first:
+      213: 4207287135924378234
+    second: Btn_Storage_Alat_62
+  - first:
+      213: -2393851889502753876
+    second: Btn_Storage_Alat_63
+  - first:
+      213: 4030152544056915253
+    second: Btn_Storage_Alat_64
+  - first:
+      213: -1417397075334049635
+    second: Btn_Storage_Alat_65
+  - first:
+      213: -3250278695575304311
+    second: Btn_Storage_Alat_66
+  - first:
+      213: -229240451151279895
+    second: Btn_Storage_Alat_67
+  - first:
+      213: 4382065969816042164
+    second: Btn_Storage_Alat_68
+  - first:
+      213: -4896156473844099306
+    second: Btn_Storage_Alat_69
+  - first:
+      213: -152662742310858071
+    second: Btn_Storage_Alat_70
+  - first:
+      213: 2220932820284609921
+    second: Btn_Storage_Alat_71
+  - first:
+      213: -7666565302342521664
+    second: Btn_Storage_Alat_72
+  - first:
+      213: -5562238159641063982
+    second: Btn_Storage_Alat_73
+  - first:
+      213: 3175738832737289540
+    second: Btn_Storage_Alat_74
+  - first:
+      213: -6012896408620114509
+    second: Btn_Storage_Alat_75
+  - first:
+      213: 8368492749802729139
+    second: Btn_Storage_Alat_76
+  - first:
+      213: -3427930054047519365
+    second: Btn_Storage_Alat_77
+  - first:
+      213: -2218662615439122164
+    second: Btn_Storage_Alat_78
+  - first:
+      213: 4799251309689872649
+    second: Btn_Storage_Alat_79
+  - first:
+      213: 6004302496057006200
+    second: Btn_Storage_Alat_80
+  - first:
+      213: 5662725845734869675
+    second: Btn_Storage_Alat_81
+  - first:
+      213: -4681747765787316742
+    second: Btn_Storage_Alat_82
+  - first:
+      213: 3070163089012859596
+    second: Btn_Storage_Alat_83
+  - first:
+      213: 5079624822652739177
+    second: Btn_Storage_Alat_84
+  - first:
+      213: -3100605697365064994
+    second: Btn_Storage_Alat_85
+  - first:
+      213: -2889205186663802409
+    second: Btn_Storage_Alat_86
+  - first:
+      213: 3462974340838092791
+    second: Btn_Storage_Alat_87
+  - first:
+      213: 7808624566634480064
+    second: Btn_Storage_Alat_88
+  - first:
+      213: 9108549422438854860
+    second: Btn_Storage_Alat_89
+  - first:
+      213: 6346142349825758283
+    second: Btn_Storage_Alat_90
+  - first:
+      213: 3563358238063052735
+    second: Btn_Storage_Alat_91
+  - first:
+      213: -6113488135033538981
+    second: Btn_Storage_Alat_92
+  - first:
+      213: -406490162614029293
+    second: Btn_Storage_Alat_93
+  - first:
+      213: -1754801192156076891
+    second: Btn_Storage_Alat_94
+  - first:
+      213: 6373589940981863728
+    second: Btn_Storage_Alat_95
+  - first:
+      213: 1468521202802378692
+    second: Btn_Storage_Alat_96
+  - first:
+      213: 5218859824578884027
+    second: Btn_Storage_Alat_97
+  - first:
+      213: 7865372750815126269
+    second: Btn_Storage_Alat_98
+  - first:
+      213: -3446921633277084364
+    second: Btn_Storage_Alat_99
+  - first:
+      213: -6709751663194337045
+    second: Btn_Storage_Alat_100
+  - first:
+      213: 1712529693917649630
+    second: Btn_Storage_Alat_101
+  - first:
+      213: 6472230677260320333
+    second: Btn_Storage_Alat_102
+  - first:
+      213: 6184959705184133389
+    second: Btn_Storage_Alat_103
+  - first:
+      213: -5759578197205406028
+    second: Btn_Storage_Alat_104
+  - first:
+      213: -844955953928537903
+    second: Btn_Storage_Alat_105
+  - first:
+      213: -8160981230020597771
+    second: Btn_Storage_Alat_106
+  - first:
+      213: 6509794613338061661
+    second: Btn_Storage_Alat_107
+  - first:
+      213: -5249205138722465665
+    second: Btn_Storage_Alat_108
+  - first:
+      213: 5267765147652189645
+    second: Btn_Storage_Alat_109
+  - first:
+      213: 2343886762623560885
+    second: Btn_Storage_Alat_110
+  - first:
+      213: -6358511438077777412
+    second: Btn_Storage_Alat_111
+  - first:
+      213: -1727505494895808365
+    second: Btn_Storage_Alat_112
+  - first:
+      213: -8499164550718250602
+    second: Btn_Storage_Alat_113
+  - first:
+      213: -5714390998499025624
+    second: Btn_Storage_Alat_114
+  - first:
+      213: 2729052232620490630
+    second: Btn_Storage_Alat_115
+  - first:
+      213: -4748811113921528033
+    second: Btn_Storage_Alat_116
+  - first:
+      213: -5511550954645164166
+    second: Btn_Storage_Alat_117
+  - first:
+      213: -7877780867189525204
+    second: Btn_Storage_Alat_118
+  - first:
+      213: -6478162386039041339
+    second: Btn_Storage_Alat_119
+  - first:
+      213: -9048305234770509509
+    second: Btn_Storage_Alat_120
+  - first:
+      213: 5936392135821755685
+    second: Btn_Storage_Alat_121
+  - first:
+      213: -5290663460590896886
+    second: Btn_Storage_Alat_122
+  - first:
+      213: 6360153972085344286
+    second: Btn_Storage_Alat_123
+  - first:
+      213: -1633954619182012193
+    second: Btn_Storage_Alat_124
+  - first:
+      213: 6878494571331069119
+    second: Btn_Storage_Alat_125
+  - first:
+      213: 5843803252092555267
+    second: Btn_Storage_Alat_126
+  - first:
+      213: 8415948213018237749
+    second: Btn_Storage_Alat_127
+  - first:
+      213: -7112054723820804127
+    second: Btn_Storage_Alat_128
+  - first:
+      213: -2199119922320105164
+    second: Btn_Storage_Alat_129
+  - first:
+      213: -2523572512688342218
+    second: Btn_Storage_Alat_130
+  - first:
+      213: 3776858630974141321
+    second: Btn_Storage_Alat_131
+  - first:
+      213: -4680532478916360023
+    second: Btn_Storage_Alat_132
+  - first:
+      213: -161582803247219134
+    second: Btn_Storage_Alat_133
+  - first:
+      213: -4963871236444065087
+    second: Btn_Storage_Alat_134
+  - first:
+      213: -6240624606911738284
+    second: Btn_Storage_Alat_135
+  - first:
+      213: 2641598933288447541
+    second: Btn_Storage_Alat_136
+  - first:
+      213: 3520815877271542186
+    second: Btn_Storage_Alat_137
+  - first:
+      213: 3594290821714026510
+    second: Btn_Storage_Alat_138
+  - first:
+      213: 3959298264963456504
+    second: Btn_Storage_Alat_139
+  - first:
+      213: 574926966404555884
+    second: Btn_Storage_Alat_140
+  - first:
+      213: 264474233853435307
+    second: Btn_Storage_Alat_141
+  - first:
+      213: 5370295201420115233
+    second: Btn_Storage_Alat_142
+  - first:
+      213: 5496882268663793349
+    second: Btn_Storage_Alat_143
+  - first:
+      213: -5759343038836129910
+    second: Btn_Storage_Alat_144
+  - first:
+      213: 7825253021172558768
+    second: Btn_Storage_Alat_145
+  - first:
+      213: -5244865586544146056
+    second: Btn_Storage_Alat_146
+  - first:
+      213: 2766938378006784331
+    second: Btn_Storage_Alat_147
+  - first:
+      213: 4299037428056995057
+    second: Btn_Storage_Alat_148
+  - first:
+      213: -7928877453448792645
+    second: Btn_Storage_Alat_149
+  - first:
+      213: -5573175332710035474
+    second: Btn_Storage_Alat_150
+  - first:
+      213: -1484747380612347764
+    second: Btn_Storage_Alat_151
+  - first:
+      213: -6998294168668341829
+    second: Btn_Storage_Alat_152
+  - first:
+      213: 8214348466877825357
+    second: Btn_Storage_Alat_153
+  - first:
+      213: -5198516885078532690
+    second: Btn_Storage_Alat_154
+  - first:
+      213: -3006237484009793555
+    second: Btn_Storage_Alat_155
+  - first:
+      213: 917691678112377061
+    second: Btn_Storage_Alat_156
+  - first:
+      213: -2738605194619925814
+    second: Btn_Storage_Alat_157
+  - first:
+      213: 2908924957013161959
+    second: Btn_Storage_Alat_158
+  - first:
+      213: 4323798152536792177
+    second: Btn_Storage_Alat_159
+  - first:
+      213: 1005651517660359846
+    second: Btn_Storage_Alat_160
+  - first:
+      213: -325662341713922442
+    second: Btn_Storage_Alat_161
+  - first:
+      213: -4943470479058015718
+    second: Btn_Storage_Alat_162
+  - first:
+      213: -8057185071373182320
+    second: Btn_Storage_Alat_163
+  - first:
+      213: 6939904626328019740
+    second: Btn_Storage_Alat_164
+  - first:
+      213: -3291116604188964965
+    second: Btn_Storage_Alat_165
+  - first:
+      213: 225810855557866383
+    second: Btn_Storage_Alat_166
+  - first:
+      213: 8462282048675005507
+    second: Btn_Storage_Alat_167
+  - first:
+      213: 5282582056490156131
+    second: Btn_Storage_Alat_168
+  - first:
+      213: 432190559890228288
+    second: Btn_Storage_Alat_169
+  - first:
+      213: -8641759750753559018
+    second: Btn_Storage_Alat_170
+  - first:
+      213: 7592204459355433849
+    second: Btn_Storage_Alat_171
+  - first:
+      213: 1175517609811150501
+    second: Btn_Storage_Alat_172
+  - first:
+      213: -2482863424537866064
+    second: Btn_Storage_Alat_173
+  - first:
+      213: -2918639587618906968
+    second: Btn_Storage_Alat_174
+  - first:
+      213: 7523826794464700325
+    second: Btn_Storage_Alat_175
+  - first:
+      213: 1852735023847362720
+    second: Btn_Storage_Alat_176
+  - first:
+      213: 8410034708889029771
+    second: Btn_Storage_Alat_177
+  - first:
+      213: -6265958628701261857
+    second: Btn_Storage_Alat_178
+  - first:
+      213: -1563045398536259380
+    second: Btn_Storage_Alat_179
+  - first:
+      213: -3309714575039562557
+    second: Btn_Storage_Alat_180
+  - first:
+      213: 6993743108833843989
+    second: Btn_Storage_Alat_181
+  - first:
+      213: 6093209754808984584
+    second: Btn_Storage_Alat_182
+  - first:
+      213: -3699786711083394098
+    second: Btn_Storage_Alat_183
+  - first:
+      213: -1618368776941010061
+    second: Btn_Storage_Alat_184
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f6dacc8daa47750800000000000000
+      internalID: 6301849626721742634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_1
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 2041
+        width: 115
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e337b7cf51d41490800000000000000
+      internalID: -7776360447259233312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_2
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 2043
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779cc44461e92d3d0800000000000000
+      internalID: -3183308168125167241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_3
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 2034
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba8730c7bbe1ee70800000000000000
+      internalID: 9142847892975225533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_4
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 2026
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fd1cc3eb5dae4e0800000000000000
+      internalID: -1951512475471847550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_5
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 1873
+        width: 60
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d544ae99b912900800000000000000
+      internalID: 657978105935453579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_6
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 1953
+        width: 126
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43d46de9ba26a910800000000000000
+      internalID: 1848211675122291534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_7
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 2027
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af03c83c670ce570800000000000000
+      internalID: 8497174758331453350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_8
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 2026
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74427d22c47fdf180800000000000000
+      internalID: -9079829367334951865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_9
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 2025
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0028976b9ac365470800000000000000
+      internalID: 8382954456005313024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_10
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 2022
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61611332508f8b970800000000000000
+      internalID: 8771032975252985366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_11
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 2015
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c8d695f1be5fe40800000000000000
+      internalID: 5689712224129354884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_12
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 2023
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c7c76d2808d1a70800000000000000
+      internalID: 8799330546384403461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_13
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 2018
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beba483761cece6d0800000000000000
+      internalID: -2959731273917748245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_14
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 2012
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a24f8d0c40e32270800000000000000
+      internalID: 8224663961758286496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_15
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 2009
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc3379bf6812e780800000000000000
+      internalID: -8655328665720898363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_16
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 1996
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1fecee14ab86760800000000000000
+      internalID: 7451410375826665976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_17
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 1997
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1811e7a13596839b0800000000000000
+      internalID: -5100210772349415039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_18
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 1994
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7936b35793feaa350800000000000000
+      internalID: 6028894081247830935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_19
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 1994
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7246db8a7b88392a0800000000000000
+      internalID: -6731886695597382617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_20
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 1991
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d5ce6828b272220800000000000000
+      internalID: 2460983560990645625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_21
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 1995
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d1f93587ebc5f80800000000000000
+      internalID: -8116403004420186764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_22
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 1986
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252d58fdecb38d310800000000000000
+      internalID: 1429958641389523538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_23
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 1985
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4757cebe8f3e3bd0800000000000000
+      internalID: -2648609648528631988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_24
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 1985
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63992284a08ecd2f0800000000000000
+      internalID: -946626690797102794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_25
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 1921
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab39433f293ba1980800000000000000
+      internalID: -8567337897392041030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_26
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 1927
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13490650c5dbbc7d0800000000000000
+      internalID: -2897013732357925839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_27
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 1932
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd0eff045a173570800000000000000
+      internalID: 8446248574504537555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_28
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 1891
+        width: 60
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e181d72348206ba60800000000000000
+      internalID: 7689336180587698206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_29
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 261
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee52b80da44c2e3f0800000000000000
+      internalID: -872919552151050770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_30
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 213
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad08f400d084ed80800000000000000
+      internalID: -8222305388746764893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_31
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 218
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7a84e7a78248700800000000000000
+      internalID: 541602361761114074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_32
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 203
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8bb379a39c57cc0800000000000000
+      internalID: -3713841064214546259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_33
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 199
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc7969161fe1ad20800000000000000
+      internalID: 3288172081151835376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 178
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5244fde4f2c8420800000000000000
+      internalID: 2633531897904637355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_35
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 174
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c13afa9f0629530800000000000000
+      internalID: 3860254456119761939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_36
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 182
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68dd3aebd61928f80800000000000000
+      internalID: -8105756478777598586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_37
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 166
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2071fbbc6fb603780800000000000000
+      internalID: -8705339371982743806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_38
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 150
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72495a142167cbf30800000000000000
+      internalID: 4592675540793922599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_39
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 153
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb804e7cee321b4c0800000000000000
+      internalID: -4273595062935091010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_40
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 153
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249fde8f298fd0670800000000000000
+      internalID: 8506728581297994050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_41
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 136
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b512b6f11e1e41a0800000000000000
+      internalID: -6823483322917579335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_42
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 140
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed2c6d10bc3e8ec0800000000000000
+      internalID: -3562843528097944095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_43
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 142
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbb87d7f217a4b90800000000000000
+      internalID: -7256863400771666993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_44
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 136
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22b05a15336ca730800000000000000
+      internalID: 4011690447806181934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_45
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 130
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f27c87149053a5f0800000000000000
+      internalID: -746664516232908041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_46
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 141
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7d43fc353aca9b0800000000000000
+      internalID: -5067495900344690730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_47
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 132
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63587cc1667a48610800000000000000
+      internalID: 1622605822771561782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_48
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 142
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235d2f81aa3d7e280800000000000000
+      internalID: -9014003401642289870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_49
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 131
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6725b9ddff603cb0800000000000000
+      internalID: -4886282459627051156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_50
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 119
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce50af3a53f56060800000000000000
+      internalID: 6946225569228938952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_51
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 112
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea9d2adaeec9a1e0800000000000000
+      internalID: -2185988636033574174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_52
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 130
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67bdc1423c300620800000000000000
+      internalID: 2738254759991293803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_53
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 128
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9aa17f14135f3a0800000000000000
+      internalID: -6632340716844832352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_54
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 125
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4e5842df9336640800000000000000
+      internalID: 5071961364751574202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_55
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 124
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d499a0873f16a380800000000000000
+      internalID: -8960440085364763436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_56
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 129
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1415f89bae0ffadd0800000000000000
+      internalID: -2472492779476922047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_57
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04bf7b0a387039720800000000000000
+      internalID: 2851631250974178112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_58
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 128
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b798d4b432d972d0800000000000000
+      internalID: -3280359729748469833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_59
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 119
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a5ac776c2bbd2c0800000000000000
+      internalID: -4405731244968879615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_60
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 120
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14395aa0269381090800000000000000
+      internalID: -8063632039558671551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_61
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 120
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b00f1cd93474010800000000000000
+      internalID: 1172980572795964212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_62
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 118
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ad7d4eb59436a30800000000000000
+      internalID: 4207287135924378234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_63
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 117
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab6a41c36457ced0800000000000000
+      internalID: -2393851889502753876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_64
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 117
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535362bd26afde730800000000000000
+      internalID: 4030152544056915253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_65
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d905903aed4645ce0800000000000000
+      internalID: -1417397075334049635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_66
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 119
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987c6314fb0b4e2d0800000000000000
+      internalID: -3250278695575304311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_67
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 115
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e84af4360391dcf0800000000000000
+      internalID: -229240451151279895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_68
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 109
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba763948c930dc30800000000000000
+      internalID: 4382065969816042164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_69
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 102
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6171bc3c0ab5d0cb0800000000000000
+      internalID: -4896156473844099306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_70
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 116
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2df127b02a1edf0800000000000000
+      internalID: -152662742310858071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_71
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 110
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185121f02a652de10800000000000000
+      internalID: 2220932820284609921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_72
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 112
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cce98a0a73ea9590800000000000000
+      internalID: -7666565302342521664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_73
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 113
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddc8722dd5fec2b0800000000000000
+      internalID: -5562238159641063982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_74
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 115
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44548b084ad721c20800000000000000
+      internalID: 3175738832737289540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_75
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 112
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bdd9f4f296ed8ca0800000000000000
+      internalID: -6012896408620114509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_76
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 110
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be6c6951dbd22470800000000000000
+      internalID: 8368492749802729139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_77
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 116
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7dac9d17cb8d60d0800000000000000
+      internalID: -3427930054047519365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_78
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01ef423b1ab531e0800000000000000
+      internalID: -2218662615439122164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_79
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 98
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901a4ed73ad5a9240800000000000000
+      internalID: 4799251309689872649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_80
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 102
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8781879de41935350800000000000000
+      internalID: 6004302496057006200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_81
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 107
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa437f772b069e40800000000000000
+      internalID: 5662725845734869675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_82
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afda4444637170fb0800000000000000
+      internalID: -4681747765787316742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_83
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 101
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2a02320196b9a20800000000000000
+      internalID: 3070163089012859596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_84
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 102
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e197afcd37e7640800000000000000
+      internalID: 5079624822652739177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_85
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 103
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2c004cb8f68f4d0800000000000000
+      internalID: -3100605697365064994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_86
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 102
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d910bdb03b77e7d0800000000000000
+      internalID: -2889205186663802409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_87
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 96
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff62fbb0d4fe0030800000000000000
+      internalID: 3462974340838092791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_88
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 98
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c103a6ebaecd5c60800000000000000
+      internalID: 7808624566634480064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_89
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 90
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0be87c071186e70800000000000000
+      internalID: 9108549422438854860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_90
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 93
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b445d6708d6021850800000000000000
+      internalID: 6346142349825758283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_91
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 98
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7c5332077937130800000000000000
+      internalID: 3563358238063052735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_92
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 97
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56b2cc8ee6882ba0800000000000000
+      internalID: -6113488135033538981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_93
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 97
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31433bcc95bdb5af0800000000000000
+      internalID: -406490162614029293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_94
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 100
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4ea12fc91b5a7e0800000000000000
+      internalID: -1754801192156076891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_95
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 81
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0351a38584a837850800000000000000
+      internalID: 6373589940981863728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_96
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 85
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c74a2ed04c316410800000000000000
+      internalID: 1468521202802378692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_97
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 60
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1f4981c5d1d6840800000000000000
+      internalID: 5218859824578884027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_98
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 88
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df26f5628da672d60800000000000000
+      internalID: 7865372750815126269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_99
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 81
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43df8ef79031a20d0800000000000000
+      internalID: -3446921633277084364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_100
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be01730896c22e2a0800000000000000
+      internalID: -6709751663194337045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_101
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 84
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda1549eea024c710800000000000000
+      internalID: 1712529693917649630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_102
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 90
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ebc76728bf1d950800000000000000
+      internalID: 6472230677260320333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_103
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 89
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01ea91251465d550800000000000000
+      internalID: 6184959705184133389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_104
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4beac7b252ed110b0800000000000000
+      internalID: -5759578197205406028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_105
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 76
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d8fc33690d1644f0800000000000000
+      internalID: -844955953928537903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_106
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 74
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7edfd5fce5ebe80800000000000000
+      internalID: -8160981230020597771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_107
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 74
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b34c0e5bf675a50800000000000000
+      internalID: 6509794613338061661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_108
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 77
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78da41ecb31727b0800000000000000
+      internalID: -5249205138722465665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_109
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 75
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcdedf1fd7cda1940800000000000000
+      internalID: 5267765147652189645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_110
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 80
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bceae79798278020800000000000000
+      internalID: 2343886762623560885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_111
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 71
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9ad11398702c7a0800000000000000
+      internalID: -6358511438077777412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_112
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 75
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3903335b7eaa608e0800000000000000
+      internalID: -1727505494895808365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_113
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 76
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691a8d22fd6ec0a80800000000000000
+      internalID: -8499164550718250602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_114
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 77
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d96cab9a762b0b0800000000000000
+      internalID: -5714390998499025624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_115
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 79
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68fb4d2eb8a8fd520800000000000000
+      internalID: 2729052232620490630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_116
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 75
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fb741c375d81eb0800000000000000
+      internalID: -4748811113921528033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_117
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 73
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fe8e2bb990383b0800000000000000
+      internalID: -5511550954645164166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_118
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 80
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25bcc02a008ca290800000000000000
+      internalID: -7877780867189525204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_119
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 76
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c298d6f1a1f816a0800000000000000
+      internalID: -6478162386039041339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_120
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 77
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3142363456fd6280800000000000000
+      internalID: -9048305234770509509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_121
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 65
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5250417f13d426250800000000000000
+      internalID: 5936392135821755685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_122
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 70
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09375d1d99c396b0800000000000000
+      internalID: -5290663460590896886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_123
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 66
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18cfee075ec34850800000000000000
+      internalID: 6360153972085344286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_124
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 63
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd82c805ee60359e0800000000000000
+      internalID: -1633954619182012193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_125
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 65
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb424a96e52557f50800000000000000
+      internalID: 6878494571331069119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_126
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 66
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300df32981c591150800000000000000
+      internalID: 5843803252092555267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_127
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 65
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b19056f447bc470800000000000000
+      internalID: 8415948213018237749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_128
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 68
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7a583f8e7ec4d90800000000000000
+      internalID: -7112054723820804127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_129
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 65
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43120a305182b71e0800000000000000
+      internalID: -2199119922320105164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_130
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 55
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b75409b287afcd0800000000000000
+      internalID: -2523572512688342218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_131
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 55
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983f41a0ae81a6430800000000000000
+      internalID: 3776858630974141321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_132
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 55
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8038a42886b0fb0800000000000000
+      internalID: -4680532478916360023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_133
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 57
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e33aaeb41f1cdf0800000000000000
+      internalID: -161582803247219134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_134
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 60
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2f8f00969cc1bb0800000000000000
+      internalID: -4963871236444065087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_135
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 43
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ec678fbf8d469a0800000000000000
+      internalID: -6240624606911738284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_136
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 57
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e65b9eb38d8a420800000000000000
+      internalID: 2641598933288447541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_137
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 52
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa95354e2637cd030800000000000000
+      internalID: 3520815877271542186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_138
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 57
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0026bf757c71e130800000000000000
+      internalID: 3594290821714026510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_139
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 58
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd97f27bc042f630800000000000000
+      internalID: 3959298264963456504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_140
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 57
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c642654a70d8af700800000000000000
+      internalID: 574926966404555884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_141
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 58
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: badd3191ae99ba300800000000000000
+      internalID: 264474233853435307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_142
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 61
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d71ab580f178a40800000000000000
+      internalID: 5370295201420115233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_143
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 44
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c649d3bc49d84c40800000000000000
+      internalID: 5496882268663793349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_144
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 50
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8fbd8e3504b210b0800000000000000
+      internalID: -5759343038836129910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_145
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 54
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbea8ca922e89c60800000000000000
+      internalID: 7825253021172558768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_146
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 51
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8798d5b998e7637b0800000000000000
+      internalID: -5244865586544146056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_147
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 53
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b496d708bc3266620800000000000000
+      internalID: 2766938378006784331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_148
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 54
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4327773cf39ab30800000000000000
+      internalID: 4299037428056995057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_149
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 45
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5b49f07f7f6f190800000000000000
+      internalID: -7928877453448792645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_150
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 36
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef49d6109a18a2b0800000000000000
+      internalID: -5573175332710035474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_151
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 46
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88c865bf1e156be0800000000000000
+      internalID: -1484747380612347764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_152
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 38
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9f5da388011ee90800000000000000
+      internalID: -6998294168668341829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_153
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 44
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41078db86a3ff170800000000000000
+      internalID: 8214348466877825357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_154
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 43
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead160a9f682bd7b0800000000000000
+      internalID: -5198516885078532690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_155
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 42
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7d12f9fe2b746d0800000000000000
+      internalID: -3006237484009793555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_156
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 32
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8683718bb4cbc00800000000000000
+      internalID: 917691678112377061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_157
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 23
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acac3a2d5158ef9d0800000000000000
+      internalID: -2738605194619925814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_158
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 25
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7b90516d39e5820800000000000000
+      internalID: 2908924957013161959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_159
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c1272e287310c30800000000000000
+      internalID: 4323798152536792177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_160
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 22
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac6af52abac4fd00800000000000000
+      internalID: 1005651517660359846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_161
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 15
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6767b6d53d30b7bf0800000000000000
+      internalID: -325662341713922442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_162
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 21
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1aed1a7ac3456bb0800000000000000
+      internalID: -4943470479058015718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_163
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 11
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a983bcdd02f2090800000000000000
+      internalID: -8057185071373182320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_164
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 23
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c132f5b0d7e7f4060800000000000000
+      internalID: 6939904626328019740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_165
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 10
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b974de4b2ea9352d0800000000000000
+      internalID: -3291116604188964965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_166
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 18
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8324f7d6cd322300800000000000000
+      internalID: 225810855557866383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_167
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 21
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344407c20b0107570800000000000000
+      internalID: 8462282048675005507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_168
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 5
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360c2fd54608f4940800000000000000
+      internalID: 5282582056490156131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_169
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 16
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044c88d36037ff500800000000000000
+      internalID: 432190559890228288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_170
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 15
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ed01eea4d421880800000000000000
+      internalID: -8641759750753559018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_171
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 23
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b64060bbdec5960800000000000000
+      internalID: 7592204459355433849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_172
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 12
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a68208b907405010800000000000000
+      internalID: 1175517609811150501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_173
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b05c92ced81b8dd0800000000000000
+      internalID: -2482863424537866064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_174
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 19
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac159832c8ee77d0800000000000000
+      internalID: -2918639587618906968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_175
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 20
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a762ab4b900a6860800000000000000
+      internalID: 7523826794464700325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_176
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 12
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0d85f10bc36b910800000000000000
+      internalID: 1852735023847362720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_177
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 14
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c490c620276b470800000000000000
+      internalID: 8410034708889029771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_178
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 13
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfa7fe53d7da09a0800000000000000
+      internalID: -6265958628701261857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_179
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 10
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8ff6ccd72fe4ae0800000000000000
+      internalID: -1563045398536259380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_180
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 10
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc75de21288112d0800000000000000
+      internalID: -3309714575039562557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_181
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 13
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b90649d44ce0160800000000000000
+      internalID: 6993743108833843989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_182
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 0
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804a5512dfd6f8450800000000000000
+      internalID: 6093209754808984584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_183
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbd92da697b7acc0800000000000000
+      internalID: -3699786711083394098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Btn_Storage_Alat_184
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37309defb266a89e0800000000000000
+      internalID: -1618368776941010061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Btn_Storage_Alat_0: 6301849626721742634
+      Btn_Storage_Alat_1: -7776360447259233312
+      Btn_Storage_Alat_10: 8771032975252985366
+      Btn_Storage_Alat_100: -6709751663194337045
+      Btn_Storage_Alat_101: 1712529693917649630
+      Btn_Storage_Alat_102: 6472230677260320333
+      Btn_Storage_Alat_103: 6184959705184133389
+      Btn_Storage_Alat_104: -5759578197205406028
+      Btn_Storage_Alat_105: -844955953928537903
+      Btn_Storage_Alat_106: -8160981230020597771
+      Btn_Storage_Alat_107: 6509794613338061661
+      Btn_Storage_Alat_108: -5249205138722465665
+      Btn_Storage_Alat_109: 5267765147652189645
+      Btn_Storage_Alat_11: 5689712224129354884
+      Btn_Storage_Alat_110: 2343886762623560885
+      Btn_Storage_Alat_111: -6358511438077777412
+      Btn_Storage_Alat_112: -1727505494895808365
+      Btn_Storage_Alat_113: -8499164550718250602
+      Btn_Storage_Alat_114: -5714390998499025624
+      Btn_Storage_Alat_115: 2729052232620490630
+      Btn_Storage_Alat_116: -4748811113921528033
+      Btn_Storage_Alat_117: -5511550954645164166
+      Btn_Storage_Alat_118: -7877780867189525204
+      Btn_Storage_Alat_119: -6478162386039041339
+      Btn_Storage_Alat_12: 8799330546384403461
+      Btn_Storage_Alat_120: -9048305234770509509
+      Btn_Storage_Alat_121: 5936392135821755685
+      Btn_Storage_Alat_122: -5290663460590896886
+      Btn_Storage_Alat_123: 6360153972085344286
+      Btn_Storage_Alat_124: -1633954619182012193
+      Btn_Storage_Alat_125: 6878494571331069119
+      Btn_Storage_Alat_126: 5843803252092555267
+      Btn_Storage_Alat_127: 8415948213018237749
+      Btn_Storage_Alat_128: -7112054723820804127
+      Btn_Storage_Alat_129: -2199119922320105164
+      Btn_Storage_Alat_13: -2959731273917748245
+      Btn_Storage_Alat_130: -2523572512688342218
+      Btn_Storage_Alat_131: 3776858630974141321
+      Btn_Storage_Alat_132: -4680532478916360023
+      Btn_Storage_Alat_133: -161582803247219134
+      Btn_Storage_Alat_134: -4963871236444065087
+      Btn_Storage_Alat_135: -6240624606911738284
+      Btn_Storage_Alat_136: 2641598933288447541
+      Btn_Storage_Alat_137: 3520815877271542186
+      Btn_Storage_Alat_138: 3594290821714026510
+      Btn_Storage_Alat_139: 3959298264963456504
+      Btn_Storage_Alat_14: 8224663961758286496
+      Btn_Storage_Alat_140: 574926966404555884
+      Btn_Storage_Alat_141: 264474233853435307
+      Btn_Storage_Alat_142: 5370295201420115233
+      Btn_Storage_Alat_143: 5496882268663793349
+      Btn_Storage_Alat_144: -5759343038836129910
+      Btn_Storage_Alat_145: 7825253021172558768
+      Btn_Storage_Alat_146: -5244865586544146056
+      Btn_Storage_Alat_147: 2766938378006784331
+      Btn_Storage_Alat_148: 4299037428056995057
+      Btn_Storage_Alat_149: -7928877453448792645
+      Btn_Storage_Alat_15: -8655328665720898363
+      Btn_Storage_Alat_150: -5573175332710035474
+      Btn_Storage_Alat_151: -1484747380612347764
+      Btn_Storage_Alat_152: -6998294168668341829
+      Btn_Storage_Alat_153: 8214348466877825357
+      Btn_Storage_Alat_154: -5198516885078532690
+      Btn_Storage_Alat_155: -3006237484009793555
+      Btn_Storage_Alat_156: 917691678112377061
+      Btn_Storage_Alat_157: -2738605194619925814
+      Btn_Storage_Alat_158: 2908924957013161959
+      Btn_Storage_Alat_159: 4323798152536792177
+      Btn_Storage_Alat_16: 7451410375826665976
+      Btn_Storage_Alat_160: 1005651517660359846
+      Btn_Storage_Alat_161: -325662341713922442
+      Btn_Storage_Alat_162: -4943470479058015718
+      Btn_Storage_Alat_163: -8057185071373182320
+      Btn_Storage_Alat_164: 6939904626328019740
+      Btn_Storage_Alat_165: -3291116604188964965
+      Btn_Storage_Alat_166: 225810855557866383
+      Btn_Storage_Alat_167: 8462282048675005507
+      Btn_Storage_Alat_168: 5282582056490156131
+      Btn_Storage_Alat_169: 432190559890228288
+      Btn_Storage_Alat_17: -5100210772349415039
+      Btn_Storage_Alat_170: -8641759750753559018
+      Btn_Storage_Alat_171: 7592204459355433849
+      Btn_Storage_Alat_172: 1175517609811150501
+      Btn_Storage_Alat_173: -2482863424537866064
+      Btn_Storage_Alat_174: -2918639587618906968
+      Btn_Storage_Alat_175: 7523826794464700325
+      Btn_Storage_Alat_176: 1852735023847362720
+      Btn_Storage_Alat_177: 8410034708889029771
+      Btn_Storage_Alat_178: -6265958628701261857
+      Btn_Storage_Alat_179: -1563045398536259380
+      Btn_Storage_Alat_18: 6028894081247830935
+      Btn_Storage_Alat_180: -3309714575039562557
+      Btn_Storage_Alat_181: 6993743108833843989
+      Btn_Storage_Alat_182: 6093209754808984584
+      Btn_Storage_Alat_183: -3699786711083394098
+      Btn_Storage_Alat_184: -1618368776941010061
+      Btn_Storage_Alat_19: -6731886695597382617
+      Btn_Storage_Alat_2: -3183308168125167241
+      Btn_Storage_Alat_20: 2460983560990645625
+      Btn_Storage_Alat_21: -8116403004420186764
+      Btn_Storage_Alat_22: 1429958641389523538
+      Btn_Storage_Alat_23: -2648609648528631988
+      Btn_Storage_Alat_24: -946626690797102794
+      Btn_Storage_Alat_25: -8567337897392041030
+      Btn_Storage_Alat_26: -2897013732357925839
+      Btn_Storage_Alat_27: 8446248574504537555
+      Btn_Storage_Alat_28: 7689336180587698206
+      Btn_Storage_Alat_29: -872919552151050770
+      Btn_Storage_Alat_3: 9142847892975225533
+      Btn_Storage_Alat_30: -8222305388746764893
+      Btn_Storage_Alat_31: 541602361761114074
+      Btn_Storage_Alat_32: -3713841064214546259
+      Btn_Storage_Alat_33: 3288172081151835376
+      Btn_Storage_Alat_34: 2633531897904637355
+      Btn_Storage_Alat_35: 3860254456119761939
+      Btn_Storage_Alat_36: -8105756478777598586
+      Btn_Storage_Alat_37: -8705339371982743806
+      Btn_Storage_Alat_38: 4592675540793922599
+      Btn_Storage_Alat_39: -4273595062935091010
+      Btn_Storage_Alat_4: -1951512475471847550
+      Btn_Storage_Alat_40: 8506728581297994050
+      Btn_Storage_Alat_41: -6823483322917579335
+      Btn_Storage_Alat_42: -3562843528097944095
+      Btn_Storage_Alat_43: -7256863400771666993
+      Btn_Storage_Alat_44: 4011690447806181934
+      Btn_Storage_Alat_45: -746664516232908041
+      Btn_Storage_Alat_46: -5067495900344690730
+      Btn_Storage_Alat_47: 1622605822771561782
+      Btn_Storage_Alat_48: -9014003401642289870
+      Btn_Storage_Alat_49: -4886282459627051156
+      Btn_Storage_Alat_5: 657978105935453579
+      Btn_Storage_Alat_50: 6946225569228938952
+      Btn_Storage_Alat_51: -2185988636033574174
+      Btn_Storage_Alat_52: 2738254759991293803
+      Btn_Storage_Alat_53: -6632340716844832352
+      Btn_Storage_Alat_54: 5071961364751574202
+      Btn_Storage_Alat_55: -8960440085364763436
+      Btn_Storage_Alat_56: -2472492779476922047
+      Btn_Storage_Alat_57: 2851631250974178112
+      Btn_Storage_Alat_58: -3280359729748469833
+      Btn_Storage_Alat_59: -4405731244968879615
+      Btn_Storage_Alat_6: 1848211675122291534
+      Btn_Storage_Alat_60: -8063632039558671551
+      Btn_Storage_Alat_61: 1172980572795964212
+      Btn_Storage_Alat_62: 4207287135924378234
+      Btn_Storage_Alat_63: -2393851889502753876
+      Btn_Storage_Alat_64: 4030152544056915253
+      Btn_Storage_Alat_65: -1417397075334049635
+      Btn_Storage_Alat_66: -3250278695575304311
+      Btn_Storage_Alat_67: -229240451151279895
+      Btn_Storage_Alat_68: 4382065969816042164
+      Btn_Storage_Alat_69: -4896156473844099306
+      Btn_Storage_Alat_7: 8497174758331453350
+      Btn_Storage_Alat_70: -152662742310858071
+      Btn_Storage_Alat_71: 2220932820284609921
+      Btn_Storage_Alat_72: -7666565302342521664
+      Btn_Storage_Alat_73: -5562238159641063982
+      Btn_Storage_Alat_74: 3175738832737289540
+      Btn_Storage_Alat_75: -6012896408620114509
+      Btn_Storage_Alat_76: 8368492749802729139
+      Btn_Storage_Alat_77: -3427930054047519365
+      Btn_Storage_Alat_78: -2218662615439122164
+      Btn_Storage_Alat_79: 4799251309689872649
+      Btn_Storage_Alat_8: -9079829367334951865
+      Btn_Storage_Alat_80: 6004302496057006200
+      Btn_Storage_Alat_81: 5662725845734869675
+      Btn_Storage_Alat_82: -4681747765787316742
+      Btn_Storage_Alat_83: 3070163089012859596
+      Btn_Storage_Alat_84: 5079624822652739177
+      Btn_Storage_Alat_85: -3100605697365064994
+      Btn_Storage_Alat_86: -2889205186663802409
+      Btn_Storage_Alat_87: 3462974340838092791
+      Btn_Storage_Alat_88: 7808624566634480064
+      Btn_Storage_Alat_89: 9108549422438854860
+      Btn_Storage_Alat_9: 8382954456005313024
+      Btn_Storage_Alat_90: 6346142349825758283
+      Btn_Storage_Alat_91: 3563358238063052735
+      Btn_Storage_Alat_92: -6113488135033538981
+      Btn_Storage_Alat_93: -406490162614029293
+      Btn_Storage_Alat_94: -1754801192156076891
+      Btn_Storage_Alat_95: 6373589940981863728
+      Btn_Storage_Alat_96: 1468521202802378692
+      Btn_Storage_Alat_97: 5218859824578884027
+      Btn_Storage_Alat_98: 7865372750815126269
+      Btn_Storage_Alat_99: -3446921633277084364
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

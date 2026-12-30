@@ -1,0 +1,2938 @@
+fileFormatVersion: 2
+guid: 36c659845fffbc1448c90bf588a5c566
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3791780889583102920
+    second: Kaleng_Kotor_0
+  - first:
+      213: -1353593004343702733
+    second: Kaleng_Kotor_1
+  - first:
+      213: 1697367085276431019
+    second: Kaleng_Kotor_2
+  - first:
+      213: -5080927429980324144
+    second: Kaleng_Kotor_3
+  - first:
+      213: -1767419607591427787
+    second: Kaleng_Kotor_4
+  - first:
+      213: 7698039120176659218
+    second: Kaleng_Kotor_5
+  - first:
+      213: -900925090524486038
+    second: Kaleng_Kotor_6
+  - first:
+      213: 4028923238334305498
+    second: Kaleng_Kotor_7
+  - first:
+      213: -3373181277161325148
+    second: Kaleng_Kotor_8
+  - first:
+      213: 4151544571442460746
+    second: Kaleng_Kotor_9
+  - first:
+      213: 7790413984748400996
+    second: Kaleng_Kotor_10
+  - first:
+      213: 4279847667875594848
+    second: Kaleng_Kotor_11
+  - first:
+      213: -5168363430929517366
+    second: Kaleng_Kotor_12
+  - first:
+      213: 4656723053314268117
+    second: Kaleng_Kotor_13
+  - first:
+      213: 7957822721802684908
+    second: Kaleng_Kotor_14
+  - first:
+      213: 4329849583737117741
+    second: Kaleng_Kotor_15
+  - first:
+      213: 4201969089953716547
+    second: Kaleng_Kotor_16
+  - first:
+      213: -6134866944338506005
+    second: Kaleng_Kotor_17
+  - first:
+      213: -2404385913218641610
+    second: Kaleng_Kotor_18
+  - first:
+      213: -6565196934520942002
+    second: Kaleng_Kotor_19
+  - first:
+      213: -8907604244680253645
+    second: Kaleng_Kotor_20
+  - first:
+      213: 7107547851039619930
+    second: Kaleng_Kotor_21
+  - first:
+      213: 8649477860227554165
+    second: Kaleng_Kotor_22
+  - first:
+      213: -9127453284689456060
+    second: Kaleng_Kotor_23
+  - first:
+      213: 4399113193735513795
+    second: Kaleng_Kotor_24
+  - first:
+      213: -4629172922010906019
+    second: Kaleng_Kotor_25
+  - first:
+      213: -2875051108255229783
+    second: Kaleng_Kotor_26
+  - first:
+      213: -4992284443970489440
+    second: Kaleng_Kotor_27
+  - first:
+      213: -7320982204108168356
+    second: Kaleng_Kotor_28
+  - first:
+      213: -6531020097409608516
+    second: Kaleng_Kotor_29
+  - first:
+      213: 2517242102829481278
+    second: Kaleng_Kotor_30
+  - first:
+      213: 3873761853649964780
+    second: Kaleng_Kotor_31
+  - first:
+      213: 5321623410078652379
+    second: Kaleng_Kotor_32
+  - first:
+      213: 1138659570505242721
+    second: Kaleng_Kotor_33
+  - first:
+      213: -8261562505002507665
+    second: Kaleng_Kotor_34
+  - first:
+      213: -5904925784650981711
+    second: Kaleng_Kotor_35
+  - first:
+      213: 1495662054167644352
+    second: Kaleng_Kotor_36
+  - first:
+      213: -2217280834944763260
+    second: Kaleng_Kotor_37
+  - first:
+      213: 1858085713498000090
+    second: Kaleng_Kotor_38
+  - first:
+      213: -4084887176889594175
+    second: Kaleng_Kotor_39
+  - first:
+      213: 176561034988953343
+    second: Kaleng_Kotor_40
+  - first:
+      213: 8941882126245438609
+    second: Kaleng_Kotor_41
+  - first:
+      213: 902410484930388589
+    second: Kaleng_Kotor_42
+  - first:
+      213: 7116401749208747643
+    second: Kaleng_Kotor_43
+  - first:
+      213: 8134331828255506223
+    second: Kaleng_Kotor_44
+  - first:
+      213: -430649642811036338
+    second: Kaleng_Kotor_45
+  - first:
+      213: 3371878109075751969
+    second: Kaleng_Kotor_46
+  - first:
+      213: 1645005133168120610
+    second: Kaleng_Kotor_47
+  - first:
+      213: 8853265891703391667
+    second: Kaleng_Kotor_48
+  - first:
+      213: 8753776380184068396
+    second: Kaleng_Kotor_49
+  - first:
+      213: 6867020265965122079
+    second: Kaleng_Kotor_50
+  - first:
+      213: 7955349936810129137
+    second: Kaleng_Kotor_51
+  - first:
+      213: 6241373341080956292
+    second: Kaleng_Kotor_52
+  - first:
+      213: 3635358168701512221
+    second: Kaleng_Kotor_53
+  - first:
+      213: -2099162199381119269
+    second: Kaleng_Kotor_54
+  - first:
+      213: -4098720741951100399
+    second: Kaleng_Kotor_55
+  - first:
+      213: -6048370042482218475
+    second: Kaleng_Kotor_56
+  - first:
+      213: 1350166223437576926
+    second: Kaleng_Kotor_57
+  - first:
+      213: -2024921119362450836
+    second: Kaleng_Kotor_58
+  - first:
+      213: -6451726984792581266
+    second: Kaleng_Kotor_59
+  - first:
+      213: 9166891429946672357
+    second: Kaleng_Kotor_60
+  - first:
+      213: 352765529487818360
+    second: Kaleng_Kotor_61
+  - first:
+      213: 3665378396668595668
+    second: Kaleng_Kotor_62
+  - first:
+      213: 58196394299715185
+    second: Kaleng_Kotor_63
+  - first:
+      213: -2186754796870042705
+    second: Kaleng_Kotor_64
+  - first:
+      213: -8596469947551205080
+    second: Kaleng_Kotor_65
+  - first:
+      213: 5911276722870180694
+    second: Kaleng_Kotor_66
+  - first:
+      213: -7371307716946126134
+    second: Kaleng_Kotor_67
+  - first:
+      213: -1345859171217898749
+    second: Kaleng_Kotor_68
+  - first:
+      213: -4470906582356581939
+    second: Kaleng_Kotor_69
+  - first:
+      213: 3711056253599824538
+    second: Kaleng_Kotor_70
+  - first:
+      213: 6598202794123301630
+    second: Kaleng_Kotor_71
+  - first:
+      213: 1484462367474012850
+    second: Kaleng_Kotor_72
+  - first:
+      213: -5968204900313947175
+    second: Kaleng_Kotor_73
+  - first:
+      213: 8817819828219019432
+    second: Kaleng_Kotor_74
+  - first:
+      213: -7844688736846734647
+    second: Kaleng_Kotor_75
+  - first:
+      213: 1503748183307894728
+    second: Kaleng_Kotor_76
+  - first:
+      213: -8873445613204561962
+    second: Kaleng_Kotor_77
+  - first:
+      213: -3150339583582931016
+    second: Kaleng_Kotor_78
+  - first:
+      213: 377151026500856398
+    second: Kaleng_Kotor_79
+  - first:
+      213: 6146032181159471504
+    second: Kaleng_Kotor_80
+  - first:
+      213: 6194718343456962103
+    second: Kaleng_Kotor_81
+  - first:
+      213: 1208492682892486452
+    second: Kaleng_Kotor_82
+  - first:
+      213: 5523139991447491096
+    second: Kaleng_Kotor_83
+  - first:
+      213: 2445560668603750498
+    second: Kaleng_Kotor_84
+  - first:
+      213: 5213071384909471579
+    second: Kaleng_Kotor_85
+  - first:
+      213: 6452887601085312216
+    second: Kaleng_Kotor_86
+  - first:
+      213: 1595392707284186157
+    second: Kaleng_Kotor_87
+  - first:
+      213: -5852942836846511145
+    second: Kaleng_Kotor_88
+  - first:
+      213: 4831203472462774386
+    second: Kaleng_Kotor_89
+  - first:
+      213: 7987275773466695085
+    second: Kaleng_Kotor_90
+  - first:
+      213: 6878897747299226028
+    second: Kaleng_Kotor_91
+  - first:
+      213: -4895762205526402776
+    second: Kaleng_Kotor_92
+  - first:
+      213: -1668410663373199852
+    second: Kaleng_Kotor_93
+  - first:
+      213: 240347050064783291
+    second: Kaleng_Kotor_94
+  - first:
+      213: 3721878020027029014
+    second: Kaleng_Kotor_95
+  - first:
+      213: -8235793994976521630
+    second: Kaleng_Kotor_96
+  - first:
+      213: -3442460094526519515
+    second: Kaleng_Kotor_97
+  - first:
+      213: -6657132557409267641
+    second: Kaleng_Kotor_98
+  - first:
+      213: 7417614739757518280
+    second: Kaleng_Kotor_99
+  - first:
+      213: 3579163993234624209
+    second: Kaleng_Kotor_100
+  - first:
+      213: 3550903923197792848
+    second: Kaleng_Kotor_101
+  - first:
+      213: -7768171973840528264
+    second: Kaleng_Kotor_102
+  - first:
+      213: 2850865076367074661
+    second: Kaleng_Kotor_103
+  - first:
+      213: -2778160394335112265
+    second: Kaleng_Kotor_104
+  - first:
+      213: -7571362087600879703
+    second: Kaleng_Kotor_105
+  - first:
+      213: 3624173816082566830
+    second: Kaleng_Kotor_106
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kaleng_Kotor_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 810
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb27bd11ac1f9430800000000000000
+      internalID: 3791780889583102920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 806
+        width: 152
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bc3ad8552173de0800000000000000
+      internalID: -1353593004343702733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_2
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 968
+        width: 77
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2875bfe524e8710800000000000000
+      internalID: 1697367085276431019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_3
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1014
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0defb7e1c6bec79b0800000000000000
+      internalID: -5080927429980324144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_4
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 1005
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531e3782b3dd877e0800000000000000
+      internalID: -1767419607591427787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_5
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 1001
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21bb0393bcde4da60800000000000000
+      internalID: 7698039120176659218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_6
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 995
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a662d0a47654f73f0800000000000000
+      internalID: -900925090524486038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_7
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 1004
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad49b30d65c99e730800000000000000
+      internalID: 4028923238334305498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_8
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 900
+        width: 27
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4adfcc3108d0031d0800000000000000
+      internalID: -3373181277161325148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_9
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1005
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48770abacf3d9930800000000000000
+      internalID: 4151544571442460746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_10
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 995
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461f9266e3c1d1c60800000000000000
+      internalID: 7790413984748400996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_11
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 784
+        width: 57
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062428047c2156b30800000000000000
+      internalID: 4279847667875594848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_12
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 1015
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4b35db7d84648b0800000000000000
+      internalID: -5168363430929517366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_13
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 1004
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db5b22d1f000a040800000000000000
+      internalID: 4656723053314268117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_14
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1006
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9c4966a9ddf6e60800000000000000
+      internalID: 7957822721802684908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_15
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1001
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c16818147b61c30800000000000000
+      internalID: 4329849583737117741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_16
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 964
+        width: 20
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349dcd3df94605a30800000000000000
+      internalID: 4201969089953716547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_17
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1005
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beeca6e94039cdaa0800000000000000
+      internalID: -6134866944338506005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_18
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 1000
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63156ab30c7e1aed0800000000000000
+      internalID: -2404385913218641610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_19
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1002
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4255650c2cb3e4a0800000000000000
+      internalID: -6565196934520942002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_20
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 983
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f521c4225d16480800000000000000
+      internalID: -8907604244680253645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_21
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1000
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bbe45fc1513a260800000000000000
+      internalID: 7107547851039619930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_22
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 1004
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b1877794e190870800000000000000
+      internalID: 8649477860227554165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_23
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 1005
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444dc1ec895c45180800000000000000
+      internalID: -9127453284689456060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_24
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 0
+        width: 216
+        height: 1001
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6e657642acc0d30800000000000000
+      internalID: 4399113193735513795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_25
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 988
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52deabf0cfd1cfb0800000000000000
+      internalID: -4629172922010906019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_26
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 994
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a89a5def34c918d0800000000000000
+      internalID: -2875051108255229783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_27
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 996
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a33e6b9fb7d7bab0800000000000000
+      internalID: -4992284443970489440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_28
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 922
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c532d2d3975a66a90800000000000000
+      internalID: -7320982204108168356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_29
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 863
+        width: 68
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb496f003d72d55a0800000000000000
+      internalID: -6531020097409608516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_30
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 972
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3dfec80b5a0fe220800000000000000
+      internalID: 2517242102829481278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_31
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 922
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceec34fb1ed52c530800000000000000
+      internalID: 3873761853649964780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_32
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 977
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7142adb443ad940800000000000000
+      internalID: 5321623410078652379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_33
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 974
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1685014b8d45dcf00800000000000000
+      internalID: 1138659570505242721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_34
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 960
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62a3af5ca8095d80800000000000000
+      internalID: -8261562505002507665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_35
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 918
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be55d4d84d7d0ea0800000000000000
+      internalID: -5904925784650981711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_36
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 933
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c881b2c6b8a1c410800000000000000
+      internalID: 1495662054167644352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_37
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 978
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48af5d904d2aa31e0800000000000000
+      internalID: -2217280834944763260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_38
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 953
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adac643ac1f39c910800000000000000
+      internalID: 1858085713498000090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_39
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 963
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce82f951c09f47c0800000000000000
+      internalID: -4084887176889594175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_40
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 953
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe11bb6355437200800000000000000
+      internalID: 176561034988953343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_41
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 945
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194264eea62f71c70800000000000000
+      internalID: 8941882126245438609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_42
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 878
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d622ddb0e81068c00800000000000000
+      internalID: 902410484930388589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_43
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 973
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e4e84cfa982c260800000000000000
+      internalID: 7116401749208747643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_44
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 923
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2fb25443b3f2e070800000000000000
+      internalID: 8134331828255506223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_45
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 891
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d69997e66060af0800000000000000
+      internalID: -430649642811036338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_46
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 975
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124406576415bce20800000000000000
+      internalID: 3371878109075751969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_47
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 959
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2231e28f37b34d610800000000000000
+      internalID: 1645005133168120610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_48
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 946
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b500110c6e1dda70800000000000000
+      internalID: 8853265891703391667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_49
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 951
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2183100d39ab7970800000000000000
+      internalID: 8753776380184068396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_50
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 926
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1272428c8e8c4f50800000000000000
+      internalID: 6867020265965122079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_51
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 979
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f67e774e94176e60800000000000000
+      internalID: 7955349936810129137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_52
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 966
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d29b94cffcd9650800000000000000
+      internalID: 6241373341080956292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_53
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 959
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1aa4c45ef2637230800000000000000
+      internalID: 3635358168701512221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_54
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 896
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdee5fbf9174ed2e0800000000000000
+      internalID: -2099162199381119269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_55
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 848
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11aaa7e733b6e17c0800000000000000
+      internalID: -4098720741951100399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_56
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 847
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51aabb3fd7fdf0ca0800000000000000
+      internalID: -6048370042482218475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_57
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 319
+        width: 136
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda3ab7d601ccb210800000000000000
+      internalID: 1350166223437576926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 517
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6af63e68f806e3e0800000000000000
+      internalID: -2024921119362450836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bd2a37d7cd676a0800000000000000
+      internalID: -6451726984792581266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_60
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 528
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e44b80ff27573f70800000000000000
+      internalID: 9166891429946672357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_61
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 544
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ebf1a416645e400800000000000000
+      internalID: 352765529487818360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_62
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 504
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd82d45b3a0ed230800000000000000
+      internalID: 3665378396668595668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_63
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 522
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e6171ff41cec000800000000000000
+      internalID: 58196394299715185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_64
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 480
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabfda1291617a1e0800000000000000
+      internalID: -2186754796870042705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_65
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 478
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829b3e5f02433b880800000000000000
+      internalID: -8596469947551205080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_66
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 559
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b56b33cd2190250800000000000000
+      internalID: 5911276722870180694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_67
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 530
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca9451bfaad3b990800000000000000
+      internalID: -7371307716946126134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_68
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 506
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3030bd5e63c825de0800000000000000
+      internalID: -1345859171217898749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_69
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 500
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc12ea6b62624f1c0800000000000000
+      internalID: -4470906582356581939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_70
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 535
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a3f492002508330800000000000000
+      internalID: 3711056253599824538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_71
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 491
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef295b38b76819b50800000000000000
+      internalID: 6598202794123301630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_72
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 564
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b259bf78aed99410800000000000000
+      internalID: 1484462367474012850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_73
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 529
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3aa0a934dac2da0800000000000000
+      internalID: -5968204900313947175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_74
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 496
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0046a3a603f5a70800000000000000
+      internalID: 8817819828219019432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_75
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 559
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca1eb22821122390800000000000000
+      internalID: -7844688736846734647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_76
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 521
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfb4b961036ed410800000000000000
+      internalID: 1503748183307894728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_77
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 504
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df91337a303bd480800000000000000
+      internalID: -8873445613204561962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_78
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 539
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7ffa607deb744d0800000000000000
+      internalID: -3150339583582931016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_79
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 491
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ae1414cd8eb3500800000000000000
+      internalID: 377151026500856398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_80
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 526
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0992128a4b71b4550800000000000000
+      internalID: 6146032181159471504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_81
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 531
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7363959238f08f550800000000000000
+      internalID: 6194718343456962103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_82
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 542
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437277531bd65c010800000000000000
+      internalID: 1208492682892486452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_83
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 495
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8125bf23f8226ac40800000000000000
+      internalID: 5523139991447491096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_84
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 485
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2681bc0987060f120800000000000000
+      internalID: 2445560668603750498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_85
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 502
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f5846fdcc885840800000000000000
+      internalID: 5213071384909471579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_86
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 527
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc663695134d8950800000000000000
+      internalID: 6452887601085312216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_87
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 502
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d243ceae639f32610800000000000000
+      internalID: 1595392707284186157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_88
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 485
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbb817008b26cea0800000000000000
+      internalID: -5852942836846511145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_89
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 547
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27007cd16f1eb0340800000000000000
+      internalID: 4831203472462774386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_90
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 496
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5d0906ff088de60800000000000000
+      internalID: 7987275773466695085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_91
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 534
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca151022e01c67f50800000000000000
+      internalID: 6878897747299226028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_92
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 506
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829d0d28632ce0cb0800000000000000
+      internalID: -4895762205526402776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_93
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 490
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416aa2e575d98d8e0800000000000000
+      internalID: -1668410663373199852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_94
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 546
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7aced5e52e55300800000000000000
+      internalID: 240347050064783291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_95
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 500
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6169b010754c6a330800000000000000
+      internalID: 3721878020027029014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_96
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 543
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26211262ff494bd80800000000000000
+      internalID: -8235793994976521630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_97
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 495
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5270a4078cce930d0800000000000000
+      internalID: -3442460094526519515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_98
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 482
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740dee4c53d1d93a0800000000000000
+      internalID: -6657132557409267641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_99
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 547
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdc2fb3e49a0f660800000000000000
+      internalID: 7417614739757518280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_100
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 483
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de4e9940bebba130800000000000000
+      internalID: 3579163993234624209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_101
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 307
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052debdfd48574130800000000000000
+      internalID: 3550903923197792848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_102
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 287
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c17115fb8e13490800000000000000
+      internalID: -7768171973840528264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_103
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 257
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5652d63beae409720800000000000000
+      internalID: 2850865076367074661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_104
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 259
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3b89637ddf179d0800000000000000
+      internalID: -2778160394335112265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_105
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 222
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a780becb4e1de690800000000000000
+      internalID: -7571362087600879703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaleng_Kotor_106
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 203
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae8fdf42e6ab4230800000000000000
+      internalID: 3624173816082566830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Kaleng_Kotor_0: 3791780889583102920
+      Kaleng_Kotor_1: -1353593004343702733
+      Kaleng_Kotor_10: 7790413984748400996
+      Kaleng_Kotor_100: 3579163993234624209
+      Kaleng_Kotor_101: 3550903923197792848
+      Kaleng_Kotor_102: -7768171973840528264
+      Kaleng_Kotor_103: 2850865076367074661
+      Kaleng_Kotor_104: -2778160394335112265
+      Kaleng_Kotor_105: -7571362087600879703
+      Kaleng_Kotor_106: 3624173816082566830
+      Kaleng_Kotor_11: 4279847667875594848
+      Kaleng_Kotor_12: -5168363430929517366
+      Kaleng_Kotor_13: 4656723053314268117
+      Kaleng_Kotor_14: 7957822721802684908
+      Kaleng_Kotor_15: 4329849583737117741
+      Kaleng_Kotor_16: 4201969089953716547
+      Kaleng_Kotor_17: -6134866944338506005
+      Kaleng_Kotor_18: -2404385913218641610
+      Kaleng_Kotor_19: -6565196934520942002
+      Kaleng_Kotor_2: 1697367085276431019
+      Kaleng_Kotor_20: -8907604244680253645
+      Kaleng_Kotor_21: 7107547851039619930
+      Kaleng_Kotor_22: 8649477860227554165
+      Kaleng_Kotor_23: -9127453284689456060
+      Kaleng_Kotor_24: 4399113193735513795
+      Kaleng_Kotor_25: -4629172922010906019
+      Kaleng_Kotor_26: -2875051108255229783
+      Kaleng_Kotor_27: -4992284443970489440
+      Kaleng_Kotor_28: -7320982204108168356
+      Kaleng_Kotor_29: -6531020097409608516
+      Kaleng_Kotor_3: -5080927429980324144
+      Kaleng_Kotor_30: 2517242102829481278
+      Kaleng_Kotor_31: 3873761853649964780
+      Kaleng_Kotor_32: 5321623410078652379
+      Kaleng_Kotor_33: 1138659570505242721
+      Kaleng_Kotor_34: -8261562505002507665
+      Kaleng_Kotor_35: -5904925784650981711
+      Kaleng_Kotor_36: 1495662054167644352
+      Kaleng_Kotor_37: -2217280834944763260
+      Kaleng_Kotor_38: 1858085713498000090
+      Kaleng_Kotor_39: -4084887176889594175
+      Kaleng_Kotor_4: -1767419607591427787
+      Kaleng_Kotor_40: 176561034988953343
+      Kaleng_Kotor_41: 8941882126245438609
+      Kaleng_Kotor_42: 902410484930388589
+      Kaleng_Kotor_43: 7116401749208747643
+      Kaleng_Kotor_44: 8134331828255506223
+      Kaleng_Kotor_45: -430649642811036338
+      Kaleng_Kotor_46: 3371878109075751969
+      Kaleng_Kotor_47: 1645005133168120610
+      Kaleng_Kotor_48: 8853265891703391667
+      Kaleng_Kotor_49: 8753776380184068396
+      Kaleng_Kotor_5: 7698039120176659218
+      Kaleng_Kotor_50: 6867020265965122079
+      Kaleng_Kotor_51: 7955349936810129137
+      Kaleng_Kotor_52: 6241373341080956292
+      Kaleng_Kotor_53: 3635358168701512221
+      Kaleng_Kotor_54: -2099162199381119269
+      Kaleng_Kotor_55: -4098720741951100399
+      Kaleng_Kotor_56: -6048370042482218475
+      Kaleng_Kotor_57: 1350166223437576926
+      Kaleng_Kotor_58: -2024921119362450836
+      Kaleng_Kotor_59: -6451726984792581266
+      Kaleng_Kotor_6: -900925090524486038
+      Kaleng_Kotor_60: 9166891429946672357
+      Kaleng_Kotor_61: 352765529487818360
+      Kaleng_Kotor_62: 3665378396668595668
+      Kaleng_Kotor_63: 58196394299715185
+      Kaleng_Kotor_64: -2186754796870042705
+      Kaleng_Kotor_65: -8596469947551205080
+      Kaleng_Kotor_66: 5911276722870180694
+      Kaleng_Kotor_67: -7371307716946126134
+      Kaleng_Kotor_68: -1345859171217898749
+      Kaleng_Kotor_69: -4470906582356581939
+      Kaleng_Kotor_7: 4028923238334305498
+      Kaleng_Kotor_70: 3711056253599824538
+      Kaleng_Kotor_71: 6598202794123301630
+      Kaleng_Kotor_72: 1484462367474012850
+      Kaleng_Kotor_73: -5968204900313947175
+      Kaleng_Kotor_74: 8817819828219019432
+      Kaleng_Kotor_75: -7844688736846734647
+      Kaleng_Kotor_76: 1503748183307894728
+      Kaleng_Kotor_77: -8873445613204561962
+      Kaleng_Kotor_78: -3150339583582931016
+      Kaleng_Kotor_79: 377151026500856398
+      Kaleng_Kotor_8: -3373181277161325148
+      Kaleng_Kotor_80: 6146032181159471504
+      Kaleng_Kotor_81: 6194718343456962103
+      Kaleng_Kotor_82: 1208492682892486452
+      Kaleng_Kotor_83: 5523139991447491096
+      Kaleng_Kotor_84: 2445560668603750498
+      Kaleng_Kotor_85: 5213071384909471579
+      Kaleng_Kotor_86: 6452887601085312216
+      Kaleng_Kotor_87: 1595392707284186157
+      Kaleng_Kotor_88: -5852942836846511145
+      Kaleng_Kotor_89: 4831203472462774386
+      Kaleng_Kotor_9: 4151544571442460746
+      Kaleng_Kotor_90: 7987275773466695085
+      Kaleng_Kotor_91: 6878897747299226028
+      Kaleng_Kotor_92: -4895762205526402776
+      Kaleng_Kotor_93: -1668410663373199852
+      Kaleng_Kotor_94: 240347050064783291
+      Kaleng_Kotor_95: 3721878020027029014
+      Kaleng_Kotor_96: -8235793994976521630
+      Kaleng_Kotor_97: -3442460094526519515
+      Kaleng_Kotor_98: -6657132557409267641
+      Kaleng_Kotor_99: 7417614739757518280
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

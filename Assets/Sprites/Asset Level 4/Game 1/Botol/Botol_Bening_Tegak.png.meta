@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 8242b59890ab3324b807edb626741d9f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7289573491869108205
+    second: Botol_Bening_Tegak_0
+  - first:
+      213: -8157837663515500198
+    second: Botol_Bening_Tegak_1
+  - first:
+      213: 951156724664044723
+    second: Botol_Bening_Tegak_2
+  - first:
+      213: -6639680839305176712
+    second: Botol_Bening_Tegak_3
+  - first:
+      213: 7656513278410722827
+    second: Botol_Bening_Tegak_4
+  - first:
+      213: 6296197696369427326
+    second: Botol_Bening_Tegak_5
+  - first:
+      213: 4972100351177712349
+    second: Botol_Bening_Tegak_6
+  - first:
+      213: 8083255615517818261
+    second: Botol_Bening_Tegak_7
+  - first:
+      213: 3667269121336196508
+    second: Botol_Bening_Tegak_8
+  - first:
+      213: -5455536066751693110
+    second: Botol_Bening_Tegak_9
+  - first:
+      213: 7989635869739731832
+    second: Botol_Bening_Tegak_10
+  - first:
+      213: -4648897620667714022
+    second: Botol_Bening_Tegak_11
+  - first:
+      213: 3947328809295550340
+    second: Botol_Bening_Tegak_12
+  - first:
+      213: 4353349778868470308
+    second: Botol_Bening_Tegak_13
+  - first:
+      213: -5433265767750815002
+    second: Botol_Bening_Tegak_14
+  - first:
+      213: -7668337342351320990
+    second: Botol_Bening_Tegak_15
+  - first:
+      213: -1295801074979107543
+    second: Botol_Bening_Tegak_16
+  - first:
+      213: 8470996316142073494
+    second: Botol_Bening_Tegak_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 607
+        height: 1984
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318b90de78b36da90800000000000000
+      internalID: -7289573491869108205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1476
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a512bdafdd989ce80800000000000000
+      internalID: -8157837663515500198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_2
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1465
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc035b6000333d00800000000000000
+      internalID: 951156724664044723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_3
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1478
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8795f37847d1bd3a0800000000000000
+      internalID: -6639680839305176712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_4
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1513
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e8bb1c246614a60800000000000000
+      internalID: 7656513278410722827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_5
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1439
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e738bb73276906750800000000000000
+      internalID: 6296197696369427326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_6
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 0
+        width: 979
+        height: 1722
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2ea831de2700540800000000000000
+      internalID: 4972100351177712349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_7
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 1728
+        width: 171
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59dfe97c72e7d2070800000000000000
+      internalID: 8083255615517818261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_8
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 2038
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9db009f5d1c4e230800000000000000
+      internalID: 3667269121336196508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_9
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 2023
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acefee91ada0a44b0800000000000000
+      internalID: -5455536066751693110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_10
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 2034
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b4e8c1e73e0ee60800000000000000
+      internalID: 7989635869739731832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_11
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 1915
+        width: 181
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1631f2be3ccb7fb0800000000000000
+      internalID: -4648897620667714022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_12
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 2022
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4871ab163aab7c630800000000000000
+      internalID: 3947328809295550340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_13
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 1719
+        width: 376
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4220b701f843a6c30800000000000000
+      internalID: 4353349778868470308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_14
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 239
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e23ce622992994b0800000000000000
+      internalID: -5433265767750815002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_15
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 0
+        width: 616
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2685943d0d7949590800000000000000
+      internalID: -7668337342351320990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_16
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 168
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d0d4aa9c3640ee0800000000000000
+      internalID: -1295801074979107543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botol_Bening_Tegak_17
+      rect:
+        serializedVersion: 2
+        x: 2029
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6967a4da4460f8570800000000000000
+      internalID: 8470996316142073494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Botol_Bening_Tegak_0: -7289573491869108205
+      Botol_Bening_Tegak_1: -8157837663515500198
+      Botol_Bening_Tegak_10: 7989635869739731832
+      Botol_Bening_Tegak_11: -4648897620667714022
+      Botol_Bening_Tegak_12: 3947328809295550340
+      Botol_Bening_Tegak_13: 4353349778868470308
+      Botol_Bening_Tegak_14: -5433265767750815002
+      Botol_Bening_Tegak_15: -7668337342351320990
+      Botol_Bening_Tegak_16: -1295801074979107543
+      Botol_Bening_Tegak_17: 8470996316142073494
+      Botol_Bening_Tegak_2: 951156724664044723
+      Botol_Bening_Tegak_3: -6639680839305176712
+      Botol_Bening_Tegak_4: 7656513278410722827
+      Botol_Bening_Tegak_5: 6296197696369427326
+      Botol_Bening_Tegak_6: 4972100351177712349
+      Botol_Bening_Tegak_7: 8083255615517818261
+      Botol_Bening_Tegak_8: 3667269121336196508
+      Botol_Bening_Tegak_9: -5455536066751693110
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: e028e843a30fe36469ee367f1f4c8005
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6010562506280987300
+    second: Wajah_0
+  - first:
+      213: 3615396213844816739
+    second: Wajah_1
+  - first:
+      213: 788555486358343064
+    second: Wajah_2
+  - first:
+      213: 1533212500371298696
+    second: Wajah_3
+  - first:
+      213: 6050676020652785813
+    second: Wajah_4
+  - first:
+      213: 2763789114692673541
+    second: Wajah_5
+  - first:
+      213: 199642371057175285
+    second: Wajah_6
+  - first:
+      213: -5378460165455002980
+    second: Wajah_7
+  - first:
+      213: 7499063908236902196
+    second: Wajah_8
+  - first:
+      213: 7923626760291181646
+    second: Wajah_9
+  - first:
+      213: 8291840476808787384
+    second: Wajah_10
+  - first:
+      213: 4698912991468927252
+    second: Wajah_11
+  - first:
+      213: 2166573750082963981
+    second: Wajah_12
+  - first:
+      213: -1453983793047865431
+    second: Wajah_13
+  - first:
+      213: 6213088052711553449
+    second: Wajah_14
+  - first:
+      213: -3456471828578958772
+    second: Wajah_15
+  - first:
+      213: 7551295713197304043
+    second: Wajah_16
+  - first:
+      213: 8723369355952513180
+    second: Wajah_17
+  - first:
+      213: 6559457350113249404
+    second: Wajah_18
+  - first:
+      213: -5692568710122491428
+    second: Wajah_19
+  - first:
+      213: -700410390204308462
+    second: Wajah_20
+  - first:
+      213: 6546849977834110981
+    second: Wajah_21
+  - first:
+      213: -3973668623985280844
+    second: Wajah_22
+  - first:
+      213: -4936885272821152409
+    second: Wajah_23
+  - first:
+      213: 2315715792081329230
+    second: Wajah_24
+  - first:
+      213: -68439392639995811
+    second: Wajah_25
+  - first:
+      213: 1785134869290847822
+    second: Wajah_26
+  - first:
+      213: 2150352594458571001
+    second: Wajah_27
+  - first:
+      213: -6140533449421019632
+    second: Wajah_28
+  - first:
+      213: -1077674772987549988
+    second: Wajah_29
+  - first:
+      213: -8160663002569917613
+    second: Wajah_30
+  - first:
+      213: 4791845013692306125
+    second: Wajah_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wajah_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 104
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aae82f01cec96350800000000000000
+      internalID: 6010562506280987300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_1
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 967
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363338883b77c2230800000000000000
+      internalID: 3615396213844816739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_2
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1019
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d0312790381fa00800000000000000
+      internalID: 788555486358343064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_3
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 951
+        width: 32
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889d1d155a0174510800000000000000
+      internalID: 1533212500371298696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_4
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 932
+        width: 81
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590cbfd68c158f350800000000000000
+      internalID: 6050676020652785813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_5
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 989
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500295f7e83fa5620800000000000000
+      internalID: 2763789114692673541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_6
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 959
+        width: 20
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5facaf0cda545c200800000000000000
+      internalID: 199642371057175285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_7
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1007
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92477fc9fedb55b0800000000000000
+      internalID: -5378460165455002980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_8
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1018
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fb96e84e6021860800000000000000
+      internalID: 7499063908236902196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_9
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 982
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e446febae8066fd60800000000000000
+      internalID: 7923626760291181646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_10
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 926
+        width: 178
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5b46a4bf8821370800000000000000
+      internalID: 8291840476808787384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_11
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1000
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41939f64874e53140800000000000000
+      internalID: 4698912991468927252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_12
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 731
+        width: 184
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a8161c857311e10800000000000000
+      internalID: 2166573750082963981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_13
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 858
+        width: 113
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7f43a917962dbe0800000000000000
+      internalID: -1453983793047865431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_14
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 985
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a978146aa2593650800000000000000
+      internalID: 6213088052711553449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_15
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1010
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4208616f252800d0800000000000000
+      internalID: -3456471828578958772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_16
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 1003
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be82e0351779bc860800000000000000
+      internalID: 7551295713197304043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_17
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 1000
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90e31af532af0970800000000000000
+      internalID: 8723369355952513180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_18
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 992
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7843d8d4bfd70b50800000000000000
+      internalID: 6559457350113249404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_19
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 1013
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd135ad2beeeff0b0800000000000000
+      internalID: -5692568710122491428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_20
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 975
+        width: 27
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21421e60674a746f0800000000000000
+      internalID: -700410390204308462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_21
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 1010
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500839e3e551bda50800000000000000
+      internalID: 6546849977834110981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_22
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 731
+        width: 80
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8fd3c9071bad8c0800000000000000
+      internalID: -3973668623985280844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_23
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 504
+        width: 238
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76543a84009ac7bb0800000000000000
+      internalID: -4936885272821152409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_24
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 495
+        width: 237
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c15c36e33132020800000000000000
+      internalID: 2315715792081329230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_25
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 4
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50bc092cbadc0ff0800000000000000
+      internalID: -68439392639995811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_26
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 12
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e8e30a4b216c810800000000000000
+      internalID: 1785134869290847822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_27
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 0
+        width: 934
+        height: 493
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0fa86aa4697dd10800000000000000
+      internalID: 2150352594458571001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_28
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 70
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0162bd79c5178caa0800000000000000
+      internalID: -6140533449421019632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_29
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 90
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd66da4f0845b01f0800000000000000
+      internalID: -1077674772987549988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_30
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 144
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bb5287c308fbe80800000000000000
+      internalID: -8160663002569917613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wajah_31
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 27
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc25bd3d6ad008240800000000000000
+      internalID: 4791845013692306125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wajah_0: 6010562506280987300
+      Wajah_1: 3615396213844816739
+      Wajah_10: 8291840476808787384
+      Wajah_11: 4698912991468927252
+      Wajah_12: 2166573750082963981
+      Wajah_13: -1453983793047865431
+      Wajah_14: 6213088052711553449
+      Wajah_15: -3456471828578958772
+      Wajah_16: 7551295713197304043
+      Wajah_17: 8723369355952513180
+      Wajah_18: 6559457350113249404
+      Wajah_19: -5692568710122491428
+      Wajah_2: 788555486358343064
+      Wajah_20: -700410390204308462
+      Wajah_21: 6546849977834110981
+      Wajah_22: -3973668623985280844
+      Wajah_23: -4936885272821152409
+      Wajah_24: 2315715792081329230
+      Wajah_25: -68439392639995811
+      Wajah_26: 1785134869290847822
+      Wajah_27: 2150352594458571001
+      Wajah_28: -6140533449421019632
+      Wajah_29: -1077674772987549988
+      Wajah_3: 1533212500371298696
+      Wajah_30: -8160663002569917613
+      Wajah_31: 4791845013692306125
+      Wajah_4: 6050676020652785813
+      Wajah_5: 2763789114692673541
+      Wajah_6: 199642371057175285
+      Wajah_7: -5378460165455002980
+      Wajah_8: 7499063908236902196
+      Wajah_9: 7923626760291181646
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

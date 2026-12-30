@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: 59e2c24d2ae0f49459648c0b2a9f6067
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6429466235620007616
+    second: "Panel Kalah \u2014 Tempat Pensil_0"
+  - first:
+      213: -1688927585050232781
+    second: "Panel Kalah \u2014 Tempat Pensil_1"
+  - first:
+      213: -8836763711054454458
+    second: "Panel Kalah \u2014 Tempat Pensil_2"
+  - first:
+      213: -8422721057233134235
+    second: "Panel Kalah \u2014 Tempat Pensil_3"
+  - first:
+      213: -4985444924202057883
+    second: "Panel Kalah \u2014 Tempat Pensil_4"
+  - first:
+      213: -3626301114242573285
+    second: "Panel Kalah \u2014 Tempat Pensil_5"
+  - first:
+      213: 6152701486154858093
+    second: "Panel Kalah \u2014 Tempat Pensil_6"
+  - first:
+      213: 8310862260256975947
+    second: "Panel Kalah \u2014 Tempat Pensil_7"
+  - first:
+      213: 2517570254712835713
+    second: "Panel Kalah \u2014 Tempat Pensil_8"
+  - first:
+      213: -4965223934463772821
+    second: "Panel Kalah \u2014 Tempat Pensil_9"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Panel Kalah \u2014 Tempat Pensil_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 35
+        width: 2217
+        height: 1693
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce9f7df97d0a3950800000000000000
+      internalID: 6429466235620007616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Kalah \u2014 Tempat Pensil_1"
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1665
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338f8b94f49bf88e0800000000000000
+      internalID: -1688927585050232781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Kalah \u2014 Tempat Pensil_2"
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1674
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641698659328d5580800000000000000
+      internalID: -8836763711054454458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Kalah \u2014 Tempat Pensil_3"
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1667
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d9a6de2db7c1b80800000000000000
+      internalID: -8422721057233134235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Kalah \u2014 Tempat Pensil_4"
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1661
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f79a5614420dab0800000000000000
+      internalID: -4985444924202057883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Kalah \u2014 Tempat Pensil_5"
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1657
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cd7fc795accadc0800000000000000
+      internalID: -3626301114242573285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Kalah \u2014 Tempat Pensil_6"
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1638
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e374b3769c26550800000000000000
+      internalID: 6152701486154858093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Kalah \u2014 Tempat Pensil_7"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1642
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c21df513d165370800000000000000
+      internalID: 8310862260256975947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Kalah \u2014 Tempat Pensil_8"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1638
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e8f39dec430f220800000000000000
+      internalID: 2517570254712835713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Panel Kalah \u2014 Tempat Pensil_9"
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1536
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67f404732bf71bb0800000000000000
+      internalID: -4965223934463772821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Panel Kalah \u2014 Tempat Pensil_0": 6429466235620007616
+      "Panel Kalah \u2014 Tempat Pensil_1": -1688927585050232781
+      "Panel Kalah \u2014 Tempat Pensil_2": -8836763711054454458
+      "Panel Kalah \u2014 Tempat Pensil_3": -8422721057233134235
+      "Panel Kalah \u2014 Tempat Pensil_4": -4985444924202057883
+      "Panel Kalah \u2014 Tempat Pensil_5": -3626301114242573285
+      "Panel Kalah \u2014 Tempat Pensil_6": 6152701486154858093
+      "Panel Kalah \u2014 Tempat Pensil_7": 8310862260256975947
+      "Panel Kalah \u2014 Tempat Pensil_8": 2517570254712835713
+      "Panel Kalah \u2014 Tempat Pensil_9": -4965223934463772821
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
