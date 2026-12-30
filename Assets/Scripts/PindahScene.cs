@@ -9,8 +9,7 @@ public class PindahScene : MonoBehaviour
 
     public void KeInputNama()
     {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene("InputNama");
+        SceneLoader.LoadDirect("InputNama");
     }
 
 
@@ -20,8 +19,7 @@ public class PindahScene : MonoBehaviour
 
     public void KePilihKarakter()
     {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene("PilihKarakter");
+        SceneLoader.LoadWithLoading("PilihKarakter");
     }
 
 
@@ -31,8 +29,7 @@ public class PindahScene : MonoBehaviour
 
     public void KePilihLevel()
     {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene("PilihLevel");
+        SceneLoader.LoadDirect("PilihLevel");
     }
 
 
@@ -42,8 +39,7 @@ public class PindahScene : MonoBehaviour
 
     public void KembaliKeMenuUtama()
     {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene("MenuUtama");
+        SceneLoader.LoadWithLoading("MenuUtama");
     }
 
 
@@ -67,8 +63,7 @@ public class PindahScene : MonoBehaviour
 
     public void KeLevel1Cutscene()
     {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene("Level1_Cutscene");
+        SceneLoader.LoadWithLoading("Level1_Cutscene");
     }
 
 
@@ -78,8 +73,7 @@ public class PindahScene : MonoBehaviour
 
     public void KeLevel1Materi()
     {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene("Level1_Materi");
+        SceneLoader.LoadWithLoading("Level1_Materi");
     }
 
 
@@ -89,8 +83,7 @@ public class PindahScene : MonoBehaviour
 
     public void KeLevel1Game()
     {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene("Level1_Game");
+        SceneLoader.LoadWithLoading("Level1_Game");
     }
 
 
@@ -100,8 +93,7 @@ public class PindahScene : MonoBehaviour
 
     public void KeLevel1Kuis()
     {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene("Level1_Kuis");
+        SceneLoader.LoadWithLoading("Level1_Kuis");
     }
 
 
@@ -111,9 +103,8 @@ public class PindahScene : MonoBehaviour
 
     public void KeLevel2Cutscene()
     {
-        Time.timeScale = 1f;
         AudioManager.Instance?.PutarSuaraKlik();
-        SceneManager.LoadScene("Level2_Cutscene");
+        SceneLoader.LoadWithLoading("Level2_Cutscene");
     }
 
 
@@ -123,9 +114,8 @@ public class PindahScene : MonoBehaviour
 
     public void KeLevel2Materi()
     {
-        Time.timeScale = 1f;
         AudioManager.Instance?.PutarSuaraKlik();
-        SceneManager.LoadScene("Level2_Materi");
+        SceneLoader.LoadWithLoading("Level2_Materi");
     }
 
 
@@ -135,20 +125,23 @@ public class PindahScene : MonoBehaviour
 
     public void KeLevel2Game()
     {
-        Time.timeScale = 1f;
         AudioManager.Instance?.PutarSuaraKlik();
 
-        if (Application.CanStreamedLevelBeLoaded("Level2_Game"))
+        if (Application.CanStreamedLevelBeLoaded("Level2_GameHematListrik"))
         {
-            SceneManager.LoadScene("Level2_Game");
+            SceneLoader.LoadWithLoading("Level2_GameHematListrik");
+        }
+        else if (Application.CanStreamedLevelBeLoaded("Level2_Game"))
+        {
+            SceneLoader.LoadWithLoading("Level2_Game");
         }
         else if (Application.CanStreamedLevelBeLoaded("Level2_GameAreaKelas"))
         {
-            SceneManager.LoadScene("Level2_GameAreaKelas");
+            SceneLoader.LoadWithLoading("Level2_GameAreaKelas");
         }
         else
         {
-            SceneManager.LoadScene("Level2_Game");
+            SceneLoader.LoadWithLoading("Level2_Game");
         }
     }
 
@@ -159,9 +152,8 @@ public class PindahScene : MonoBehaviour
 
     public void KeLevel2Kuis()
     {
-        Time.timeScale = 1f;
         AudioManager.Instance?.PutarSuaraKlik();
-        SceneManager.LoadScene("Level2_Kuis");
+        SceneLoader.LoadWithLoading("Level2_Kuis");
     }
 
 
@@ -171,9 +163,8 @@ public class PindahScene : MonoBehaviour
 
     public void KeLevel3Cutscene()
     {
-        Time.timeScale = 1f;
         AudioManager.Instance?.PutarSuaraKlik();
-        SceneManager.LoadScene("Level3_Cutscene");
+        SceneLoader.LoadWithLoading("Level3_Cutscene");
     }
 
 
@@ -183,9 +174,8 @@ public class PindahScene : MonoBehaviour
 
     public void KeLevel3Materi()
     {
-        Time.timeScale = 1f;
         AudioManager.Instance?.PutarSuaraKlik();
-        SceneManager.LoadScene("Level3_Materi");
+        SceneLoader.LoadWithLoading("Level3_Materi");
     }
 
 
@@ -195,9 +185,8 @@ public class PindahScene : MonoBehaviour
 
     public void KeLevel3Game()
     {
-        Time.timeScale = 1f;
         AudioManager.Instance?.PutarSuaraKlik();
-        SceneManager.LoadScene("Level3_Game");
+        SceneLoader.LoadWithLoading("Level3_Game");
     }
 
 
@@ -207,8 +196,7 @@ public class PindahScene : MonoBehaviour
 
     public void KeLevel3Kuis()
     {
-        Time.timeScale = 1f;
         AudioManager.Instance?.PutarSuaraKlik();
-        SceneManager.LoadScene("Level3_Kuis");
+        SceneLoader.LoadWithLoading("Level3_Kuis");
     }
 }

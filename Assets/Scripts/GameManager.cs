@@ -1195,8 +1195,7 @@ public class GameManager : MonoBehaviour
 
     public void KembaliKeMenuUtama()
     {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene("MenuUtama");
+        SceneLoader.LoadWithLoading("MenuUtama");
     }
 
     public void Home()
@@ -1220,7 +1219,7 @@ public class GameManager : MonoBehaviour
                 namaSceneKuis = kandidatKuis;
             }
         }
-        SceneManager.LoadScene(namaSceneKuis);
+        SceneLoader.LoadWithLoading(namaSceneKuis);
     }
 
     public void LanjutKeKuis(string sceneKuis)
@@ -1231,7 +1230,7 @@ public class GameManager : MonoBehaviour
         {
             targetScene = "Level1_Kuis";
         }
-        SceneManager.LoadScene(targetScene);
+        SceneLoader.LoadWithLoading(targetScene);
     }
 
     // =====================================================

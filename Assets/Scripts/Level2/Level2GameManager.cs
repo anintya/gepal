@@ -194,6 +194,7 @@ public class Level2GameManager : MonoBehaviour
         // Salin otomatis referensi UI (Skor, Timer, Nyawa, Panel Menang/Kalah, dll.) dari GameManager sebelumnya
         SalinReferensiDariGameManagerSebelumnya();
         CariReferensiUIOtomatisJikaKosong();
+        PastikanAudioSourceSfxAda();
 
         // Matikan GameManager lama (Level 1) jika masih terbawa di scene hasil duplikasi agar timer/panel tidak bentrok
         NonaktifkanGameManagerLamaJikaAda();
@@ -694,6 +695,7 @@ public class Level2GameManager : MonoBehaviour
         CariTextureBackgroundTahapAktif();
 
         HitungTotalTargetPemborosanOtomatis();
+        NonaktifkanRaycastTargetHudPenghalang();
         PasangListenerTombolNavigasi();
 
         PerbaruiTampilanSkor();
@@ -1403,11 +1405,108 @@ public class Level2GameManager : MonoBehaviour
         coroutineResetEkspresiGepi = null;
     }
 
+    private void PastikanAudioSourceSfxAda()
+    {
+        if (audioSourceSfx == null ||
+            (AudioManager.Instance != null && audioSourceSfx == AudioManager.Instance.audioSource))
+        {
+            AudioSource existing = GetComponent<AudioSource>();
+            if (existing == null ||
+                (AudioManager.Instance != null && existing == AudioManager.Instance.audioSource))
+            {
+                existing = gameObject.AddComponent<AudioSource>();
+            }
+            audioSourceSfx = existing;
+        }
+
+        if (audioSourceSfx != null)
+        {
+            audioSourceSfx.playOnAwake = false;
+            audioSourceSfx.loop = false;
+            if (audioSourceSfx.volume <= 0.01f)
+            {
+                audioSourceSfx.volume = 1f;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Pastikan elemen HUD statis di bagian atas layar (PanelSkor, PanelTimer, Panel Nyawa, dan teks/ikonnya)
+    /// tidak menghalangi klik pada hotspot lampu di belakangnya (seperti Hotspot_Lampu_5B dan Hotspot_Lampu_Lab).
+    /// </summary>
+    private void NonaktifkanRaycastTargetHudPenghalang()
+    {
+        MatikanRaycastJikaBukanTombol(teksSkor);
+        MatikanRaycastJikaBukanTombol(teksTimer);
+        MatikanRaycastJikaBukanTombol(teksProgres);
+
+        if (teksSkor != null) MatikanRaycastPadaPanelIndukHud(teksSkor.transform.parent);
+        if (teksTimer != null) MatikanRaycastPadaPanelIndukHud(teksTimer.transform.parent);
+        if (teksProgres != null) MatikanRaycastPadaPanelIndukHud(teksProgres.transform.parent);
+
+        if (gambarNyawaHati != null)
+        {
+            for (int i = 0; i < gambarNyawaHati.Length; i++)
+            {
+                if (gambarNyawaHati[i] == null) continue;
+                MatikanRaycastJikaBukanTombol(gambarNyawaHati[i]);
+                MatikanRaycastPadaPanelIndukHud(gambarNyawaHati[i].transform.parent);
+            }
+        }
+
+        if (objekNyawaHati != null)
+        {
+            for (int i = 0; i < objekNyawaHati.Length; i++)
+            {
+                if (objekNyawaHati[i] == null) continue;
+                Graphic g = objekNyawaHati[i].GetComponent<Graphic>();
+                MatikanRaycastJikaBukanTombol(g);
+                MatikanRaycastPadaPanelIndukHud(objekNyawaHati[i].transform.parent);
+            }
+        }
+
+        if (gambarEkspresiGepi != null)
+        {
+            MatikanRaycastJikaBukanTombol(gambarEkspresiGepi);
+        }
+    }
+
+    private static void MatikanRaycastPadaPanelIndukHud(Transform parent)
+    {
+        if (parent == null || parent.GetComponent<Canvas>() != null || parent.GetComponent<Button>() != null)
+        {
+            return;
+        }
+
+        Graphic[] semuaGrafik = parent.GetComponentsInChildren<Graphic>(true);
+        for (int i = 0; i < semuaGrafik.Length; i++)
+        {
+            Graphic g = semuaGrafik[i];
+            if (g != null && g.GetComponent<Button>() == null && g.GetComponentInParent<Button>() == null)
+            {
+                g.raycastTarget = false;
+            }
+        }
+    }
+
+    private static void MatikanRaycastJikaBukanTombol(Graphic g)
+    {
+        if (g != null && g.GetComponent<Button>() == null && g.GetComponentInParent<Button>() == null)
+        {
+            g.raycastTarget = false;
+        }
+    }
+
     private void PutarSfx(AudioClip klip)
     {
         if (klip == null)
         {
             return;
+        }
+
+        if (audioSourceSfx == null)
+        {
+            PastikanAudioSourceSfxAda();
         }
 
         if (audioSourceSfx != null)
@@ -1539,7 +1638,7 @@ public class Level2GameManager : MonoBehaviour
         Time.timeScale = 1f;
         if (!string.IsNullOrWhiteSpace(sceneKuis) && Application.CanStreamedLevelBeLoaded(sceneKuis))
         {
-            SceneManager.LoadScene(sceneKuis);
+            SceneLoader.LoadWithLoading(sceneKuis);
         }
         else
         {
@@ -1570,14 +1669,13 @@ public class Level2GameManager : MonoBehaviour
 
     public void KembaliKeMenu()
     {
-        Time.timeScale = 1f;
         if (!string.IsNullOrWhiteSpace(sceneMenu) && Application.CanStreamedLevelBeLoaded(sceneMenu))
         {
-            SceneManager.LoadScene(sceneMenu);
+            SceneLoader.LoadWithLoading(sceneMenu);
         }
         else if (Application.CanStreamedLevelBeLoaded("PilihLevel"))
         {
-            SceneManager.LoadScene("PilihLevel");
+            SceneLoader.LoadWithLoading("PilihLevel");
         }
     }
 

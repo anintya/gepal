@@ -1996,7 +1996,7 @@ public class KuisManager : MonoBehaviour
             sceneTujuan = "PilihLevel";
         }
 
-        SceneManager.LoadScene(sceneTujuan);
+        SceneLoader.LoadWithLoading(sceneTujuan);
     }
 
     // =====================================================

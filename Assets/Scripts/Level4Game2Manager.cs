@@ -2839,7 +2839,7 @@ public class Level4Game2Manager : MonoBehaviour
             return;
         }
 
-        SceneManager.LoadScene(sceneTujuan);
+        SceneLoader.LoadWithLoading(sceneTujuan);
     }
 
     public void UlangiLevel()
@@ -2869,9 +2869,8 @@ public class Level4Game2Manager : MonoBehaviour
 
     public void KembaliKeMenuUtama()
     {
-        Time.timeScale = 1f;
         AudioManager.Instance?.PutarSuaraKlik();
-        SceneManager.LoadScene("MenuUtama");
+        SceneLoader.LoadWithLoading("MenuUtama");
     }
 
     // =====================================================

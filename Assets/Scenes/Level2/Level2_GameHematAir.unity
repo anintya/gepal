@@ -2044,7 +2044,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -5158841369851224976, guid: 5741d9a641ad678488fe4282d2ac65b1, type: 3}
+  m_Sprite: {fileID: -1721620142823294956, guid: 71be3a40b3091384abb30c1f96f4f8c6, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -2088,8 +2088,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -197, y: -194}
-  m_SizeDelta: {x: 300, y: 80}
+  m_AnchoredPosition: {x: -188.5, y: -193.5}
+  m_SizeDelta: {x: 316, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &926679022
 CanvasRenderer:
@@ -2225,8 +2225,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 299, y: -194}
-  m_SizeDelta: {x: 300, y: 80}
+  m_AnchoredPosition: {x: 299, y: -193}
+  m_SizeDelta: {x: 338, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &926679032
 CanvasRenderer:
@@ -2758,8 +2758,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -183.5, y: -51.5}
-  m_SizeDelta: {x: 162, y: 152}
+  m_AnchoredPosition: {x: -182, y: -51.7}
+  m_SizeDelta: {x: 160.3, y: 150.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &926679072
 CanvasRenderer:
@@ -2833,8 +2833,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1, y: -49}
-  m_SizeDelta: {x: 165, y: 155}
+  m_AnchoredPosition: {x: 0.3, y: -49.2}
+  m_SizeDelta: {x: 164.1, y: 152.2}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &926679082
 CanvasRenderer:
@@ -2908,8 +2908,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 180.5, y: -52}
-  m_SizeDelta: {x: 162, y: 153}
+  m_AnchoredPosition: {x: 181.6, y: -52}
+  m_SizeDelta: {x: 161, y: 150.9}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &926679092
 CanvasRenderer:
@@ -3038,10 +3038,10 @@ MonoBehaviour:
   spriteGepiMenangis: {fileID: 0}
   durasiEkspresiReaksi: 1.8
   audioSourceSfx: {fileID: 0}
-  sfxBenar: {fileID: 0}
-  sfxSalah: {fileID: 0}
-  sfxMenang: {fileID: 0}
-  sfxKalah: {fileID: 0}
+  sfxBenar: {fileID: 8300000, guid: 0f070cfc2c804414ea677cb3cc97cbe3, type: 3}
+  sfxSalah: {fileID: 8300000, guid: 8bceba4d60440b04c9439a7ed0af19ef, type: 3}
+  sfxMenang: {fileID: 8300000, guid: 0f070cfc2c804414ea677cb3cc97cbe3, type: 3}
+  sfxKalah: {fileID: 8300000, guid: 8bceba4d60440b04c9439a7ed0af19ef, type: 3}
   prefabFloatingFeedback: {fileID: 0}
   gambarBackgroundTahap: {fileID: 0}
   spriteBackgroundTahap: {fileID: 0}

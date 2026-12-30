@@ -3612,7 +3612,7 @@ public class Level4Game1Manager : MonoBehaviour
             return;
         }
 
-        SceneManager.LoadScene(sceneTujuan);
+        SceneLoader.LoadWithLoading(sceneTujuan);
     }
 
     // =====================================================

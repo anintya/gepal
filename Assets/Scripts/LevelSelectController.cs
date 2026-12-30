@@ -428,7 +428,7 @@ public class LevelSelectController : MonoBehaviour
         {
             if (Application.CanStreamedLevelBeLoaded(namaScene))
             {
-                SceneManager.LoadScene(namaScene);
+                SceneLoader.LoadWithLoading(namaScene);
                 return;
             }
         }
@@ -470,14 +470,12 @@ public class LevelSelectController : MonoBehaviour
 
     public void KembaliKeInputNama()
     {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene(namaSceneKembali);
+        SceneLoader.LoadDirect(namaSceneKembali);
     }
 
     public void KembaliKeMenuUtama()
     {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene("MenuUtama");
+        SceneLoader.LoadWithLoading("MenuUtama");
     }
 
     [ContextMenu("Reset Progress Level (Hanya Level 1 Terbuka)")]
