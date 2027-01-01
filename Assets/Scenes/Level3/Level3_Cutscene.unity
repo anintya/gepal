@@ -1641,7 +1641,7 @@ MonoBehaviour:
   femaleHore: {fileID: -6468081172224482710, guid: 9a90bab3cf365bf48af0f847a824e204, type: 3}
   ukuranDialogFemale: {x: 560, y: 725}
   posisiDialogFemale: {x: -663.9, y: -235.8}
-  nextSceneName: Level1_Materi
+  nextSceneName: Level3_Materi
   daftarDialog:
   - pembicara: 0
     isiDialog: Pagi yang cerah! Hari ini aku semangat sekali untuk belajar di sekolah.

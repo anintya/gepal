@@ -1641,49 +1641,50 @@ MonoBehaviour:
   femaleHore: {fileID: -6468081172224482710, guid: 9a90bab3cf365bf48af0f847a824e204, type: 3}
   ukuranDialogFemale: {x: 560, y: 725}
   posisiDialogFemale: {x: -663.9, y: -235.8}
-  nextSceneName: Level1_Materi
+  nextSceneName: Level4_Materi
   daftarDialog:
   - pembicara: 0
-    isiDialog: Pagi yang cerah! Hari ini aku semangat sekali untuk belajar di sekolah.
+    isiDialog: Wah, botol plastik bekas dari sekolah tadi terkumpul banyak sekali!
+      Sayang ya kalau langsung dibuang.
     ekspresiRaka: {fileID: 21300000, guid: 6e9401304849f61489dde2ac35a0ad07, type: 3}
     ekspresiFemale: {fileID: 4700095144696570016, guid: c531ea32057a8be43bac40af0244c02b, type: 3}
     ekspresiGepi: {fileID: 7735414953903893923, guid: 8e7f8d14ecb19ed4899c484dbcc5c8a9, type: 3}
   - pembicara: 1
-    isiDialog: Halo, Raka! Selamat pagi! Tapi, coba perhatikan taman sekolah kita!
+    isiDialog: Betul sekali! Kalau dibuang sembarangan, sampah plastik bisa menumpuk
+      dan mencemari lingkungan kita.
     ekspresiRaka: {fileID: 21300000, guid: 6e9401304849f61489dde2ac35a0ad07, type: 3}
     ekspresiFemale: {fileID: 4700095144696570016, guid: c531ea32057a8be43bac40af0244c02b, type: 3}
-    ekspresiGepi: {fileID: 7735414953903893923, guid: 8e7f8d14ecb19ed4899c484dbcc5c8a9, type: 3}
+    ekspresiGepi: {fileID: -3538344587573260330, guid: 3a51dbc38519d7b498152efaacb8f84f, type: 3}
   - pembicara: 0
-    isiDialog: Eh? Kenapa taman sekolah kita terlihat gersang dan belum ada tanamannya?
+    isiDialog: Terus, enaknya kita apakan botol-botol bekas ini?
     ekspresiRaka: {fileID: 21300000, guid: d6c86f453051f4e44a6e0df60552409b, type: 3}
     ekspresiFemale: {fileID: -8573973357372675969, guid: 54e42a1bed0669b41b16983b42d709eb, type: 3}
     ekspresiGepi: {fileID: -3538344587573260330, guid: 3a51dbc38519d7b498152efaacb8f84f, type: 3}
   - pembicara: 1
-    isiDialog: Sepertinya taman ini belum ditanami dan kurang dirawat. Lihat, petak
-      tanahnya masih kosong, kering, dan belum ada tumbuhan hijau.
+    isiDialog: Kita daur ulang saja! Botol bekas ini bisa kita sulap menjadi barang
+      baru yang keren dan bermanfaat.
     ekspresiRaka: {fileID: 21300000, guid: d6c86f453051f4e44a6e0df60552409b, type: 3}
     ekspresiFemale: {fileID: -8573973357372675969, guid: 54e42a1bed0669b41b16983b42d709eb, type: 3}
-    ekspresiGepi: {fileID: -126135998478375652, guid: 2afa6ba354e94c54bb886ef5b2725767, type: 3}
+    ekspresiGepi: {fileID: -3194729717624918871, guid: 723f58fe54acc9046a99035baef4d1d3, type: 3}
   - pembicara: 0
-    isiDialog: Sayang sekali, ya. Padahal taman sekolah seharusnya hijau, sejuk,
-      dan asri untuk belajar.
-    ekspresiRaka: {fileID: 21300000, guid: 44837e72f81f038439226ad0d40acc2f, type: 3}
-    ekspresiFemale: {fileID: 6665056487053492498, guid: c3f6dda2dda4ebb4eb6e045bb36b8b1d, type: 3}
-    ekspresiGepi: {fileID: -126135998478375652, guid: 2afa6ba354e94c54bb886ef5b2725767, type: 3}
+    isiDialog: Wah, beneran? Memangnya bisa dijadikan apa saja?
+    ekspresiRaka: {fileID: 21300000, guid: d6c86f453051f4e44a6e0df60552409b, type: 3}
+    ekspresiFemale: {fileID: -8573973357372675969, guid: 54e42a1bed0669b41b16983b42d709eb, type: 3}
+    ekspresiGepi: {fileID: -3194729717624918871, guid: 723f58fe54acc9046a99035baef4d1d3, type: 3}
   - pembicara: 1
-    isiDialog: Benar! Taman yang gersang membuat udara sekolah terasa panas dan gerah.
-      Padahal, tanaman menghasilkan oksigen dan membuat lingkungan lebih teduh.
-    ekspresiRaka: {fileID: 21300000, guid: 44837e72f81f038439226ad0d40acc2f, type: 3}
-    ekspresiFemale: {fileID: 6665056487053492498, guid: c3f6dda2dda4ebb4eb6e045bb36b8b1d, type: 3}
+    isiDialog: Kita bisa membuat tempat pensil yang cantik dan celengan lucu untuk
+      menabung!
+    ekspresiRaka: {fileID: 21300000, guid: d6c86f453051f4e44a6e0df60552409b, type: 3}
+    ekspresiFemale: {fileID: -8573973357372675969, guid: 54e42a1bed0669b41b16983b42d709eb, type: 3}
     ekspresiGepi: {fileID: -3538344587573260330, guid: 3a51dbc38519d7b498152efaacb8f84f, type: 3}
   - pembicara: 0
-    isiDialog: Kalau begitu, ayo kita bantu menghijaukan taman sekolah kita!
+    isiDialog: Keren banget! Aku jadi tidak sabar ingin segera membuatnya.
     ekspresiRaka: {fileID: 1019785943077022636, guid: c62d5dd30e810a04bb5509314e7d7bd5, type: 3}
     ekspresiFemale: {fileID: 1019785943077022636, guid: d54a5199448df9540af977f9ef74aa52, type: 3}
     ekspresiGepi: {fileID: -3538344587573260330, guid: 3a51dbc38519d7b498152efaacb8f84f, type: 3}
   - pembicara: 1
-    isiDialog: Setuju, Raka! Sebelum mulai, kita pelajari dulu cara menanam dan merawat
-      tanaman dengan benar. Yuk, ikuti aku!
+    isiDialog: Sebelum mulai berkreasi, yuk kita pelajari dulu cara dan manfaat daur
+      ulang di materi berikut ini!
     ekspresiRaka: {fileID: 1019785943077022636, guid: c62d5dd30e810a04bb5509314e7d7bd5, type: 3}
     ekspresiFemale: {fileID: 1019785943077022636, guid: d54a5199448df9540af977f9ef74aa52, type: 3}
     ekspresiGepi: {fileID: -3194729717624918871, guid: 723f58fe54acc9046a99035baef4d1d3, type: 3}

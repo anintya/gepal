@@ -199,4 +199,59 @@ public class PindahScene : MonoBehaviour
         AudioManager.Instance?.PutarSuaraKlik();
         SceneLoader.LoadWithLoading("Level3_Kuis");
     }
+
+
+    // =========================================
+    // MASUK KE CUTSCENE LEVEL 4
+    // =========================================
+
+    public void KeLevel4Cutscene()
+    {
+        AudioManager.Instance?.PutarSuaraKlik();
+        SceneLoader.LoadWithLoading("Level4_Cutscene");
+    }
+
+
+    // =========================================
+    // MASUK KE MATERI LEVEL 4
+    // =========================================
+
+    public void KeLevel4Materi()
+    {
+        AudioManager.Instance?.PutarSuaraKlik();
+        SceneLoader.LoadWithLoading("Level4_Materi");
+    }
+
+
+    // =========================================
+    // MASUK KE GAMEPLAY LEVEL 4 (GAME 1: TEMPAT PENSIL)
+    // =========================================
+
+    public void KeLevel4Game()
+    {
+        AudioManager.Instance?.PutarSuaraKlik();
+        SceneLoader.LoadWithLoading("Level4_Game1_TempatPensil");
+    }
+
+
+    // =========================================
+    // MASUK KE GAMEPLAY LEVEL 4 (GAME 2: CELENGAN)
+    // =========================================
+
+    public void KeLevel4Game2()
+    {
+        AudioManager.Instance?.PutarSuaraKlik();
+        SceneLoader.LoadWithLoading("Level4_Game2_Celengan");
+    }
+
+
+    // =========================================
+    // MASUK KE KUIS LEVEL 4
+    // =========================================
+
+    public void KeLevel4Kuis()
+    {
+        AudioManager.Instance?.PutarSuaraKlik();
+        SceneLoader.LoadWithLoading("Level4_Kuis");
+    }
 }

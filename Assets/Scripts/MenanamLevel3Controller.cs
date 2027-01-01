@@ -180,7 +180,6 @@ public class MenanamLevel3Controller : MonoBehaviour
 
     private void AmankanRaycastKarakterDekoratif(Scene scene)
     {
-        // Pastikan gambar karakter Player di pojok kiri bawah tidak menghalangi klik/drag pada tombol Bibit di Panelalat
         GameObject[] roots = scene.GetRootGameObjects();
         for (int i = 0; i < roots.Length; i++)
         {
@@ -206,7 +205,6 @@ public class MenanamLevel3Controller : MonoBehaviour
 
         if (indukPanelAlat != null)
         {
-            // Jika indukPanelAlat memiliki gambar papan latar (papan alat), matikan raycast pada papan latar agar tidak menutupi 4 ikon alat
             Image imgInduk = indukPanelAlat.GetComponent<Image>();
             if (imgInduk != null && indukPanelAlat.childCount > 0)
             {
@@ -239,7 +237,6 @@ public class MenanamLevel3Controller : MonoBehaviour
             }
         }
 
-        // Jika alat diletakkan sejajar (sibling) di luar Panelalat, pindai seluruh scene di luar Areatanam
         if (kandidatObjekAlat.Count < 4)
         {
             GameObject[] roots = scene.GetRootGameObjects();
@@ -276,7 +273,6 @@ public class MenanamLevel3Controller : MonoBehaviour
             }
         }
 
-        // Urutkan kandidat dari kiri ke kanan berdasarkan posisi X di layar (urutan papan alat: BIBIT, GEMBOR, PUPUK, GUNTING)
         kandidatObjekAlat.Sort((a, b) => a.transform.position.x.CompareTo(b.transform.position.x));
 
         HashSet<JenisAlatTanam> jenisTerpakai = new HashSet<JenisAlatTanam>();
@@ -315,7 +311,6 @@ public class MenanamLevel3Controller : MonoBehaviour
             daftarAlat.Add(comp);
         }
 
-        // Fallback urutan kiri-ke-kanan sesuai desain papan alat.png: 1. Benih (BIBIT), 2. Air (GEMBOR), 3. Pupuk (PUPUK), 4. Gunting (GUNTING)
         JenisAlatTanam[] urutanDefaultPapan = new JenisAlatTanam[]
         {
             JenisAlatTanam.Benih,
@@ -340,7 +335,6 @@ public class MenanamLevel3Controller : MonoBehaviour
             }
         }
 
-        // Simpan sprite dari masing-masing alat di Panelalat untuk ditampilkan pada Bubble kebutuhan
         for (int i = 0; i < daftarAlat.Count; i++)
         {
             AlatTanamDraggable alat = daftarAlat[i];
@@ -483,7 +477,6 @@ public class MenanamLevel3Controller : MonoBehaviour
                 petak = petakTransform.gameObject.AddComponent<PetakTanamanLevel3>();
             }
 
-            // Jika bubble diletakkan sejajar di luar petak, pasangkan bubble terdekat secara horizontal
             if (petak.objekBubble == null && bubbleLepas.Count > 0)
             {
                 Transform terdekat = CariBubbleTerdekat(petakTransform, bubbleLepas);
@@ -557,7 +550,6 @@ public class MenanamLevel3Controller : MonoBehaviour
         PetakTanamanLevel3 petakTarget = CariPetakPadaPosisiLayar(posisiLayar, eventCamera);
         if (petakTarget == null)
         {
-            // Dilepas di ruang kosong di luar petak: alat kembali ke Panelalat tanpa penalti
             return;
         }
 
@@ -579,7 +571,6 @@ public class MenanamLevel3Controller : MonoBehaviour
 
             if (petak.ApakahPosisiLayarMengenaiPetak(posisiLayar, eventCamera, out float jarakKePusat))
             {
-                // Utamakan petak yang belum dewasa jika dua area petak sedikit bersinggungan
                 if (kandidatTerbaik != null)
                 {
                     bool baruBelumSelesai = petak.tahapSaatIni != TahapSiklusTanaman.DewasaSiapPanen;
@@ -605,6 +596,35 @@ public class MenanamLevel3Controller : MonoBehaviour
         }
 
         return kandidatTerbaik;
+    }
+
+    public TahapSiklusTanaman AmbilTahapGlobalAktif()
+    {
+        TahapSiklusTanaman tahapTerendah = TahapSiklusTanaman.DewasaSiapPanen;
+
+        for (int i = 0; i < daftarPetakAktif.Count; i++)
+        {
+            PetakTanamanLevel3 petak = daftarPetakAktif[i];
+            if (petak == null || !petak.gameObject.activeInHierarchy) continue;
+
+            if (petak.tahapSaatIni < tahapTerendah)
+            {
+                tahapTerendah = petak.tahapSaatIni;
+            }
+        }
+
+        return tahapTerendah;
+    }
+
+    public void SinkronkanSemuaBubble()
+    {
+        for (int i = 0; i < daftarPetakAktif.Count; i++)
+        {
+            PetakTanamanLevel3 petak = daftarPetakAktif[i];
+            if (petak == null || !petak.gameObject.activeInHierarchy) continue;
+
+            petak.SegarkanBubbleSesuaiTahapGlobal();
+        }
     }
 
     public void LaporTanamanDewasa()
@@ -873,7 +893,6 @@ public class PetakTanamanLevel3 : MonoBehaviour
         DeteksiAnakVisualDanBubbleOtomatis();
         SiapkanIkonDiDalamBubble();
 
-        // Mulai dari Tahap 1: KOSONG (semua visual tanaman nonaktif, bubble menampilkan ikon Benih)
         TerapkanTahap(TahapSiklusTanaman.Kosong, false);
     }
 
@@ -921,14 +940,12 @@ public class PetakTanamanLevel3 : MonoBehaviour
             anakSisa.Add(anak.gameObject);
         }
 
-        // Fallback berdasarkan urutan Hierarchy jika ada objek tahap dengan nama khusus
         int idx = 0;
         if (visualTunas == null && idx < anakSisa.Count) visualTunas = anakSisa[idx++];
         if (visualMuda == null && idx < anakSisa.Count) visualMuda = anakSisa[idx++];
         if (visualGulmaKering == null && idx < anakSisa.Count) visualGulmaKering = anakSisa[idx++];
         if (visualDewasa == null && idx < anakSisa.Count) visualDewasa = anakSisa[idx++];
 
-        // Pastikan bubble selalu dirender paling depan di atas daun tanaman yang tumbuh tinggi
         if (objekBubble != null && objekBubble.transform.parent == transform)
         {
             objekBubble.transform.SetAsLastSibling();
@@ -949,7 +966,6 @@ public class PetakTanamanLevel3 : MonoBehaviour
             return;
         }
 
-        // Cari apakah sudah ada child ikon di dalam bubble
         for (int i = 0; i < objekBubble.transform.childCount; i++)
         {
             Transform sub = objekBubble.transform.GetChild(i);
@@ -983,7 +999,6 @@ public class PetakTanamanLevel3 : MonoBehaviour
 
             RectTransform rt = ikonObj.GetComponent<RectTransform>();
             rt.SetParent(bubbleRect, false);
-            // Posisikan tepat di tengah lingkaran putih bubble (sedikit di atas ekor lancip bawah bubble)
             rt.anchorMin = new Vector2(0.18f, 0.24f);
             rt.anchorMax = new Vector2(0.82f, 0.86f);
             rt.offsetMin = Vector2.zero;
@@ -1036,6 +1051,12 @@ public class PetakTanamanLevel3 : MonoBehaviour
             return;
         }
 
+        // Kunci petak jika masih menunggu petak lain selesai di tahap sebelumnya
+        if (controller != null && tahapSaatIni > controller.AmbilTahapGlobalAktif())
+        {
+            return;
+        }
+
         JenisAlatTanam kebutuhan = AmbilKebutuhanSaatIni();
         if (jenisAlat == kebutuhan)
         {
@@ -1076,6 +1097,11 @@ public class PetakTanamanLevel3 : MonoBehaviour
         }
 
         TerapkanTahap(tahapBerikutnya, true);
+
+        if (controller != null)
+        {
+            controller.SinkronkanSemuaBubble();
+        }
 
         if (GameManager.instance != null)
         {
@@ -1123,7 +1149,6 @@ public class PetakTanamanLevel3 : MonoBehaviour
         AturAktifVisual(visualGulmaKering, tahapBaru == TahapSiklusTanaman.GulmaKering);
         AturAktifVisual(visualDewasa, tahapBaru == TahapSiklusTanaman.DewasaSiapPanen);
 
-        // Hitung posisi bubble di atas pucuk tanaman pada skala penuh (1.0) sebelum animasi pop mengubah skala sementara
         PerbaruiTampilanBubble(mainkanAnimasiTumbuh);
 
         GameObject visualAktif = AmbilVisualTahapSaatIni();
@@ -1184,6 +1209,11 @@ public class PetakTanamanLevel3 : MonoBehaviour
         target.SetActive(aktif);
     }
 
+    public void SegarkanBubbleSesuaiTahapGlobal()
+    {
+        PerbaruiTampilanBubble(true);
+    }
+
     private void PerbaruiTampilanBubble(bool mainkanAnimasi)
     {
         if (objekBubble == null)
@@ -1192,6 +1222,13 @@ public class PetakTanamanLevel3 : MonoBehaviour
         }
 
         if (tahapSaatIni == TahapSiklusTanaman.DewasaSiapPanen)
+        {
+            objekBubble.SetActive(false);
+            return;
+        }
+
+        // Jika petak ini sudah lebih maju daripada petak lain, sembunyikan bubble dulu sampai semuanya serempak
+        if (controller != null && tahapSaatIni > controller.AmbilTahapGlobalAktif())
         {
             objekBubble.SetActive(false);
             return;
@@ -1262,7 +1299,6 @@ public class PetakTanamanLevel3 : MonoBehaviour
 
     private Vector3 HitungTargetPosisiLokalBubble()
     {
-        // Mulai tahap Tanaman Muda (serta Gulma/Kering), pindahkan bubble ke atas pucuk tanaman agar tidak menutupi tanaman
         bool tanamanSudahTinggi = tahapSaatIni == TahapSiklusTanaman.TanamanMuda || tahapSaatIni == TahapSiklusTanaman.GulmaKering;
         if (!tanamanSudahTinggi)
         {
@@ -1284,7 +1320,6 @@ public class PetakTanamanLevel3 : MonoBehaviour
             Vector3[] sudutVisual = new Vector3[4];
             rtVisual.GetWorldCorners(sudutVisual);
 
-            // sudutVisual[1] = kiri atas, sudutVisual[2] = kanan atas
             Vector3 pucukDunia = (sudutVisual[1] + sudutVisual[2]) * 0.5f;
             Vector3 pucukLokal = indukBubble.InverseTransformPoint(pucukDunia);
 
@@ -1296,7 +1331,6 @@ public class PetakTanamanLevel3 : MonoBehaviour
 
             float targetY = Mathf.Max(posisiLokalBubbleAwal.y, pucukLokal.y + setengahTinggiBubble + jarakBubbleDiAtasTanaman);
 
-            // Jaga agar bubble tetap berada di dalam batas atas layar Canvas
             Canvas rootCanvas = rtBubble.GetComponentInParent<Canvas>();
             if (rootCanvas != null)
             {
@@ -1317,7 +1351,6 @@ public class PetakTanamanLevel3 : MonoBehaviour
             return new Vector3(posisiLokalBubbleAwal.x, targetY, posisiLokalBubbleAwal.z);
         }
 
-        // Fallback apabila menggunakan World-Space SpriteRenderer
         SpriteRenderer srVisual = visualAktif.GetComponent<SpriteRenderer>();
         SpriteRenderer srBubble = objekBubble.GetComponent<SpriteRenderer>();
         if (srVisual != null && srBubble != null)
@@ -1388,7 +1421,6 @@ public class PetakTanamanLevel3 : MonoBehaviour
                 }
             }
 
-            // Beri sedikit toleransi tepi agar drag-and-drop nyaman di layar sentuh maupun mouse
             Rect rectToleransi = Rect.MinMaxRect(
                 screenRectGabungan.xMin - 18f,
                 screenRectGabungan.yMin - 18f,
@@ -1405,7 +1437,6 @@ public class PetakTanamanLevel3 : MonoBehaviour
             return false;
         }
 
-        // Fallback jika petak berupa World-Space SpriteRenderer / Collider2D
         Camera camWorld = Camera.main;
         if (camWorld != null)
         {
@@ -1660,7 +1691,6 @@ public class AlatTanamDraggable : MonoBehaviour, IPointerDownHandler, IBeginDrag
             canvasGroup.blocksRaycasts = false;
         }
 
-        // Angkat sorting order sementara agar ikon alat selalu tampil di depan petak, tanaman, dan bubble saat di-drag
         if (rectTransform != null)
         {
             dragOverrideCanvas = GetComponent<Canvas>();
@@ -1727,7 +1757,6 @@ public class AlatTanamDraggable : MonoBehaviour, IPointerDownHandler, IBeginDrag
         }
     }
 
-    // Dukungan fallback apabila alat dibuat menggunakan World-Space SpriteRenderer + Collider2D
     private void OnMouseDown()
     {
         if (rectTransform != null || ApakahInteraksiTerkunci()) return;

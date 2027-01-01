@@ -1000,6 +1000,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   audioSource: {fileID: 1920830128}
   suaraKlik: {fileID: 8300000, guid: 790fc670bd0434042994df5b331c6914, type: 3}
+  bgmSource: {fileID: 0}
+  audio1_Menu: {fileID: 8300000, guid: 26d958b4558692f43bff57027deb7ce5, type: 3}
+  audio2_CutsceneMateri: {fileID: 8300000, guid: 88ea3a275fea6784187cf24e53117add, type: 3}
+  audio3_Level1: {fileID: 8300000, guid: 3e5dcf10c6bd8ed4289016e465f89baa, type: 3}
+  audio3_Level2: {fileID: 8300000, guid: 14d65722bfa53e349bd12b433adbec96, type: 3}
+  audio3_Level3: {fileID: 8300000, guid: 5887ee9952a1e8a4e824bb6a65f47ca1, type: 3}
+  audio3_Level4: {fileID: 8300000, guid: f1e93fc81f950c142ad313731828dc50, type: 3}
+  audio4_Kuis: {fileID: 8300000, guid: 399790b26c2ff1746b7b2f06c07ec7d7, type: 3}
 --- !u!82 &1920830128
 AudioSource:
   m_ObjectHideFlags: 0

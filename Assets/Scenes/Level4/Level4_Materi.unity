@@ -886,7 +886,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1370798391}
         m_TargetAssemblyTypeName: PindahScene, Assembly-CSharp
-        m_MethodName: KeLevel3Game
+        m_MethodName: KeLevel4Game
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
